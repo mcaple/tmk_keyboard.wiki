@@ -31,12 +31,13 @@ You may need privilege to access the device on OS like Linux.
 - try `sudo hid_listen`
 
 ## Can't get message on console
-Check:
-- *hid_listen* finds your device. See above.
-- Enable debug with pressing **Magic**+d. See [Magic Commands](https://github.com/tmk/tmk_keyboard#magic-commands).
-- set `debug_enable=true` usually in `matrix_init()` in **matrix.c**.
-- try using 'print' function instead of debug print. See **common/print.h**.
-- disconnect other devices with console function. See [Issue #97](https://github.com/tmk/tmk_keyboard/issues/97).
+Check the following:
+- Make sure *hid_listen* finds your device. See [above](#hid_listen-cant-recognize-device).
+- Enable debug by pressing **Magic**+d. See [Magic Commands](https://github.com/tmk/tmk_keyboard#magic-commands).
+- Set `debug_enable=true`, usually in `matrix_init()` in **matrix.c** in your project directory.
+- Try using the 'print' function instead of debug print. See [common/print.h](../../blob/master/tmk_core/common/print.h).
+- Disconnect other devices with console function. See [Issue #97](https://github.com/tmk/tmk_keyboard/issues/97).
+- Note that debug/print output **will not** appear in *hid_listen* during matrix_init(), or at any time prior to Boot Magic initialization.
 
 ## Linux or UNIX like system requires Super User privilege
 Just use 'sudo' to execute *hid_listen* with privilege.
