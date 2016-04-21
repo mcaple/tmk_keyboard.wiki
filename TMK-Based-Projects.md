@@ -30,7 +30,7 @@ See https://github.com/tmk/tmk_keyboard/issues/173
 **[mcdox](https://github.com/DavidMcEwan/mcdox)**
 - https://github.com/DavidMcEwan/tmk_keyboard/tree/master/keyboard/mcdox
 
-** Microsoft Sculpt Ergonomic Desktop keyboard **
+**Microsoft Sculpt Ergonomic Desktop keyboard**
 - https://github.com/blttll/tmk_keyboard/tree/master/keyboard/sculpt
 
 ### converters
