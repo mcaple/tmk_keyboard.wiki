@@ -34,3 +34,6 @@ See https://github.com/tmk/tmk_keyboard/issues/173
 - https://github.com/blttll/tmk_keyboard/tree/master/keyboard/sculpt
 
 ### converters
+**M0110 to Bluetooth by AEChadwick**
+- https://geekhack.org/index.php?topic=67087.0
+- https://github.com/AEChadwick/m0110_usb_bluefruit
