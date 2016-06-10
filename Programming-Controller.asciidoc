@@ -26,7 +26,9 @@ image::http://i.imgur.com/FxqmtWv.png[open command prompt]
 
 Note that your folder path is showed in comand prompt. And type and run above commands line by line. Optionally you can drag and drop your firmware file from File Explorer to Command prompt window instead of typing long file path.
 
-image::http://i.imgur.com/Fpc80yl.png[commands]
+image::http://i.imgur.com/Fpc80yl.png[commands, link="http://i.imgur.com/SvfcECQ.jpg"]
+
+Click to see image at full resolution.
 
 
 
@@ -60,6 +62,7 @@ image::http://i.imgur.com/4zVRu0E.png[done]
 Now device is ready for programming.
 
 image::http://i.imgur.com/tb0Nx4D.png[enabled device]
+
 
 
 ==== Driver uninstall
