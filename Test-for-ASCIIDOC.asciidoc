@@ -1,4 +1,6 @@
+.dfu-programmer
 
+https://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.7.2/
 
 
 .Makefile
