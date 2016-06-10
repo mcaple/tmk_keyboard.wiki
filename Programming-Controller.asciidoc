@@ -1,0 +1,15 @@
+= Windows
+
+== Atmel AVR
+
+=== dfu-programmer for Windows
+Download dfu-programmer-win-0.7.2.zip and unzip it at Desktop for example.
+https://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.7.2/
+
+==== Driver install
+Plug-in your device and turn it into programming mode, for example, by pressing button on controller board.
+
+image::http://i.imgur.com/6Nvj8rj.png
+
+
+Open dfu-programmer folder in File Explorer and select 'Open command prompt' from File menu.
