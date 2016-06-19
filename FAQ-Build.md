@@ -29,11 +29,11 @@ But to run `make` with root privilege is not good idea. Use former method as pos
 ## Do 'make clean' before 'make'
 You'll need `make clean` after you edit **config.h** or change options like `KEYMAP`.
 
-Frist remove all files made in previous build,
+First remove all files made in previous build,
 
     $ make clean
 
-then build new frimware. 
+then build new firmware. 
 
     $ make [KEYMAP=...]
 
@@ -60,7 +60,7 @@ This will be needed when you edit **config.h**.
 **Windows only.** Linux, OSX and other OS's doesn't require this. It looks like Windows keeps using driver installed when device was connected first time even after the device changes its configuration. To load proper drivers for new configuration you need to remove existent drivers from **Drvice Manager**.
 
 ### 3. Build with different VID:PID
-**Windows only.** If method 2. does't work fou you try this. Change Vendor ID or Product ID in **config.h** and build firmware. Windows should recognize it as whole new device and start drivers install process.
+**Windows only.** If method 2. does't work for you try this. Change Vendor ID or Product ID in **config.h** and build firmware. Windows should recognize it as whole new device and start drivers install process.
 
 ### 4. Just try other ports
 This will be useful and the easiest workaround for **Windows**.
