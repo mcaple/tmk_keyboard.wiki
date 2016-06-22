@@ -33,7 +33,7 @@ See https://github.com/tmk/tmk_keyboard/issues/173
 **Microsoft Sculpt Ergonomic Desktop keyboard**
 - https://github.com/blttll/tmk_keyboard/tree/master/keyboard/sculpt
 
-**bpiphany's controllers
+**[bpiphany's controllers](http://bathroomepiphanies.com/controllers/)**
 - https://github.com/BathroomEpiphanies/epiphanies_tmk_keyboard
 
 ### converters
