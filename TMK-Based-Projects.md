@@ -33,6 +33,9 @@ See https://github.com/tmk/tmk_keyboard/issues/173
 **Microsoft Sculpt Ergonomic Desktop keyboard**
 - https://github.com/blttll/tmk_keyboard/tree/master/keyboard/sculpt
 
+**bpiphany's controllers
+- https://github.com/BathroomEpiphanies/epiphanies_tmk_keyboard
+
 ### converters
 **M0110 to Bluetooth by AEChadwick**
 - https://geekhack.org/index.php?topic=67087.0
