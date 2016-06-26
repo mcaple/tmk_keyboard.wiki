@@ -60,3 +60,6 @@ A lots of vintage keyboard protocol supports
  
 ## Kinesis ergonomic keyboard firmware replacement[V-USB][LUFA][Ergo]
 - <https://github.com/chrisandreae/kinesis-firmware>
+
+## XT to USB NKRO converter Arduino sketch
+- <https://geekhack.org/index.php?topic=83036.msg2205518#msg2205518>
