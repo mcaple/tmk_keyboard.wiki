@@ -78,6 +78,9 @@ https://opensource.apple.com/source/IOHIDFamily/IOHIDFamily-606.1.7/IOHIDFamily/
 Use `KC_MFFD`(`KC_MEDIA_FAST_FORWARD`) and `KC_MRWD`(`KC_MEDIA_REWIND`) instead of `KC_MNXT` and `KC_MPRV`.
 See https://github.com/tmk/tmk_keyboard/issues/195 and https://github.com/tmk/tmk_keyboard/issues/332
 
+EDIT: they work on El Capitan. 2016/07/09
+https://github.com/tmk/tmk_keyboard/issues/332#issuecomment-231521504
+
 
 ## Keys supported in Mac OSX?
 You can know which keycodes are supported in OSX from this source code.
