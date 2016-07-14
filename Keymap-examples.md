@@ -1,4 +1,4 @@
-# Share your keymap idea here!
+# Share your keymap here!
 https://github.com/tmk/tmk_keyboard/issues/265
 
 ---
@@ -27,7 +27,7 @@ http://www.keyboard-layout-editor.com/#/gists/3f4485a4bef29532c9d25c522d221037
 Keymap code: https://gist.github.com/tmk/daa925e817cb2a80cd5bc55c4c7c81bd
 
 
-# Discussion
+# Share you idea here
 ## Space-Fn locking
 
 Would be great to make a space-fn keymap, with locking mecanism. If you need your secondary layer for one key, you "space-key" what you need. But if you need much more (say, you have numpad on the secondary layer) keystrokes, you space-lock it, use whatever strokes you need (make your computation on your virtual numpad), and unlock it when you're done. I think we could do it using:
