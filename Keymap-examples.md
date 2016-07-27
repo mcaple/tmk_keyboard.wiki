@@ -27,6 +27,10 @@ http://www.keyboard-layout-editor.com/#/gists/3f4485a4bef29532c9d25c522d221037
 Keymap code: https://gist.github.com/tmk/daa925e817cb2a80cd5bc55c4c7c81bd
 
 
+## Colemak and extended layout by DreymaR
+https://forum.colemak.com/topic/2158-dreymars-big-bag-of-keyboard-tricks-usb2usb-edition/#p18407
+
+
 # Share you idea here
 ## Space-Fn locking
 
