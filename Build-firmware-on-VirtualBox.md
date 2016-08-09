@@ -14,7 +14,7 @@ Import VM image from menu `File>Import Appliance...`
 
 How to build tmk
 ----------------
-Login in system with username `ubuntu` and password `ubuntu`.
+Login in system with username `ubuntu` and password `ubuntu`. You can use console in VirtualBox window or ssh client with IP address `127.0.0.1` and port `2222`. Use putty on Windows.
 
     $ cd tmk_keyboard
     $ git pull
