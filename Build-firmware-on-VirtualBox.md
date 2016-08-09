@@ -26,6 +26,7 @@ Plugin your keyboard or converter and turn it into bootloader mode(with pushing 
     $ make dfu
 
 or
+
     $ dfu-programmer.exe atmega32u4 erase --force
     $ dfu-programmer.exe atmega32u4 flash your_firmware.hex
     $ dfu-programmer.exe atmega32u4 reset
