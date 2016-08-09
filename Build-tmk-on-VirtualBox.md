@@ -9,7 +9,7 @@ Install VirtualBox.
 
 Import VM image from menu `File>Import Appliance...`
 
-- <TBD: image download link>
+- TBD: image download link
 
 
 How to build tmk
