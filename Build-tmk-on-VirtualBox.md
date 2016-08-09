@@ -7,6 +7,11 @@ Install VirtualBox.
 
 - https://www.virtualbox.org/wiki/Downloads
 
+Import VM image from menu `File>Import Appliance...`
+
+- <TBD: image download link>
+
+
 How to build tmk
 ----------------
 Login in system with username `ubuntu` and password `ubuntu`.
