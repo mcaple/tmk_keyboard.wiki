@@ -22,6 +22,9 @@ Open Bash window form start menu and install build tools.
 
 NOTE: dfu-programmer doesn't work :( You can not flash your microcontroller inside ubuntu unfotunately.
 
+You need Windows native tool like Atmel FLIP or dfu-programmer to program microcontroller.
+
+
 How to bild tmk
 ---------------
 Get source codes from github and place under your home folder or anywhere you want.
@@ -40,6 +43,8 @@ You can access the firmware under home folder through Explorer.
 
 Ubuntu files
 ------------
-This is invisible from Explorer, you can have to type the path directly in address bar.
+You can access all files on ubuntu under this holder.
 
     C:\Users\<yourname>\AppData\Local\lxss\
+
+But the holder is invisible from Explorer, you can have to type the path directly in address bar.
