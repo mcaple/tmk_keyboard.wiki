@@ -20,9 +20,7 @@ Open Bash window form start menu and install build tools.
     $ sudo apt-get install git
     $ sudo apt-get install make gcc-avr binuntils-avr avr-libc
 
-NOTE: dfu-programmer doesn't work :( You can not flash your microcontroller inside ubuntu unfotunately.
-
-You need Windows native tool like Atmel FLIP or dfu-programmer to program microcontroller.
+NOTE: dfu-programmer doesn't work :( You can not flash your microcontroller inside ubuntu unfotunately. You need Windows native tool like Atmel FLIP or dfu-programmer to program microcontroller.
 
 
 How to bild tmk
