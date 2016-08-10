@@ -1,9 +1,15 @@
 Welcome to the tmk_keyboard wiki!
 
 # Build firmware
-## Windows
+See this.
+- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md
+
+## For Windows users
+- [[Bash On Ubuntu On Windows10]]
+- [[Build firmware on VirtualBox]]
 
 
+# Other pages
 - [[TMK Own Projects]]
 - [[TMK Based Projects]]
 - [[Other Projects]]
