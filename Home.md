@@ -4,7 +4,7 @@ Welcome to the tmk_keyboard wiki!
 See this.
 - https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md
 
-## For Windows users
+## Build on Windows
 - [[Bash On Ubuntu On Windows10]]
 - [[Build firmware on VirtualBox]]
 
