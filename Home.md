@@ -9,19 +9,5 @@ See this.
 - [[Build firmware on VirtualBox]]
 
 
-# Other pages
-- [[TMK Own Projects]]
-- [[TMK Based Projects]]
-- [[Other Projects]]
-- [[FAQ]]
-- [[FAQ/Build]]
-- [[FAQ/Keymap]]
+# Keymap Editor
 - [Keymap Editor](http://tmk.github.io/tmk_keyboard/editor/index.html) (beta)
-- [[Compatible Microcontrollers]]
-- [[HHKB Alt controller]]
-- [[mbed/cortex porting]]
-- [[Keymap examples]]
-- [[Embedding]]
-
-
-- [[Test for ASCIIDOC]]
