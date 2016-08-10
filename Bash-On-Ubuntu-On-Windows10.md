@@ -24,8 +24,8 @@ Open Bash window form start menu and install build tools.
     $ sudo apt-get install make gcc-avr binuntils-avr avr-libc
 
 
-How to bild tmk
----------------
+How to build tmk
+----------------
 Get source codes from github and place under your home folder or anywhere you want.
 
     $ cd /mnt/c/Users/<yourname>
