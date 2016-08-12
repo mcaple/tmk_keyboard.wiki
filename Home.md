@@ -1,7 +1,7 @@
 Welcome to the tmk_keyboard wiki!
 
 # Build firmware
-See this.
+Read this first.
 - https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md
 
 ## Build on Windows
