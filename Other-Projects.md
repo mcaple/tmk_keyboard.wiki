@@ -25,6 +25,7 @@ Keyboard Firmware Projects other than TMK
  
 ## ps2avr[PS/2][AVR]
 - <http://sourceforge.net/projects/ps2avr/>
+- <https://github.com/showjean/ps2avrU>
  
 ## ErgoDox[Ergo][Split][USB][AVR]
 - <http://geekhack.org/index.php?topic=22780.0>
