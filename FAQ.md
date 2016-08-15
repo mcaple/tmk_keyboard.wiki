@@ -216,7 +216,7 @@ https://geekhack.org/index.php?topic=14290.msg1563867#msg1563867
 
 
 ## USB 3 compatibility
-I heard some people have a problem with USB 3 port, try USB 2 port.
+I heard some people have a problem with USB 3 ports, try a USB 2 port or attach via a USB 2 hub.
 
 
 ## Mac compatibility
