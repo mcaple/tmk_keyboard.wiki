@@ -18,6 +18,8 @@ See https://github.com/tmk/tmk_keyboard/issues/173
 **P60**: [DIY wired 60% keyboard](https://imgur.com/a/zwsDN) by [p3lim](https://github.com/p3lim).
 - https://github.com/p3lim/keyboard_firmware
 
+**ISO50**: [ISO-inspired 50% DIY keyboard](https://github.com/trebb/iso50).
+
 **Nerd, Kitten Paw, Lightsaber, Phantom, Lightpad, Ergodox** on [xauser](https://github.com/xauser)'s repository
 - https://github.com/xauser/tmk_keyboard/tree/xauser
 
