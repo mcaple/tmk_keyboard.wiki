@@ -11,3 +11,14 @@ Read this first.
 
 # Keymap Editor
 - [Keymap Editor](http://tmk.github.io/tmk_keyboard/editor/index.html) (beta)
+
+
+# Debug
+## PJRC hid_listen
+You can get debug info with this tool.
+
+## Magic command
+### D
+### K
+### X
+https://www.pjrc.com/teensy/hid_listen.html
