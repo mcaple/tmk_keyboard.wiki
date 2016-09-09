@@ -19,17 +19,19 @@ You can get debug info with this tool.
 https://www.pjrc.com/teensy/hid_listen.html
 
 ## Magic command
-### `Magic + H`
+`Magic` keybind is `LShift + RShift` by default.
+
+- `Magic + H`
 Help
 
-### `Migic + V`
+- `Migic + V`
 Version and build options
 
-### `Magic + D`
+- `Magic + D`
 General debug print
 
-### `Magic + K`
+- `Magic + K`
 Keyboard report
 
-### `Magic + X`
+- `Magic + X`
 Matrix state
