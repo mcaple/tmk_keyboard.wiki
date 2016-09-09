@@ -18,7 +18,7 @@ Read this first.
 You can get debug info with this tool.
 https://www.pjrc.com/teensy/hid_listen.html
 
-## Magic command
+## Magic commands for debug
 `Magic` keybind is `LShift + RShift` by default.
 
 - `Magic + H`
