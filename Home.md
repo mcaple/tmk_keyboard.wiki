@@ -16,9 +16,20 @@ Read this first.
 # Debug
 ## PJRC hid_listen
 You can get debug info with this tool.
+https://www.pjrc.com/teensy/hid_listen.html
 
 ## Magic command
-### D
-### K
-### X
-https://www.pjrc.com/teensy/hid_listen.html
+### `Magic + H`
+Help
+
+### `Migic + V`
+Version and build options
+
+### `Magic + D`
+General debug print
+
+### `Magic + K`
+Keyboard report
+
+### `Magic + X`
+Matrix state
