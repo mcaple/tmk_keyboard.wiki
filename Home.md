@@ -10,7 +10,7 @@ Read this first.
 
 
 # Keymap Editor
-- [Keymap Editor](http://tmk.github.io/tmk_keyboard/editor/index.html)
+- [Keymap Editor](http://tmk.github.io/tmk_keyboard/editor/index.html) for TMK products
 
 
 # Debug
