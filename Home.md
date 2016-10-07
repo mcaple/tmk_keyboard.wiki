@@ -12,11 +12,23 @@ Read this first.
 
 # Flash firmware
 ## Atmel FLIP for Windows
-- http://www.atmel.com/tools/FLIP.aspx
-- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#flip-gui-tutorial
+Download from: http://www.atmel.com/tools/FLIP.aspx
+
+1. On menu bar click **Device** -> **Select**, then choose your chip name. (In most cases **ATmega32U2** or **ATmega32U4**)
+2. On menu bar click **Settings** -> **Communication** -> **USB**, then click **Open** button on **USB Port Connection** dialog. At this point you'll have to plug into USB and start bootloader.
+3. On menu bar click **File** -> **Load HEX File**, then select your firmware hex file on File Selector dialog.
+4. On **Operations Flow** panel click **Run** button to load the firmware binary to the chip. Note that you should keep **Erase**, **Blank Check**, **Program** and **Verify** check boxes selected.
+5. Re-plug USB cord or click **Start Application** button to restart your controller.
+Done.
+
+See also [FLIP instructions](http://www.atmel.com/Images/doc7769.pdf) if needed.
+
+#### Troubleshoot: **FLIP: AtLibUsbDfu.dll not found**
+Remove current driver and re-install one FLIP provides from DeviceManager of WIndows. See [this](http://imgur.com/a/bnwzy).
+
 
 ## dfu-programmer for Windows, Mac and Linux
-- http://dfu-programmer.github.io/
+Install `dfu-programmer` with package manager or get from here: http://dfu-programmer.github.io/
 
 To flash firmware run these lines.
 ```
