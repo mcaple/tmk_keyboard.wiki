@@ -3,14 +3,35 @@ Welcome to the tmk_keyboard wiki!
 # Build firmware
 Read this first.
 - https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md
+- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#build-firmware
 
 ## Build on Windows
 - [[Bash On Ubuntu On Windows10]]
 - [[Build firmware on VirtualBox]]
 
 
+# Flash firmware
+## Atmel FLIP for Windows
+- http://www.atmel.com/tools/FLIP.aspx
+- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#flip-gui-tutorial
+
+## dfu-programmer for Windows, Mac and Linux
+- http://dfu-programmer.github.io/
+
+To flash firmware run these lines.
+```
+$ dfu-programmer <controller> erase --force
+$ dfu-programmer <controller> flash <your_firmware.hex>
+$ dfu-programmer <controller> reset
+```
+`<controller>` part will be **atmega32u4**(for HHKB Alt Controllers) or **atmega32u2**(for Converters). See manual of the command for the detail. On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
+
+
+
+
 # Keymap Editor
 - [Keymap Editor](http://tmk.github.io/tmk_keyboard/editor/index.html) for TMK products
+
 
 # TMK Products
 - [HHKB Alt Controlers](https://geekhack.org/index.php?topic=71517.0)
