@@ -32,9 +32,9 @@ Plugin your keyboard or converter and turn it into bootloader mode(with pushing 
 
     $ make dfu
 
-`make` command may vary and need options refer `README` of each project.
+Note that `make` command may vary and need options refer `README` of each project.
 
-or
+or use `dfu-programmer` directly like
 
     $ dfu-programmer atmega32u4 erase --force
     $ dfu-programmer atmega32u4 flash your_firmware.hex
