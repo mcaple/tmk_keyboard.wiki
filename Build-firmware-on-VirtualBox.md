@@ -32,7 +32,7 @@ Plugin your keyboard or converter and turn it into bootloader mode(with pushing 
 
     $ make dfu
 
-`make` command may vary and need options refer `README` of each projects.
+`make` command may vary and need options refer `README` of each project.
 
 or
 
