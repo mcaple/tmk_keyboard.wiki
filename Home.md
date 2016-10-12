@@ -30,11 +30,11 @@ Remove current driver and re-install one FLIP provides from DeviceManager of WIn
 ## dfu-programmer for Windows, Mac and Linux
 Install `dfu-programmer` with package manager or get from here: http://dfu-programmer.github.io/
 
-To flash firmware run these lines.
+To flash firmware run three commands in terminal(Cmd for Windows/Terminal.app for Mac).
 ```
-$ dfu-programmer <controller> erase --force
-$ dfu-programmer <controller> flash <your_firmware.hex>
-$ dfu-programmer <controller> reset
+dfu-programmer <controller> erase --force
+dfu-programmer <controller> flash <your_firmware.hex>
+dfu-programmer <controller> reset
 ```
 `<controller>` part will be **atmega32u4**(for HHKB Alt Controllers) or **atmega32u2**(for Converters). See manual of the command for the detail. On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
