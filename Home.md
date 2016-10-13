@@ -6,8 +6,8 @@ Read this first.
 - https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#build-firmware
 
 ## Build on Windows
+- [[Build firmware on VirtualBox]] (recommended)
 - [[Bash On Ubuntu On Windows10]]
-- [[Build firmware on VirtualBox]]
 
 
 # Flash firmware
