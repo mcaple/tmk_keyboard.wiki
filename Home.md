@@ -1,5 +1,10 @@
 Welcome to the tmk_keyboard wiki!
 
+# TMK Keymap Editor
+You can edit keymap and download firmware with web browser. Keymap editor is available for TMK products.
+- http://www.tmk-kbd.com/tmk_keyboard/editor/
+- [[Keymap Editor]]
+
 # Build firmware
 Read this first.
 - https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md
