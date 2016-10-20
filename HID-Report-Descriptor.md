@@ -98,3 +98,8 @@ On Windows
 ----------
 Not tested.
 - http://www.thesycon.de/eng/usb_descriptordumper.shtml
+
+
+USB NKRO Descriptor
+-------------------
+[[Soarer's Converter Descriptor]]
