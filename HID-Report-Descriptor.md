@@ -97,7 +97,7 @@ And dump descriptor and parse it
 ## On Windows
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 
-- http://www.thesycon.de/eng/usb_descriptordumper.shtml (doesn't dump Report Descriptor)
+- ~~http://www.thesycon.de/eng/usb_descriptordumper.shtml~~ (doesn't dump Report Descriptor)
 
 
 
