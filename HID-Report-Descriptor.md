@@ -1,5 +1,6 @@
-lsusb on Linux     
--------------- 
+# How to dump report descriptor
+
+## lsusb on Linux     
 http://www.slashdev.ca/2010/05/08/get-usb-report-descriptor-with-linux/
 
 Find vendor id of device interested(046d)
@@ -53,8 +54,7 @@ Bind the deivce and it starts working again
     # exit
 
     
-usbhid-dump on Linux
---------------------
+## usbhid-dump on Linux
 https://github.com/DIGImend/usbhid-dump
              
 To install on debian system
@@ -94,12 +94,12 @@ And dump descriptor and parse it
     ...
  
 
-On Windows
-----------
-Not tested.
-- http://www.thesycon.de/eng/usb_descriptordumper.shtml
+## On Windows
+- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
+
+- http://www.thesycon.de/eng/usb_descriptordumper.shtml (doesn't dump Report Descriptor)
 
 
-USB NKRO Descriptor
--------------------
+
+# USB NKRO Descriptor
 [[Soarer's Converter Descriptor]]
