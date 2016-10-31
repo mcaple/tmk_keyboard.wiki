@@ -19,6 +19,9 @@ See https://github.com/tmk/tmk_keyboard/issues/173
 - https://github.com/p3lim/keyboard_firmware
 
 **ISO50**: [ISO-inspired 50% DIY keyboard](https://github.com/trebb/iso50).
+- [hand-wired](http://imgur.com/a/XgsYZ) or
+- [PCB-based](http://imgur.com/a/m9RCg)
+- The PCB-based variant has its diodes in an unusual orientation (cathodes connected to columns).
 
 **Nerd, Kitten Paw, Lightsaber, Phantom, Lightpad, Ergodox** on [xauser](https://github.com/xauser)'s repository
 - https://github.com/xauser/tmk_keyboard/tree/xauser
