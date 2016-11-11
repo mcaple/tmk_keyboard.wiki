@@ -11,6 +11,8 @@ Read this first.
 - https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#build-firmware
 
 ## Build on Windows
+Don't use WinAVR with TMK anymore unless you know what you are doing and can help yourself.
+
 - [[Build firmware on VirtualBox]] (recommended)
 - [[Bash On Ubuntu On Windows10]]
 
