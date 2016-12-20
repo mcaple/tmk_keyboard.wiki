@@ -43,9 +43,7 @@ Remove current driver and re-install one FLIP provides from DeviceManager of WIn
 
 
 ## dfu-programmer for Windows, Mac and Linux
-Install `dfu-programmer` with package manager or get from here: http://dfu-programmer.github.io/
-
-See [[dfu-programmer-for-Windows]] for install on Windows.
+Install `dfu-programmer` with package manager like Brew, Mac Port or apt. Or refer http://dfu-programmer.github.io/ directly. For Windows see [[dfu-programmer-for-Windows]].
 
 To flash firmware run three commands in terminal(cmd.exe for Windows/Terminal.app for Mac).
 ```
