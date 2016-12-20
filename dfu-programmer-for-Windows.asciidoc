@@ -32,4 +32,4 @@ Click to see image at full resolution.
 
 
 == Driver install
-<<Driver-install-for-AVR-on-Windows.adoc>>
+[[Driver-install-for-AVR-on-Windows.adoc]]
