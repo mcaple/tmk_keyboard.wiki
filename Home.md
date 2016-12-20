@@ -1,5 +1,10 @@
 Welcome to the tmk_keyboard wiki!
 
+# TMK Products
+- [HHKB Alt Controlers](https://geekhack.org/index.php?topic=71517.0)
+- [Converters](https://geekhack.org/index.php?topic=72052.0)(USB-USB, PS/2, ADB, NeXT, M0110, IBM4704, SUN, X68K...)
+- [Alps64 PCB](https://geekhack.org/index.php?topic=69740.0)(60% keyboard for Alps SKCM/SKCL)
+
 # TMK Keymap Editor
 Keymap editor is available for TMK products. You can edit keymap and download firmware with web browser, you don't have to build firmware from source code.
 - http://www.tmk-kbd.com/tmk_keyboard/editor/
@@ -50,14 +55,7 @@ dfu-programmer <controller> reset
 
 
 
-# Keymap Editor
-- [Keymap Editor](http://tmk.github.io/tmk_keyboard/editor/index.html) for TMK products
 
-
-# TMK Products
-- [HHKB Alt Controlers](https://geekhack.org/index.php?topic=71517.0)
-- [Converters](https://geekhack.org/index.php?topic=72052.0)(USB-USB, PS/2, ADB, NeXT, M0110, IBM4704, SUN, X68K...)
-- [Alps64 PCB](https://geekhack.org/index.php?topic=69740.0)(60% keyboard for Alps SKCM/SKCL)
 
 
 # Debug
