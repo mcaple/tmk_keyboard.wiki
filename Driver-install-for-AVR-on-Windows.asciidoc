@@ -1,12 +1,16 @@
-You have to install dfu-programmer or Atmel FLIP, frist.
+== Get driver
+You have to install dfu-programmer or Atmel FLIP, frist. Those packages include virtually identical driver you can use the flash tools either without replacing driver.
+
 
 == Start bootloader
 You need to start bootloader and find it in Device Manager before intall driver.
 
 With TMK products you can plug in your device and press button on it to start bootloader. But it depends on device in fact you may need to consult with supplier or manual of your device.
 
+
 == Open Device Manager
 Right click on Widnows start button and select 'Device Manager' from popup menu. Or press `Windows+R` and type `devmgmt.msc`.
+
 
 == Device name
 Before install you can find your device under 'Other Devices'.
