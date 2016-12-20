@@ -35,8 +35,11 @@ Done.
 
 See also [FLIP instructions](http://www.atmel.com/Images/doc7769.pdf) if needed.
 
-#### Troubleshoot: **FLIP: AtLibUsbDfu.dll not found**
-Remove current driver and re-install one FLIP provides from DeviceManager of WIndows. See [this](http://imgur.com/a/bnwzy).
+### Driver install
+See [[Driver-install-on-Windows]].
+
+### Troubleshoot: **FLIP: AtLibUsbDfu.dll not found**
+Remove current driver and re-install one FLIP provides from DeviceManager of WIndows. See [this](http://imgur.com/a/bnwzy) or [[Driver-install-on-Windows#troubleshooting]]
 
 
 ## dfu-programmer for Windows, Mac and Linux
