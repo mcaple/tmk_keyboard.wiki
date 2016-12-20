@@ -1,7 +1,7 @@
 Welcome to the tmk_keyboard wiki!
 
 # TMK Keymap Editor
-You can edit keymap and download firmware with web browser. Keymap editor is available for TMK products.
+Keymap editor is available for TMK products. You can edit keymap and download firmware with web browser, you don't have to build firmware from source code.
 - http://www.tmk-kbd.com/tmk_keyboard/editor/
 - [[Keymap Editor]]
 
@@ -36,6 +36,8 @@ Remove current driver and re-install one FLIP provides from DeviceManager of WIn
 
 ## dfu-programmer for Windows, Mac and Linux
 Install `dfu-programmer` with package manager or get from here: http://dfu-programmer.github.io/
+
+See [[dfu-programmer-for-Windows]] for install on Windows.
 
 To flash firmware run three commands in terminal(cmd.exe for Windows/Terminal.app for Mac).
 ```
