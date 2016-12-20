@@ -1,0 +1,71 @@
+You have to install dfu-programmer or Atmel FLIP, frist.
+
+== Start bootloader
+You need to start bootloader and find it in Device Manager before intall driver.
+
+With TMK products you can plug in your device and press button on it to start bootloader. But it depends on device in fact you may need to consult with supplier or manual of your device.
+
+== Open Device Manager
+Right click on Widnows start button and select 'Device Manager' from popup menu. Or press `Windows+R` and type `devmgmt.msc`.
+
+== Device name
+Before install you can find your device under 'Other Devices'.
+
+image::http://i.imgur.com/HbWkXbE.png?1[Before install]
+
+After install it will be located under 'LibUSB-Win32 Devices'.
+
+image::http://i.imgur.com/Kg8SAnV.png?1[After install]
+
+
+== Troubleshooting
+Reinstall driver. You have to uninstall driver first.
+
+
+== Driver install
+You will see an entry like picture below, in this case its name is `ATmega32U2 DFU`.
+
+image::http://i.imgur.com/6f1NsCX.png[disabled device]
+
+Right click on the entry and select 'Update Driver Software...'.
+
+image::http://i.imgur.com/6Nvj8rj.png[update driver]
+
+Select 'Browse my computer for driver software' here.
+
+image::http://i.imgur.com/Ul7PkbX.png[search driver]
+
+Select the folder of dfu-programmer you unzipped
+
+image::http://i.imgur.com/STgFMQS.png[select folder(dfu-programmer)]
+
+or installed folder of Atmel FLIP.
+
+image::http://i.imgur.com/NIe6Tpx.png?1[select forlder(FLIP)]
+
+Then install.
+
+image::http://i.imgur.com/KFuOSCA.png[install driver]
+
+Installed.
+
+image::http://i.imgur.com/4zVRu0E.png[done]
+
+Now device is ready for programming.
+
+image::http://i.imgur.com/tb0Nx4D.png[enabled device]
+
+
+
+== Driver uninstall
+Right click on the entry and select 'Uninstall'.
+
+image::http://i.imgur.com/jiZGn3l.png[uninstall]
+
+Check 'Delete the driver ...' box and click 'OK' to proceed.
+
+image::http://i.imgur.com/U3tCcjc.png[confirm]
+
+Now your device should be located under 'Other devices' and ready to install driver.
+
+image::http://i.imgur.com/6f1NsCX.png[not installed]
