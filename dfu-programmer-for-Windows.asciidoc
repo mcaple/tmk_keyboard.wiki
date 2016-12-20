@@ -32,4 +32,4 @@ Click to see image at full resolution.
 
 
 == Driver install
-link:Driver-install-for-AVR-on-Windows[this]
+See link:Driver-install-for-AVR-on-Windows[this] .
