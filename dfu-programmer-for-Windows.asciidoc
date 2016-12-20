@@ -32,47 +32,4 @@ Click to see image at full resolution.
 
 
 == Driver install
-Plug-in your device and turn it into programming mode, for example, by pressing button on controller board.
-
-You will see an entry like this, its name may be `ATmega32U4 DFU` or other depending on your controller.
-
-image::http://i.imgur.com/6f1NsCX.png[disabled device]
-
-Right click on the entry and select 'Update Driver Software...'.
-
-image::http://i.imgur.com/6Nvj8rj.png[update driver]
-
-Select 'Browse my computer for driver software' here.
-
-image::http://i.imgur.com/Ul7PkbX.png[search driver]
-
-Select the folder you unzipped.
-
-image::http://i.imgur.com/STgFMQS.png[select folder]
-
-Then install.
-
-image::http://i.imgur.com/KFuOSCA.png[install driver]
-
-Installed.
-
-image::http://i.imgur.com/4zVRu0E.png[done]
-
-Now device is ready for programming.
-
-image::http://i.imgur.com/tb0Nx4D.png[enabled device]
-
-
-
-== Driver uninstall
-Right click on the entry and select 'Uninstall'.
-
-image::http://i.imgur.com/jiZGn3l.png[uninstall]
-
-Check 'Delete the driver ...' box and click 'OK' to proceed.
-
-image::http://i.imgur.com/U3tCcjc.png[confirm]
-
-Now your device should be located under 'Other devices' and ready to install driver.
-
-image::http://i.imgur.com/6f1NsCX.png[not installed]
+See [[Driver-install-for-AVR-on-Windows]] .
