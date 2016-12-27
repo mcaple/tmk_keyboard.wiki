@@ -7,7 +7,7 @@ You can build tmk_keyboard firmware with Bash on Windows.
 - https://msdn.microsoft.com/en-us/commandline/wsl/about
 - https://github.com/Microsoft/BashOnWindows
 
-**NOTE: dfu-programmer doesn't work :(** at this time at least. You can not flash your microcontroller inside ubuntu unfotunately. You need Windows native tool like Atmel FLIP or dfu-programmer to program microcontroller.
+**NOTE: dfu-programmer doesn't work in Ubuntu on Windows 10 :(** at this time at least. You can not flash your microcontroller inside ubuntu unfotunately. You need Windows native tool like Atmel FLIP or dfu-programmer to program microcontroller.
 
 
 How to enable it 
