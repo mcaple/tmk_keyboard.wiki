@@ -1,7 +1,5 @@
 Bash on Ubuntu on Windows 10 for tmk build
 ===========================================
-2016/08/09
-
 You can build tmk_keyboard firmware with Bash on Windows.
 
 - https://msdn.microsoft.com/en-us/commandline/wsl/about
