@@ -20,18 +20,22 @@ Install tools
 Open Bash window form start menu and install build tools.
 
     $ sudo apt-get update
-    $ sudo apt-get install git
-    $ sudo apt-get install make gcc-avr binuntils-avr avr-libc
+    $ sudo apt-get upgrade
+    $ sudo apt-get install -y git unzip build-essential
+    $ sudo apt-get install -y make gcc-avr avr-libc binutils-avr dfu-programmer
+    $ sudo apt-get install -y binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib dfu-util
+    $ sudo apt-get autoremove
+    $ sudo apt-get clean
 
 
 How to build tmk
 ----------------
-Get source codes from github and place under your home folder or anywhere you want.
+Get source codes from github and place under your home folder.
 
     $ cd /mnt/c/Users/<yourname>
     $ git clone https://github.com/tmk/tmk_keyboard.git
 
-And build it.
+And build firmware, for example.
 
     $ cd tmk_keyboard/keyboard/hhkb
     $ make
