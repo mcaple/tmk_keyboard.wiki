@@ -23,13 +23,17 @@ Don't use WinAVR with TMK anymore unless you know what you are doing and can hel
 - [Atmel AVR toolchain + Cygwin/MinGW](https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#1-install-tools)
 
 ## Build on Mac
-You can setup tools for AVR with [Homebrew](http://brew.sh/) by following commands.
+You can setup tools for AVR with [Homebrew](http://brew.sh/) by following commands. And refer to [build doc](https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#build-firmware).
+
 
 ```
 brew tap osx-cross/avr
 brew install avr-libc
 brew install dfu-programmer
 ```
+
+[MacPorts](https://www.macports.org/), [CrossPack](https://obdev.at/products/crosspack/index.html) or [[Build firmware on VirtualBox]] may be option if you want.
+
 
 
 # Flash firmware
