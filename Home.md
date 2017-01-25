@@ -22,6 +22,15 @@ Don't use WinAVR with TMK anymore unless you know what you are doing and can hel
 - [[Bash On Ubuntu On Windows10]]
 - [Atmel AVR toolchain + Cygwin/MinGW](https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#1-install-tools)
 
+## Build on Mac
+You can setup tools for AVR with [Homebrew](http://brew.sh/) by following commands.
+
+```
+brew tap osx-cross/avr
+brew install avr-libc
+brew install dfu-programmer
+```
+
 
 # Flash firmware
 ## Atmel FLIP for Windows
