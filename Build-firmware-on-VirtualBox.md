@@ -1,4 +1,4 @@
-You can buld tmk and program/flash microcontroller with ubutu environment on VirtualBox.
+You can build tmk and program/flash microcontroller with Ubuntu environment on VirtualBox.
 
 
 Requirement
