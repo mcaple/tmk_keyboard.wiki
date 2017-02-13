@@ -64,7 +64,7 @@ To install on debian system
 
 And dump descriptor and parse it
 
-    $ sudo usbhid-dump -d046d -i0
+    $ sudo usbhid-dump -d046d -i255
     001:005:000:DESCRIPTOR         1468982571.405056
      05 01 09 02 A1 01 09 01 A1 00 05 09 19 01 29 08
      15 00 25 01 95 08 75 01 81 02 95 00 81 03 06 00
@@ -72,7 +72,7 @@ And dump descriptor and parse it
      38 15 81 25 7F 75 08 95 01 81 06 09 30 09 31 16
      01 F8 26 FF 07 75 0C 95 02 81 06 C0 C0          
              
-    $ sudo usbhid-dump -d046d -i0 |grep -v : | xxd -r -p | hidrd-convert -o spec
+    $ sudo usbhid-dump -d046d -i255 |grep -v : | xxd -r -p | hidrd-convert -o spec
     Usage Page (Desktop),               ; Generic desktop controls (01h)
     Usage (Mouse),                      ; Mouse (02h, application collection)
     Collection (Application),
