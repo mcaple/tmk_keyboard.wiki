@@ -44,24 +44,34 @@ Old vintage mechanical keyboards occasionally have lock switches but modern ones
 
 
 ## Input special charactors other than ASCII like Cédille 'Ç'
-NO UNIVERSAL METHOD TO INPUT THOSE WORKS OVER ALL SYSTEMS. You have to define **MACRO** in way specific to your OS or layout.
+NO UNIVERSAL INPUT METHOD THAT WORKS OVER ALL SYSTEMS. It depends largely on your OS, keyboard layout and settings.
+X
 
 See this post for example **MACRO** code.
 
 http://deskthority.net/workshop-f7/tmk-keyboard-firmware-collection-t4478-120.html#p195620
 
-On **Windows** you can use `AltGr` key or **Alt code**.
+### Layout
 - http://en.wikipedia.org/wiki/AltGr_key
-- http://en.wikipedia.org/wiki/Alt_code
 
-On **Mac** OS defines `Option` key combinations.
-- http://en.wikipedia.org/wiki/Option_key#Alternative_keyboard_input
 
-On **Xorg** you can use `compose` key, instead.
-- http://en.wikipedia.org/wiki/Compose_key
+### Unicode input
+Key sequence for Unicode input differs between OS's. You need to define **MACRO** in keymap to input the key sequence.
 
-And see this for **Unicode** input.
-- http://en.wikipedia.org/wiki/Unicode_input
+http://en.wikipedia.org/wiki/Unicode_input
+
+- **Xorg**: `Ctrl` + `Shift` + `u`, Unicode, `Enter`
+- **Mac**: Hold down `Option`, Unicode, then release `Option`
+- **Windows**: Hold down `Alt`, `Keypad +`, Unicode, then release `Alt`
+
+You need to edit registry to enable this on Windows. See this. https://en.wikipedia.org/wiki/Unicode_input#In_Microsoft_Windows
+
+### Other methods
+These methods are specific to OS too.
+
+- Alt code on **Windows**: http://en.wikipedia.org/wiki/Alt_code
+- `Option` key on **Mac**: http://en.wikipedia.org/wiki/Option_key#Alternative_keyboard_input
+- `Compose` key on **Xorg**: http://en.wikipedia.org/wiki/Compose_key
 
 
 ## Apple/Mac keyboard Fn
