@@ -46,7 +46,7 @@ Old vintage mechanical keyboards occasionally have lock switches but modern ones
 ## Input special charactors other than ASCII like Cédille 'Ç'
 NO UNIVERSAL INPUT METHOD THAT WORKS OVER ALL SYSTEMS. It depends largely on your OS and keyboard layout.
 
-### Keyboard Layout
+### 1. Keyboard Layout
 Some keyboard layouts support language specific charactor input with `AltGr` key. `AltGr` key is equivalent to `Right Alt` generally. http://en.wikipedia.org/wiki/AltGr_key
 
 How to input a charactor is diffrent between keyboard layouts. For example you can register 'ç' just with `9` key without any modifier in French AZERTY layout. But using this layout won't be a solution in many cases here.
@@ -61,7 +61,7 @@ https://en.wikipedia.org/wiki/Dead_key
 
 For other language layouts you can find here. https://en.wikipedia.org/wiki/AltGr_key#Function
 
-### Unicode input
+### 2. Unicode input
 Key sequence for Unicode input differs between OS's. You need to use keymap **MACRO** in keymap to input the key sequence.
 
 http://en.wikipedia.org/wiki/Unicode_input
@@ -70,9 +70,11 @@ http://en.wikipedia.org/wiki/Unicode_input
 - **Mac**: Hold down `Option`, Unicode, then release `Option`
 - **Windows**: Hold down `Alt`, `Keypad +`, Unicode, then release `Alt`
 
+You can search code point for Unicode charactor here. https://unicode-table.com/en/
+
 You need to edit registry to enable this on Windows. See this. https://en.wikipedia.org/wiki/Unicode_input#In_Microsoft_Windows
 
-### Other methods
+### 3. Other methods
 These methods are specific to OS too.
 
 - Alt code on **Windows**: http://en.wikipedia.org/wiki/Alt_code
