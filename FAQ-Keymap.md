@@ -44,19 +44,25 @@ Old vintage mechanical keyboards occasionally have lock switches but modern ones
 
 
 ## Input special charactors other than ASCII like Cédille 'Ç'
-NO UNIVERSAL INPUT METHOD THAT WORKS OVER ALL SYSTEMS. It depends largely on your OS, keyboard layout and settings.
-X
+NO UNIVERSAL INPUT METHOD THAT WORKS OVER ALL SYSTEMS. It depends largely on your OS and keyboard layout.
 
-See this post for example **MACRO** code.
+### Keyboard Layout
+Some keyboard layouts support language specific charactor input with `AltGr` key. `AltGr` key is equivalent to `Right Alt` generally. http://en.wikipedia.org/wiki/AltGr_key
 
-http://deskthority.net/workshop-f7/tmk-keyboard-firmware-collection-t4478-120.html#p195620
+How to input a charactor is diffrent between keyboard layouts. For example you can register 'ç' just with `9` key without any modifier in French AZERTY layout. But using this layout won't be a solution in many cases here.
 
-### Layout
-- http://en.wikipedia.org/wiki/AltGr_key
+**'US international'** layout will be useful if you prefer ANSI keyboard layout basically, you can type 'ç' with `AltGr` + `,`. See this for detail. https://en.wikipedia.org/wiki/QWERTY#US-International
 
+You can use **Modified key** action such as `ACTION_MODS_KEY(MOD_RALT, KC_COMMA)` in keymap.
+https://github.com/tmk/tmk_core/blob/master/doc/keymap.md#212-modified-key
+
+Some charactors require 'dead key' sequence such as `AltGr` + `6`, `a` to get 'â'. In this case you have to define keymap **MACRO** for this purpose.
+https://en.wikipedia.org/wiki/Dead_key
+
+For other language layouts you can find here. https://en.wikipedia.org/wiki/AltGr_key#Function
 
 ### Unicode input
-Key sequence for Unicode input differs between OS's. You need to define **MACRO** in keymap to input the key sequence.
+Key sequence for Unicode input differs between OS's. You need to use keymap **MACRO** in keymap to input the key sequence.
 
 http://en.wikipedia.org/wiki/Unicode_input
 
