@@ -38,8 +38,15 @@ brew install dfu-programmer
 
 # Flash firmware
 ## Atmel FLIP for Windows
+
+### FLIP install
 Download from: http://www.atmel.com/tools/FLIP.aspx
 
+### Driver install
+See [[Driver-install-on-Windows]].
+
+### How to use FLIP
+0. Boot your device into **programming mode or bootloader**. Usually you can start bootloader with pressing program button or specific key combo, consult with document of your device.
 1. On menu bar click **Device** -> **Select**, then choose your chip name. (In most cases **ATmega32U2** or **ATmega32U4**)
 2. On menu bar click **Settings** -> **Communication** -> **USB**, then click **Open** button on **USB Port Connection** dialog. At this point you'll have to plug into USB and start bootloader.
 3. On menu bar click **File** -> **Load HEX File**, then select your firmware hex file on File Selector dialog.
@@ -49,11 +56,12 @@ Done.
 
 See also [FLIP instructions](http://www.atmel.com/Images/doc7769.pdf) if needed.
 
-### Driver install
-See [[Driver-install-on-Windows]].
+### Troubleshoot
+First, try to remove current driver and re-install from Device Manager. See [[Driver-install-on-Windows#troubleshooting]].
 
-### FLIP: AtLibUsbDfu.dll not found
-Remove current driver and re-install from Device Manager. See [[Driver-install-on-Windows#troubleshooting]].
+- FLIP: AtLibUsbDfu.dll not found
+- Could not open USB device
+
 
 
 ## dfu-programmer for Windows, Mac and Linux
