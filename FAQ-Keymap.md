@@ -29,7 +29,10 @@ For Modifier keys and layer actions you have to place `KC_TRANS` on same positio
 
 - https://github.com/tmk/tmk_core/blob/master/doc/keymap.md#31-momentary-switching
 - http://geekhack.org/index.php?topic=57008.msg1492604#msg1492604
+- https://github.com/tmk/tmk_keyboard/issues/105
 - https://github.com/tmk/tmk_keyboard/issues/248
+- https://github.com/tmk/tmk_keyboard/issues/397
+- https://github.com/tmk/tmk_keyboard/issues/441
 
 
 ## Mechanical Lock Switch Support
