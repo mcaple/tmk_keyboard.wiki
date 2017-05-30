@@ -34,7 +34,8 @@ For Modifier keys and layer actions you have to place `KC_TRANS` on same positio
 - https://github.com/tmk/tmk_keyboard/issues/397
 - https://github.com/tmk/tmk_keyboard/issues/441
 
-Fixed this problem at commit https://github.com/tmk/tmk_keyboard/commit/ba2883fd9ab040fc670ad729e6cddd4c67c8188c as of 2017/05/30.
+**Fixed this problem** at commit as of 2017/05/30.
+https://github.com/tmk/tmk_keyboard/commit/ba2883fd9ab040fc670ad729e6cddd4c67c8188c 
 
 
 ## Mechanical Lock Switch Support
