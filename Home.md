@@ -46,7 +46,7 @@ Download from: http://www.atmel.com/tools/FLIP.aspx
 See [[Driver-install-on-Windows]].
 
 ### How to use FLIP
-0. Boot your device into **programming mode or bootloader**. Usually you can start bootloader with pressing program button or specific key combo, consult with document of your device.
+0. Boot your device into **programming mode or bootloader**. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
 1. On menu bar click **Device** -> **Select**, then choose your chip name. (In most cases **ATmega32U2** or **ATmega32U4**)
 2. On menu bar click **Settings** -> **Communication** -> **USB**, then click **Open** button on **USB Port Connection** dialog. At this point you'll have to plug into USB and start bootloader.
 3. On menu bar click **File** -> **Load HEX File**, then select your firmware hex file on File Selector dialog.
@@ -73,7 +73,7 @@ dfu-programmer <controller> erase --force
 dfu-programmer <controller> flash <your_firmware.hex>
 dfu-programmer <controller> reset
 ```
-`<controller>` part will be **atmega32u4**(for HHKB Alt Controllers) or **atmega32u2**(for Converters). See manual of the command for the detail. On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
+Remove `--force` if you use **0.6.x** version. `<controller>` part will be **atmega32u4**(for HHKB Alt Controllers) or **atmega32u2**(for Converters). See manual of the command for the detail. On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
 
 
