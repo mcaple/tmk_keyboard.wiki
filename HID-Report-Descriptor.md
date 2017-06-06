@@ -103,3 +103,16 @@ And dump descriptor and parse it
 
 # USB NKRO Descriptor
 [[Soarer's Converter Descriptor]]
+
+## Soarer's NKRO/6KRO trick
+I watched HID reports from soarer's with `usbhid-dump` on Linux(or in report mode) the converter always sends two reports from interface 0(boot) and 2(NKRO) at same time. Interface0(boot keyboard) sends reports in boot protocol format(6KRO). Because report descriptor of interface0 declares Input data as "Constant", in the result OS ignores reports from this interface and uses only NKRO report.
+
+```
+$ sudo usbhid-dump  -d16c0:047d -i0 -es -t10000
+$ sudo usbhid-dump  -d16c0:047d -i2 -es -t10000
+```
+
+Decent host can read the report descriptor correctly, ignores Boot report and uses only NKRO report, while crappy host(or BIOS) cannot read the report descriptor, ignores NKRO report and uses only Boot report.
+
+
+I didn't confirm but I guess the converter stops interface1(NKRO) when BIOS/UEFI requests boot mode.
