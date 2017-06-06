@@ -1,11 +1,13 @@
 Keycode Symbol Table
 ====================
-Keycodes are defined in `common/keycode.h`.
-Range of 00-A4 and E0-E7 are identical with HID Usage of Keyboard/Keypad Page(0x07):
-<http://www.usb.org/developers/devclass_docs/Hut1_11.pdf>
+Keycodes are defined in `tmk_core/common/keycode.h`.
+
+Range of 00-A4 and E0-E7 are identical to HID Usage of Keyboard/Keypad Page(0x07): 
+<http://www.usb.org/developers/hidpage/Hut1_12v2.pdf>
+
 Virtual keycodes are defined out of above range to support special actions.
 
-
+```
 Keycode Symbol      Short name      Description
 --------------------------------------------------------------------------------
 KC_NO                               00 Reserved (no event indicated)
@@ -265,3 +267,4 @@ KC_FN28
 KC_FN29
 KC_FN30
 KC_FN31
+```
