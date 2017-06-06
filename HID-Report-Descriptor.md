@@ -159,3 +159,4 @@ Interface2
 
 Use Boot keyboard interface until its report is full and NKRO keyboard interface is used only when Boot report is not enough. Modifiers is always registered with Boot report. No switching function between Boot and NKRO keyboard.
 
+Modifiers don't affect on keys of NKRO keyboard interface with some OS such as MacOS?
