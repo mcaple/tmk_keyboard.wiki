@@ -102,9 +102,10 @@ And dump descriptor and parse it
 
 
 # USB NKRO Descriptor
-[[Soarer's Converter Descriptor]]
 
 ## Soarer's NKRO/6KRO trick
+[[Soarer's Converter Descriptor]]
+
 I watched HID reports from soarer's with `usbhid-dump` on Linux(or in report mode) the converter always sends two reports from interface 0(boot) and 2(NKRO) at same time. Interface0(boot keyboard) sends reports in boot protocol format(6KRO). Because report descriptor of interface0 declares Input data as "Constant", in the result OS ignores reports from this interface and uses only NKRO report.
 
 ```
@@ -126,3 +127,7 @@ Also refer this: http://deskthority.net/workshop-f7/soarer-desparately-needed-t9
 
 Quote from v1.11 changes:
 >Prevented debug and rawhid output when keyboard_protocol is not set (i.e. in BIOS mode).
+
+
+## Realforce RGB
+[[Realforce RGB Descriptor]]
