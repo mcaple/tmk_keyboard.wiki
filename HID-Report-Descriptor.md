@@ -131,3 +131,31 @@ Quote from v1.11 changes:
 
 ## Realforce RGB
 [[Realforce RGB Descriptor]]
+
+```
+Interface0
+    Boot keyboard + 6KRO report descriptor
+        Modifiers 1byte + constant 1byte + keys 6 bytes = 8
+    Endpoint 1IN
+    PacketSize 8
+    Interval    1
+    
+Interface1
+    Multimeida
+        ReportID=1 + consumer 1byte =2
+        ReportID=2 + constant 1byte + NKRO keyboard 232bits(0-231[Right GUI]) = 31
+        ReportID=3 + consumer 1byte =2
+    Endpoint 2IN
+    PakcetSize  32
+    Interval    1
+
+Interface2
+    Vendor specific
+        64byte report
+    Endopoint 3IN/4OUT
+    PakcetSize  64
+    Interval    1
+```
+
+Use Boot keyboard interface until its report is full and NKRO keyboard interface is used only when Boot report is not enough. Modifiers is always registered with Boot report. No switching function between Boot and NKRO keyboard.
+
