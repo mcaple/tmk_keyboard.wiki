@@ -102,6 +102,7 @@ And dump descriptor and parse it
 
 
 # USB NKRO Descriptor
+https://github.com/tmk/tmk_keyboard/issues/191
 
 ## Soarer's NKRO/6KRO trick
 [[Soarer's Converter Descriptor]]
