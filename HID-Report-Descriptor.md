@@ -118,6 +118,8 @@ Decent host can read the report descriptor correctly, ignores Boot report and us
 
 I didn't confirm but I guess the converter stops interface1(NKRO) when BIOS/UEFI requests boot mode.
 
+It doesn't seem to have switching method between NKRO and Boot keyboard.
+
 
 Also refer this: http://deskthority.net/workshop-f7/soarer-desparately-needed-t9322-30.html#p210886
 
