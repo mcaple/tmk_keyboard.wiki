@@ -8,15 +8,6 @@ Range of 00-A4 and E0-E7 are identical to HID Usage of Keyboard/Keypad Page(0x07
 Virtual keycodes are defined outside of the range above to support special actions.
 
 ```
-Keycode Symbol Table
-====================
-Keycodes are defined in `tmk_core/common/keycode.h`.
-
-Range of 04-A4 and E0-E7 are identical to HID Usage of Keyboard/Keypad Page(0x07): <http://www.usb.org/developers/hidpage/Hut1_12v2.pdf>
-
-Virtual keycodes are defined out of the range above to support special actions.
-
-
 Hex Keycode Symbol      Short name      Description
 --------------------------------------------------------------------------------
 00  KC_NO                               No event indicated
