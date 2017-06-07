@@ -2,9 +2,9 @@ Keymap framework - how to define your keymap
 ============================================
 
 ## 0. Keymap and layers
-The **keymap** is an array composed of one or more layers.
-Each **layer** is an array of **keycodes**, defining **actions** for each physical key.
-Layers can be activated and deactivated independently. Multiple layers may be active at once, resulting in the currently-active **layer state**. Each layer has an index between 0-31. As active layers are stacked together, higher layers take precedence over lower layers.
+**Keymap** is an array composed of one or more layers.
+**Layer** is an array of 8-bit **keycodes** which define action for each key.
+Layers can be activated and deactivated independently and multiple layers may be activated at same time. Keymap can have 32 layers at most and each layer has an index between 0-31. When multiple layers are active higher layers take precedence over lower layers.
 
     Keymap: 32 Layers                   Layer: Keycode matrix
     -----------------                   ---------------------
@@ -25,62 +25,47 @@ Layers can be activated and deactivated independently. Multiple layers may be ac
 
 
 ### 0.1 Layer state
-The current keymap layer state is determined by two parameters: the *default layer*, and the individual *layer states*. Changing the default layer is useful for switching key layouts completely; for example, switching to Dvorak, Colemak or Workman instead of QWERTY. Individual layer states, on the other hand, can be used to overlay the base layer with other functions such as navigation keys, function keys (F1-F12), media keys or other actions.
+The current keymap layer state is determined by two internal parameters: **default_layer_state**, and **layer_state**.
+`default_layer_state` is useful for defining primary key layout(base layer) completely for a long time; for example, switching between Dvorak, Colemak and QWERTY. 
+`layer_state`, on the other hand, can be used to put overlay layers temporarily on top of the base layer.
 
-Because the default layer is really just a special case affecting the overall layer state, it is important to first understand how the layer state is determined.
+#### 0.1.1 layer_state
+This indicates current state of all layers. It is defined as a 32-bit integer and each single bit store the state where 1 means active.
 
-#### 0.1.1 The layer state
-The **layer state** indicates the current on/off status of all layers. It is defined in the firmware by a 32-bit integer, `layer_state`, which stores each layer's on/off status in a single bit: 0 for off, 1 for on. As layers are activated and deactivated, their respective bits are flipped, changing the value of `layer_state`.
-
-    Overlay feature layer
-    ---------------------      bit|status
-           ____________        ---+------
+    Layer state
+    -----------                bit|state
+           ____________        ---+-----
       31  /           /        31 |   0
       30 /___________// -----> 30 |   1
       29 /___________/  -----> 29 |   1
        :                        : |   :
        :   ____________         : |   :
        2  /           /         2 |   0
-    ,->1 /___________/  ----->  1 |   1
-    |  0                        0 |   0
-    |                                 +
-    `--- default_layer = 1            |
-         layer_state   = 0x60000002 <-'
+       1 /___________/  ----->  1 |   1
+       0                        0 |   0
 
-#### 0.1.2 The default layer
-The **default layer** is the base keymap layer (0-31) which is always active and considered the "bottom" of the stack. When the firmware boots, the default layer is the only active layer. It is set to layer 0 by default, though this can be changed ~~in *config.h*~~ via Boot Magic settings.
+    layer_state = 0x60000002
 
-    Initial state of Keymap          Change base layout
-    -----------------------          ------------------
+#### 0.1.2 default_layer_state
+Default layer determines base keymap layer which is always active and usually placed on lower or bottom of layer stack. When the firmware boots, the default layer is the only active layer and Layer 0 by default.
 
-      31                               31
-      30                               30
-      29                               29
-       :                                :
-       :                                :   ____________
-       2   ____________                 2  /           /
-       1  /           /              ,->1 /___________/
-    ,->0 /___________/               |  0
-    |                                |
-    `--- default_layer = 0           `--- default_layer = 1
-         layer_state   = 0x00000001       layer_state   = 0x00000002
+    Default Layer state
+    -------------------        bit|state
+                               ---+-----
+      31                       31 |   0
+      30                       30 |   0
+      29                       29 |   0
+       :                        : |   :
+       :                        : |   :
+       2   ____________         2 |   0
+       1  /           /         1 |   0
+       0 /___________/  ----->  0 |   1
 
-Note that the `default_layer_state` variable only determines the lowest value to which `layer_state` may be set, and that `default_layer_state` is used by the core firmware when determining the starting value of `layer_state` before applying changes. In other words, the default layer will *always* be set to *on* in `layer_state`.
+    default_layer_state = 0x00000001
 
-The default layer is defined in the firmware by the `default_layer_state` variable, which is identical in format to the `layer_state` variable exlpained above. The value may be changed using the following functions:
 
-- `default_layer_state_set(state)` sets the state to the specified 32-bit integer value.
-- AND/OR/XOR functions set the state based on a boolean logic comparison between the current state and the specified 32-bit integer value:
-    - `default_layer_state_and(state)`
-    - `default_layer_state_or(state)`
-    - `default_layer_state_xor(state)`
-
-For example, to set layer 3 as the default layer:
-
-```C
-// convert 3 to a 32-bit unsigned long value, and set the default layer
-default_layer_state_set(1UL<<3);
-```
+#### 0.1.3 Current Layer State
+It is determined by bitwise OR of both `layer_state` and `default_layer_state`.
 
 
 
