@@ -2,8 +2,7 @@ Keycode Symbol Table
 ====================
 Keycodes are defined in `tmk_core/common/keycode.h`.
 
-Range of 00-A4 and E0-E7 are identical to HID Usage of Keyboard/Keypad Page(0x07): 
-<http://www.usb.org/developers/hidpage/Hut1_12v2.pdf>
+Range of 04-A4 and E0-E7 are identical to HID Usage of Keyboard/Keypad Page(0x07): <http://www.usb.org/developers/hidpage/Hut1_12v2.pdf>
 
 Virtual keycodes are defined outside of the range above to support special actions.
 
@@ -175,7 +174,8 @@ A1  KC_OPER                             Keyboard Oper
 A2  KC_CLEAR_AGAIN                      Keyboard Clear/Again
 A3  KC_CRSEL                            Keyboard CrSel/Props
 A4  KC_EXSEL                            Keyboard ExSel
-/* A5-DF can be used as TMK vertual keycode in Keymap */
+
+/* A5-DF can be used as TMK vertual keycode in Keymap. See below. */
 B0  KC_KP_00                            Keypad 00
 B1  KC_KP_000                           Keypad 000
 B2  KC_THOUSANDS_SEPARATOR              Thousands Separator
@@ -222,7 +222,7 @@ DA  KC_KP_BINARY                        Keypad Binary
 DB  KC_KP_OCTAL                         Keypad Octal
 DC  KC_KP_DECIMAL                       Keypad Decimal
 DD  KC_KP_HEXADECIMAL                   Keypad Hexadecimal
-/* A5-DF can be used as TMK vertual keycode in Keymap */
+
 E0  KC_LCTRL            KC_LCTL         Keyboard LeftControl
 E1  KC_LSHIFT           KC_LSFT         Keyboard LeftShift
 E2  KC_LALT                             Keyboard LeftAlt
@@ -231,7 +231,7 @@ E4  KC_RCTRL            KC_RCTL         Keyboard RightControl
 E5  KC_RSHIFT           KC_RSFT         Keyboard RightShift
 E6  KC_RALT                             Keyboard RightAlt
 E7  KC_RGUI                             Keyboard Right GUI(Windows/Apple/Meta key)
-E8-EF                                   Reserved
+/* E8-FF can be used as TMK vertual keycode in Keymap. See below. */
 
     
 /***********************/
@@ -266,6 +266,7 @@ BC  KC_WWW_FAVORITES    KC_WFAV         AC Bookmarks
 BD                                      Reserved
 BE                                      Reserved
 BF  KC_BOOTLOADER       KC_BTLD         Jump to bootloader
+
 /* Fn key to define custom action */
 C0  KC_FN0
 C1  KC_FN1
@@ -299,6 +300,7 @@ DC  KC_FN28
 DD  KC_FN29
 DE  KC_FN30
 DF  KC_FN31
+
 /* Mousekey */
 F0  KC_MS_UP            KC_MS_U         Mouse Cursor Up
 F1  KC_MS_DOWN          KC_MS_D         Mouse Cursor Down
@@ -316,5 +318,4 @@ FC  KC_MS_WH_RIGHT      KC_WH_R         Mouse Wheel Right
 FD  KC_MS_ACCEL0        KC_ACL0         Mouse Acceleration 0
 FE  KC_MS_ACCEL1        KC_ACL1         Mouse Acceleration 1
 FF  KC_MS_ACCEL2        KC_ACL2         Mouse Acceleration 2
-
 ```
