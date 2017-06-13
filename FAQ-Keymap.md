@@ -284,7 +284,7 @@ https://github.com/tmk/tmk_core/blob/master/common/action_util.c#L57
 See this.
 https://github.com/tmk/tmk_keyboard/issues/446#issuecomment-284899925
 
-# Multimedia key
+# Extra keys
 ## Email on Windows
 `AL Email Reader(18A)` is recognized as 'Photo viewer' on Windows10 weirdly. You can configure this behaviour at `Settings>System>Apps for websites>Photo viewer`.
 
