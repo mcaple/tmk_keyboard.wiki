@@ -37,6 +37,10 @@ brew install dfu-programmer
 
 
 # Flash firmware
+To flash firmware there are several tools you can use with keyboard or converter.
+- Atmel FLIP
+- dfu-programmer
+
 ## Atmel FLIP for Windows
 
 ### FLIP install
