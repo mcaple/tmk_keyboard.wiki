@@ -1,6 +1,10 @@
 Welcome to the tmk_keyboard wiki!
 
 # TMK Products
+You can buy here to support this project.
+
+https://geekhack.org/index.php?board=198.0
+
 - [HHKB Alt Controlers](https://geekhack.org/index.php?topic=71517.0)
 - [Converters](https://geekhack.org/index.php?topic=72052.0)(USB-USB, PS/2, ADB, NeXT, M0110, IBM4704, SUN, X68K...)
 - [Alps64 PCB](https://geekhack.org/index.php?topic=69740.0)(60% keyboard for Alps SKCM/SKCL)
