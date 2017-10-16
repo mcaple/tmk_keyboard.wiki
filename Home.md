@@ -84,7 +84,16 @@ dfu-programmer <controller> erase --force
 dfu-programmer <controller> flash <your_firmware.hex>
 dfu-programmer <controller> reset
 ```
-Remove `--force` if you use **0.6.x** version. `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Conveter) or **atmega32u2**(for other Converters and Alps64). See manual of the command for the detail. On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
+Remove `--force` if you use **0.6.x** version.
+
+`<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Conveter) or **atmega32u2**(for other Converters and Alps64). 
+
+`<your_firmware.hex>` part should be file path to firmware hex file.
+
+See manual of the command for the detail. 
+
+### Permission
+On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
 
 
