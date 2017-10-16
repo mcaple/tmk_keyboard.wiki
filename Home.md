@@ -76,7 +76,7 @@ First, try to remove current driver and re-install from Device Manager. See [[Dr
 ## dfu-programmer for Windows, Mac and Linux
 Install `dfu-programmer` with package manager like Brew, Mac Port or apt. Or refer http://dfu-programmer.github.io/ directly. For Windows see [[dfu-programmer-for-Windows]].
 
-Boot your device into programming mode or bootloader before flashing. Usually you can start bootloader with pressing program button or specific key combo, consult with document of your device.
+Boot your device into **programming mode or bootloader** before flashing. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
 
 To flash firmware run three commands in terminal(cmd.exe for Windows/Terminal.app for Mac).
 ```
