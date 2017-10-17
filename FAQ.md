@@ -234,7 +234,12 @@ As of now root of its cause is not clear but some build options seem to be relat
 https://github.com/tmk/tmk_keyboard/issues/266
 https://geekhack.org/index.php?topic=41989.msg1967778#msg1967778
 
+## Desn't work with BIOS/EFI
+Turn NKRO off by one of methods below.
+1. Press Magic(LShift + RShift by default) + `n`
+2. Build firmware with disabling NKRO in Makefile and flash it.
 
+NKRO keyboard tends to work with some BIOS/EFI while not with others. 6KRO is likely to always work with most BIOS/EFI.
 
 ## FLIP doesn't work
 ### AtLibUsbDfu.dll not found
