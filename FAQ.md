@@ -169,9 +169,9 @@ http://deskthority.net/workshop-f7/tmk-keyboard-firmware-collection-t4478-60.htm
 
 
 ## Wakeup from sleep doesn't work
-In Windows check `Allow this device to wake the computer` setting in Power **Management property** tab of **Device Manager**. Also check BIOS setting.
+Basically you can get sleeping host wake by pressing any key.
 
-Pressing any key during sleep should wake host.
+In Windows check `Allow this device to wake the computer` setting in `Power Management` tab of **Device Manager**. Also check BIOS setting.
 
 
 ## Using Arduino?
