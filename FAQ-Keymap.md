@@ -240,12 +240,43 @@ https://github.com/tmk/tmk_core/blob/master/common/action_util.c#L57
 `AltGr` is equivalent to Right Alt key, use `KC_RALT`. Use `KC_LALT` or `KC_RALT` for `Option` key on Mac.
 - http://en.wikipedia.org/wiki/AltGr_key
 
+
 ## How to define your own action/How to explore build-in action
 See this.
 https://github.com/tmk/tmk_keyboard/issues/446#issuecomment-284899925
 
-# Extra keys
+
 ## Email on Windows
 `AL Email Reader(18A)` is recognized as 'Photo viewer' on Windows10 weirdly. You can configure this behaviour at `Settings>System>Apps for websites>Photo viewer`.
 
 https://geekhack.org/index.php?topic=88720.msg2439662#msg2439662
+
+
+## Modifier state
+In [Functoin Action](https://github.com/tmk/tmk_core/blob/master/doc/keymap.md#24-function-action) you can check current modifier state with [`get_mods`](https://github.com/tmk/tmk_core/blob/3097c9ec7fc67756e93bce3c0041653707bff19f/common/action_util.h#L37) which returns 8-bit value, whose bit takes `1` when modifier turns on.
+```
+Modifier state:                                  
+76543210
+|||||||`-- LCTRL
+||||||`--- LSHIFT                                
+|||||`---- LALT                                  
+||||`----- LGUI
+|||`------ RCTRL
+||`------- RSHIFT                                
+|`-------- RALT                                  
+`--------- RGUI
+```
+
+So you can test modifer state like below:
+```
+if (get_mods() & MOD_BIT(KC_RALT)) {
+  // with RAlt
+  if (get_mods() & (MOD_BIT(KC_LSHIFT) | MOD_BIT(KC_RSHIFT))) {
+     // with Shift
+  } else {
+     // without Shift
+  }
+else {
+  // without RAlt
+}
+```
