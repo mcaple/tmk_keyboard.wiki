@@ -107,7 +107,7 @@ https://github.com/tmk/tmk_keyboard/issues/191
 ## Soarer's NKRO/6KRO trick
 [[Soarer's Converter Descriptor]]
 
-I watched HID reports from soarer's with `usbhid-dump` on Linux(or in report mode) the converter always sends two reports from interface 0(boot) and 2(NKRO) at same time. Interface0(boot keyboard) sends reports in boot protocol format(6KRO). Because report descriptor of interface0 declares Input data as "Constant", in the result OS ignores reports from this interface and uses only NKRO report.
+I watched HID reports from soarer's with `usbhid-dump` on Linux(or in report mode) the converter always sends two reports from interface 0(boot) and 2(NKRO) at same time. Interface0(boot keyboard) sends reports in boot protocol format(6KRO). Because report descriptor of interface0 declares Input data as **"Constant"**, in the result OS ignores reports from this interface and uses only NKRO report.
 
 ```
 $ sudo usbhid-dump  -d16c0:047d -i0 -es -t10000
@@ -117,7 +117,7 @@ $ sudo usbhid-dump  -d16c0:047d -i2 -es -t10000
 Decent host can read the report descriptor correctly, ignores Boot report and uses only NKRO report, while crappy host(or BIOS) cannot read the report descriptor, ignores NKRO report and uses only Boot report.
 
 
-I didn't confirm but I guess the converter stops interface1(NKRO) when BIOS/UEFI requests boot mode.
+I didn't confirm but I guess the converter stops interface2(NKRO) when BIOS/UEFI requests boot mode.
 
 It doesn't seem to have switching method between NKRO and Boot keyboard.
 
@@ -126,7 +126,7 @@ Also refer this: http://deskthority.net/workshop-f7/soarer-desparately-needed-t9
 
 > In theory, the keyboard should come up in NKRO with an NKRO descriptor and advertise boot mode capability on ONE endpoint, the BIOS should request boot mode, and then the keyboard should switch to boot mode. However, some BIOSes assume that a keyboard that advertises boot mode actually is running in boot mode, and fail to request it (which is a safe assumption on 99.9% of keyboards, but violates the spec). If a BIOS follows the spec and requests that the boot mode endpoint switch to boot mode, I believe Soarer is shutting down the NKRO endpoint.
 > 
-> Then, per the spec, once the OS comes up and resets all USB devices, it'll parse all the descriptors. His boot mode endpoint intentionally doesn't have a descriptor, because there is no way to reliably sense that there's a real OS here, but his NKRO endpoint has one, so the OS ignores everything coming from the boot mode endpoint (but it still has to be sent in case a BIOS sees boot mode capability and assumes it's good to go). 
+> Then, per the spec, once the OS comes up and resets all USB devices, it'll parse all the descriptors. His boot mode endpoint intentionally ~~doesn't have a descriptor~~ has **Constant** descriptor, because there is no way to reliably sense that there's a real OS here, but his NKRO endpoint has one, so the OS ignores everything coming from the boot mode endpoint (but it still has to be sent in case a BIOS sees boot mode capability and assumes it's good to go). 
 
 Quote from v1.11 changes:
 >Prevented debug and rawhid output when keyboard_protocol is not set (i.e. in BIOS mode).
