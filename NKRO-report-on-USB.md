@@ -9,7 +9,11 @@ HID usage Backslash(0x31) and Non-US Hash(0x32) are translated into one Linux in
 
 https://github.com/tmk/tmk_keyboard/issues/117#issuecomment-51674009
 
-Some keyboard firmwares like Soarer's, kiibohd and keyboardio use tricky keyboard report to work around this problem. The trick removes the 'Non-US Hash' and 'Clear' from its report to prevent Linux bug, but this can cause new issue.
+Some keyboard firmwares like Soarer's, kiibohd and keyboardio use tricky keyboard report to work around this problem. 
+
+https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter-Descriptor
+
+The trick removes the 'Non-US Hash' and 'Clear' from its report to prevent Linux bug, but this can cause new issue.
 
 https://github.com/keyboardio/Kaleidoscope/issues/273
 
