@@ -236,7 +236,7 @@ weak_mods is ORed with real_mods when keyboard report is sent.
 https://github.com/tmk/tmk_core/blob/master/common/action_util.c#L57
 
 
-## Looking for `AtlGr` or `Option` key
+## Looking for `AltGr` or `Option` key
 `AltGr` is equivalent to Right Alt key, use `KC_RALT`. Use `KC_LALT` or `KC_RALT` for `Option` key on Mac.
 - http://en.wikipedia.org/wiki/AltGr_key
 
