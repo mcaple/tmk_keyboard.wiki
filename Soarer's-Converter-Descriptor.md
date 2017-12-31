@@ -187,69 +187,7 @@ Device Descriptor:
             Item(Main  ): Input, data= [ 0x03 ] 3
                             Constant Variable Absolute No_Wrap Linear
                             Preferred_State No_Null_Position Non_Volatile Bitfield
-          bLength                 9
-          bDescriptorType        33
-          bcdHID               1.11
-          bCountryCode            0 Not supported
-          bNumDescriptors         1
-          bDescriptorType        34 Report
-          wDescriptorLength     220
-          Report Descriptor: (length is 220)
-            Item(Global): Usage Page, data= [ 0x01 ] 1
-                            Generic Desktop Controls
-            Item(Local ): Usage, data= [ 0x06 ] 6
-                            Keyboard
-            Item(Main  ): Collection, data= [ 0x01 ] 1
-                            Application
-            Item(Global): Report ID, data= [ 0x01 ] 1
             Item(Global): Report Size, data= [ 0x01 ] 1
-            Item(Global): Report Count, data= [ 0x08 ] 8
-            Item(Global): Usage Page, data= [ 0x07 ] 7
-                            Keyboard
-            Item(Local ): Usage Minimum, data= [ 0xe0 ] 224
-                            Control Left
-            Item(Local ): Usage Maximum, data= [ 0xe7 ] 231
-                            GUI Right
-            Item(Global): Logical Minimum, data= [ 0x00 ] 0
-            Item(Global): Logical Maximum, data= [ 0x01 ] 1
-            Item(Main  ): Input, data= [ 0x02 ] 2
-                            Data Variable Absolute No_Wrap Linear
-                            Preferred_State No_Null_Position Non_Volatile Bitfield
-            Item(Global): Report Count, data= [ 0x05 ] 5
-            Item(Global): Report Size, data= [ 0x01 ] 1
-            Item(Global): Usage Page, data= [ 0x08 ] 8
-                            LEDs
-            Item(Local ): Usage Minimum, data= [ 0x01 ] 1
-                            NumLock
-            Item(Local ): Usage Maximum, data= [ 0x05 ] 5
-                            Kana
-            Item(Main  ): Output, data= [ 0x02 ] 2
-                            Data Variable Absolute No_Wrap Linear
-                            Preferred_State No_Null_Position Non_Volatile Bitfield
-            Item(Global): Report Count, data= [ 0x01 ] 1
-            Item(Global): Report Size, data= [ 0x03 ] 3
-            Item(Main  ): Output, data= [ 0x03 ] 3
-                            Constant Variable Absolute No_Wrap Linear
-                            Preferred_State No_Null_Position Non_Volatile Bitfield
-            Item(Global): Report Size, data= [ 0x01 ] 1
-            Item(Global): Report Count, data= [ 0x31 ] 49
-            Item(Global): Usage Page, data= [ 0x07 ] 7
-                            Keyboard
-            Item(Local ): Usage Minimum, data= [ 0x01 ] 1
-                            Keyboard ErrorRollOver
-            Item(Local ): Usage Maximum, data= [ 0x31 ] 49
-                            \ and | (Backslash and Bar)
-            Item(Global): Logical Minimum, data= [ 0x00 ] 0
-            Item(Global): Logical Maximum, data= [ 0x01 ] 1
-            Item(Main  ): Input, data= [ 0x02 ] 2
-                            Data Variable Absolute No_Wrap Linear
-                            Preferred_State No_Null_Position Non_Volatile Bitfield
-            Item(Global): Report Count, data= [ 0x01 ] 1
-            Item(Global): Report Size, data= [ 0x01 ] 1
-            Item(Main  ): Input, data= [ 0x03 ] 3
-                            Constant Variable Absolute No_Wrap Linear
-                            Preferred_State No_Null_Position Non_Volatile Bitfield
-           Item(Global): Report Size, data= [ 0x01 ] 1
             Item(Global): Report Count, data= [ 0x69 ] 105
             Item(Global): Usage Page, data= [ 0x07 ] 7
                             Keyboard
