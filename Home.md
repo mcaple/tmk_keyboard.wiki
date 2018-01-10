@@ -51,6 +51,9 @@ To flash firmware there are several tools you can use with keyboard or converter
 ### FLIP install
 Download from: http://www.atmel.com/tools/FLIP.aspx
 
+Or here if link above doesn't work.
+https://web.archive.org/web/20180101230600/http://www.atmel.com/tools/FLIP.aspx
+
 ### Driver install
 See [[Driver-install-on-Windows]].
 
@@ -95,6 +98,12 @@ See manual of dfu-programmer for the detail.
 ### Permission
 On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
 
+
+
+## QMK Toolbox
+This also probably works. https://github.com/qmk/qmk_toolbox
+
+You can downlaod from: https://github.com/qmk/qmk_toolbox/releases
 
 
 
