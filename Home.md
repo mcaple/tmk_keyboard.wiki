@@ -33,7 +33,7 @@ You can setup tools for AVR with [Homebrew](http://brew.sh/) by following comman
 
 ```
 brew tap osx-cross/avr
-brew install avr-libc
+brew install avr-gcc
 brew install dfu-programmer
 ```
 
