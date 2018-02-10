@@ -1,5 +1,5 @@
 == KLL vs TMK
-1. **Shift** = Memontary
+1. **Shift** = Momentary
 1. Latch = One shot
 1. Lock  = Toggle
 
