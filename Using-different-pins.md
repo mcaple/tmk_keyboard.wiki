@@ -4,7 +4,7 @@ It is possible but not trivial to use different pins than the ones listed in the
 2. set the correct interrupt
 
 
-## Pins && ports
+## Pins & ports
 
 The way pins are labelled on the physical board and referenced in software often differs. On the board pins are often simply numbered sequentially. Internally, however, each pin corresponds to a single bit in an (8-bit) byte. Since there are usually more than 8 pins on a board, unique identification of a pin requires the bit number as well as the  port (=byte). This is why these lines appear in the ``config.h``:
 
