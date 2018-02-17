@@ -40,7 +40,7 @@ Check the following:
 - Try using the 'print' function instead of debug print. See [common/print.h](../../blob/master/tmk_core/common/print.h).
 - Disconnect other devices with console function. See [Issue #97](https://github.com/tmk/tmk_keyboard/issues/97).
 - Note that debug/print output **will not** appear in *hid_listen* during matrix_init(), or at any time prior to Boot Magic initialization.
-- make sure you have connected the pins **either** according to instructions **or** changed pin/port number **and** interrupts in config.h
+- make sure you have connected the pins **either** according to instructions **or** changed pin/port number **and** interrupts in config.h (see [here](https://github.com/tmk/tmk_keyboard/wiki/Using-different-pins)).
 
 ## Linux or UNIX like system requires Super User privilege
 Just use 'sudo' to execute *hid_listen* with privilege.
