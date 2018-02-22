@@ -1,0 +1,12 @@
+
+## Resource
+http://www.reenigne.org/crtc/PC-XT.pdf
+https://www.cs.cmu.edu/~jmcm/info/key2.txt
+https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
+https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
+
+
+## Waveforms
+
+
+## Problematic Keyboards
