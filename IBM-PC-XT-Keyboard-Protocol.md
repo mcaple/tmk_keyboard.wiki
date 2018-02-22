@@ -83,9 +83,11 @@ No stop bit?
 
 ## Interface
 ### TechRef 84
-![XT84](https://i.imgur.com/pMby5vNl.png)
-
 ![](https://i.imgur.com/Hys1DVZl.png?1)
+
+Seems that this block diagram is not correct, refer to schematic above.
+
+https://i.imgur.com/pMby5vNl.png
 
 ### LS175 D Flip-Flop
 D inputs is stored during the LOW to HIGH clock transition
