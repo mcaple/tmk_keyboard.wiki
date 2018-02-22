@@ -7,7 +7,13 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 
 ## Waveforms
+### kbdbabel.org
+![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
+### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
+![](https://i.imgur.com/AS3oAIU.png)
+
+https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 ## Problematic Keyboards
 ### Zenith Z-150
@@ -23,6 +29,8 @@ https://github.com/namato/tmk_z150
 ![XT83](https://i.imgur.com/9EH5wycl.png)
 
 ### LS175 D Flip-Flop
+D inputs is stored during the LOW to HIGH clock transition
+
 http://www.uni-kl.de/elektronik-lager/417744
 
 ### S74 Positive-edge D Flip-Flop
