@@ -1,7 +1,7 @@
 ## TMK impl.
-Seems that it should read data line at rising edge of clock accroding to TechRef schematic and waveforms, but this code reads at falling edge(or low level).
+Seems that it should read data line at ~~rising~~ falling edge of clock accroding to TechRef schematic and waveforms, but this code reads at falling edge(or low level).
 
-- With interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
+- Configuring interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
 - else clause cannot be reached.
 - start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
 
