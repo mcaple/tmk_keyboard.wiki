@@ -50,17 +50,44 @@ https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e3
 
 
 ## Resource
-### Technical Reference
-http://bitsavers.org/pdf/ibm/pc/xt/
-
+### PC/XT Technical Reference:
 http://www.reenigne.org/crtc/PC-XT.pdf
 
-### others
+- pp.146  keyboard interface on system board schematic
+- pp.148  keyboard schematic
+- pp.83   Keyboard interface Block Diagram(FF and clock connection is probably incorrect)
+
+http://www.minuszerodegrees.net/manuals/IBM_5150_Technical_Reference_6322507_APR84.pdf
+
+- pp.64  Block diagram
+
+http://bitsavers.org/pdf/ibm/pc/xt/
+
+### Code Set 1
+http://www.computer-engineering.org/ps2keyboard/scancodes1.html
+
+### XT protocol:
 https://www.cs.cmu.edu/~jmcm/info/key2.txt
+Description of signal handling is different from what schematics of Tech Ref depict.
 
-https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
+### PC/XT wave form:
+http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 
+### XT Zenith Z-150:
+https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html
+
+### Leading edge DC-2014:
+https://geekhack.org/index.php?topic=17458.msg701240#msg701240
+
+### IBM Model F XT wave form:
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
+
+### waveform
+From this post it seems like IBM XT keyboard sends 10th clock for stop bit(0/low).
+
+https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
+
+
 
 
 ## Waveforms
