@@ -1,3 +1,52 @@
+## TMK impl.
+Seems it should read data line at rising edge.
+With interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
+
+```
+#define XT_INT_INIT()  do {    \
+    EICRA |= ((1<<ISC11) |      \
+              (0<<ISC10));      \
+} while (0)
+```
+https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e38/converter/xt_usb/config.h#L58-L60
+
+
+```
+ISR(XT_INT_VECT)
+{
+    static uint8_t state = 0;
+    static uint8_t data = 0;
+
+    if (state == 0) {
+        if (data_in())
+            state++;
+    } else if (state >= 1 && state <= 8) {
+        wait_clock_lo(20);
+        data >>= 1;
+        if (data_in())
+            data |= 0x80;
+        if (state == 8)
+            goto END;
+        state++;
+    } else {
+        goto DONE;
+    }
+    goto RETURN;
+END:
+    pbuf_enqueue(data);
+DONE:
+    state = 0;
+    data = 0;
+RETURN:
+    return;
+}
+```
+https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e38/tmk_core/protocol/xt_interrupt.c#L67-L94
+
+else clause cannot be reached.
+
+start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
+
 
 ## Resource
 ### Technical Reference
