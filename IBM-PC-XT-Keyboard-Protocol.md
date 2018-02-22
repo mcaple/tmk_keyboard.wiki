@@ -10,3 +10,6 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 
 ## Problematic Keyboards
+### Zenith Z-150
+https://github.com/tmk/tmk_keyboard/pull/437
+https://github.com/namato/tmk_z150
