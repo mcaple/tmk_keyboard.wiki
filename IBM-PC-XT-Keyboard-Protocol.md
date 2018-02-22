@@ -27,13 +27,15 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 - https://github.com/tmk/tmk_keyboard/pull/437
 - https://github.com/namato/tmk_z150
 
+![](http://i.imgur.com/9EaWXlh.png)
+
+No stop bit?
 
 ## Interface
 ### TechRef 84
 ![XT84](https://i.imgur.com/pMby5vNl.png)
 
-### TechRef 83
-![XT83](https://i.imgur.com/9EH5wycl.png)
+![](https://i.imgur.com/Hys1DVZl.png?1)
 
 ### LS175 D Flip-Flop
 D inputs is stored during the LOW to HIGH clock transition
