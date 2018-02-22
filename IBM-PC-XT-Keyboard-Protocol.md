@@ -1,3 +1,9 @@
+## Interface
+TechRef 84
+![XT84](https://i.imgur.com/pMby5vN.png)
+
+TechRef 83
+![XT83](https://i.imgur.com/9EH5wyc.png)
 
 ## Resource
 http://www.reenigne.org/crtc/PC-XT.pdf
