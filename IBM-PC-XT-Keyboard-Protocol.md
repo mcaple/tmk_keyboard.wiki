@@ -1,8 +1,15 @@
 
 ## Resource
+### Technical Reference
+http://bitsavers.org/pdf/ibm/pc/xt/
+
 http://www.reenigne.org/crtc/PC-XT.pdf
+
+### others
 https://www.cs.cmu.edu/~jmcm/info/key2.txt
+
 https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
+
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 
@@ -17,8 +24,8 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 ## Problematic Keyboards
 ### Zenith Z-150
-https://github.com/tmk/tmk_keyboard/pull/437
-https://github.com/namato/tmk_z150
+- https://github.com/tmk/tmk_keyboard/pull/437
+- https://github.com/namato/tmk_z150
 
 
 ## Interface
