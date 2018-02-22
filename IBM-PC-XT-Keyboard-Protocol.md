@@ -85,6 +85,8 @@ No stop bit?
 ### TechRef 84
 ![](https://i.imgur.com/Hys1DVZl.png?1)
 
+- With LS175 flip-flops clock signal gets inverse?
+
 Seems that this block diagram is not correct, refer to schematic above.
 
 https://i.imgur.com/pMby5vNl.png
