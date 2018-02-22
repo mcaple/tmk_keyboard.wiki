@@ -21,3 +21,12 @@ https://github.com/namato/tmk_z150
 
 ### TechRef 83
 ![XT83](https://i.imgur.com/9EH5wycl.png)
+
+### LS175 D Flip-Flop
+http://www.uni-kl.de/elektronik-lager/417744
+
+### S74 Positive-edge D Flip-Flop
+http://www.ti.com/lit/ds/symlink/sn74ls74a.pdf
+
+### 8-bit Shift Register
+https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
