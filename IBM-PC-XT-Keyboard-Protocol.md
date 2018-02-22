@@ -1,6 +1,9 @@
 ## TMK impl.
-Seems it should read data line at rising edge.
-With interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
+Seems that it should read data line at rising edge of clock accroding to TechRef and waveforms, but this code reads at falling edge(or low level).
+
+- With interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
+- else clause cannot be reached.
+- start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
 
 ```
 #define XT_INT_INIT()  do {    \
@@ -43,9 +46,7 @@ RETURN:
 ```
 https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e38/tmk_core/protocol/xt_interrupt.c#L67-L94
 
-else clause cannot be reached.
 
-start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
 
 
 ## Resource
