@@ -99,6 +99,11 @@ https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
+### Unknown without start bit
+![](https://i.imgur.com/7t2zfnI.png)
+
+https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
+
 ## Problematic Keyboards
 ### Zenith Z-150
 - https://github.com/tmk/tmk_keyboard/pull/437
