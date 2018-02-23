@@ -65,7 +65,37 @@ http://www.computer-engineering.org/ps2keyboard/scancodes1.html
 
 ### XT protocol:
 https://www.cs.cmu.edu/~jmcm/info/key2.txt
-Description of signal handling is different from what schematics of Tech Ref depict.
+
+>
+The XT keyboard's interface almost captures the above elegance (indeed it is
+the only elegant thing about the XT, IMHO).  The interface uses a 5-pin DIN
+connector with these signal assignments:
+
+     1     CLK/CTS (open-collector)
+     2     RxD
+     3     RESET
+     4     GND
+     5     +5V
+
+When the keyboard has a byte to send to the computer, it shifts 9 bits out
+to the data line (RxD) with nine clock pulses on the CLK line.  The data
+format is 1 start bit, followed by 8 data bits.  The baud rate is roughly
+2000 bits per second and is not precisely defined.  Once a byte is
+completely transmitted, the computer holds the Clear-To-Send (CTS) line low
+to prevent the keyboard from sending any more bytes until the keyboard
+interrupt handler reads the current one.  Usually a simple 9-bit clearable
+TTL shift register is used to receive keyboard data.  The 9th bit of the
+shift register is used to drive an open-collector buffer connected to the
+CTS line.  When the start-bit gets all of the way through the shift
+register, it holds the CTS line low itself.  Once the CPU reads the
+assembled byte, it has only to clear the shift register to release the CTS
+line and allow another byte to be received.  Three TTL chips or a single PAL
+can implement an entire XT keyboard interface.
+
+The data bytes which the XT sends are also simple.  Codes 0-127 are the
+scan-codes.  Codes 128-255 are the release codes- they're the same as the
+scan codes, but with the high bit set.  The XT keyboard has only 84 keys, so
+not all of the scan-codes are used.
 
 ### PC/XT wave form:
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
