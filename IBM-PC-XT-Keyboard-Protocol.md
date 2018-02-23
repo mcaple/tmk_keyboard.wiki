@@ -1,9 +1,29 @@
 ## TMK impl.
 Seems that it should read data line at ~~rising~~ falling edge of clock accroding to TechRef schematic and waveforms, but this code reads at falling edge(or low level).
 
+### TODO
 - Configuring interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
 - else clause cannot be reached.
 - start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
+
+### IBM XT and Zenith(without start bit)
+To distinguish the two variants of protocol it reads data line at the first falling edge
+
+1) IBM XT if data is low at the first edge and otherwise Zenith.
+
+#### IBM XT protocol
+Reading at falling egdes:
+```
+first edge(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+```
+
+#### Zenith protocol
+Reading at falling edges:
+```
+first edge(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+```
+
+### code
 
 ```
 #define XT_INT_INIT()  do {    \
