@@ -157,3 +157,8 @@ http://www.ti.com/lit/ds/symlink/sn74ls74a.pdf
 
 ### 8-bit Shift Register
 https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
+
+
+# Soarer's converter
+- Lynk 122 Key terminal keyboard doesn't work with the latest firmware, use version 1.03 instead.
+https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
