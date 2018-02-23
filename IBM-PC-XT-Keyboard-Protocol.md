@@ -97,10 +97,14 @@ https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
 ### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
 ![](https://i.imgur.com/AS3oAIU.png)
 
+This shows "Q"(0x10).
+
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 ### Unknown without start bit
 ![](https://i.imgur.com/7t2zfnI.png)
+
+No startbit. This shows "A"(0x1E) on left and "S"(0x1F) on right.
 
 https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
 
