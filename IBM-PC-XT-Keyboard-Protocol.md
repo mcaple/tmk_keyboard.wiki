@@ -141,20 +141,25 @@ This shows released "Z"(0xAC).
 
 No stop bit?
 
-## Interface
+# Interface
 ### TechRef 84
 ![](https://i.imgur.com/Hys1DVZl.png?1)
 
-- With LS175 flip-flops clock signal gets inverse?
 
-Seems that this block diagram is not correct, refer to schematic above.
 
-https://i.imgur.com/pMby5vNl.png
+
 
 ### LS175 D Flip-Flop
-D inputs is stored during the LOW to HIGH clock transition
+D inputs is stored during the LOW to HIGH clock transition.
 
 http://www.uni-kl.de/elektronik-lager/417744
+
+With two flip-flops clock signal gets synchronized and inverse, this gives positive-edge on CLK pin of shift register at falling edge of clock signal from keyboard.
+
+Two clock domains synchronization. Clock signal from keyboard and XT system internal clock.
+
+https://www.eetimes.com/document.asp?doc_id=1276114
+
 
 ### S74 Positive-edge D Flip-Flop
 http://www.ti.com/lit/ds/symlink/sn74ls74a.pdf
