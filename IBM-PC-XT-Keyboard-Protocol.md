@@ -7,26 +7,29 @@ Seems that it should read data line at ~~rising~~ falling edge of clock accrodin
 - start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
 
 ### IBM XT and Zenith/Leading Edge(without start bit)
-To distinguish the two variants of protocol it reads data line at the first falling edge and IBM XT if data is low and otherwise Zenith/Leading Edge.
+To distinguish the two variants of protocol read data line at the first falling edge. It is IBM XT if data is low(0) and otherwise Zenith/Leading Edge.
+
+Or just ignore first falling egdge(0) of IBM XT and wait for start-bit(1).
 
 #### IBM XT protocol
 Reading at falling egdes:
 ```
-first edge(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+start-bit(0), start-bit(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 #### Zenith protocol
 Reading at falling edges:
 ```
-first edge(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+start-bit(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 ### code
 
 ```
+// interrupt at falling edge
 #define XT_INT_INIT()  do {    \
     EICRA |= ((1<<ISC11) |      \
-              (0<<ISC10));      \
+              (1<<ISC10));      \
 } while (0)
 ```
 https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e38/converter/xt_usb/config.h#L58-L60
@@ -35,31 +38,7 @@ https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e3
 ```
 ISR(XT_INT_VECT)
 {
-    static uint8_t state = 0;
-    static uint8_t data = 0;
-
-    if (state == 0) {
-        if (data_in())
-            state++;
-    } else if (state >= 1 && state <= 8) {
-        wait_clock_lo(20);
-        data >>= 1;
-        if (data_in())
-            data |= 0x80;
-        if (state == 8)
-            goto END;
-        state++;
-    } else {
-        goto DONE;
-    }
-    goto RETURN;
-END:
-    pbuf_enqueue(data);
-DONE:
-    state = 0;
-    data = 0;
-RETURN:
-    return;
+tbd
 }
 ```
 https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e38/tmk_core/protocol/xt_interrupt.c#L67-L94
