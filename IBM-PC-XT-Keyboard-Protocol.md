@@ -6,10 +6,8 @@ Seems that it should read data line at ~~rising~~ falling edge of clock accrodin
 - else clause cannot be reached.
 - start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
 
-### IBM XT and Zenith(without start bit)
-To distinguish the two variants of protocol it reads data line at the first falling edge
-
-1) IBM XT if data is low at the first edge and otherwise Zenith.
+### IBM XT and Zenith/Leading Edge(without start bit)
+To distinguish the two variants of protocol it reads data line at the first falling edge and IBM XT if data is low and otherwise Zenith/Leading Edge.
 
 #### IBM XT protocol
 Reading at falling egdes:
@@ -127,6 +125,12 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 No startbit. This shows "A"(0x1E) on left and "S"(0x1F) on right.
 
 https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
+
+### Leading Edge DC-2014
+![](https://i.imgur.com/ri9WCn3.png)
+
+This shows released "Z"(0xAC).
+
 
 ## Problematic Keyboards
 ### Zenith Z-150
