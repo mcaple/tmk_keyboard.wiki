@@ -119,13 +119,10 @@ This shows released "Z"(0xAC).
 No stop bit?
 
 # Interface
-### TechRef 84
+## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
 
-
-
-
-
+## Chip data
 ### LS175 D Flip-Flop
 D inputs is stored during the LOW to HIGH clock transition.
 
@@ -143,6 +140,11 @@ http://www.ti.com/lit/ds/symlink/sn74ls74a.pdf
 
 ### 8-bit Shift Register
 https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
+
+### PERIPHERAL DRIVERS
+http://www.ti.com/lit/ds/slrs025a/slrs025a.pdf
+
+It just seems to invert PB3 output in terms of logic.
 
 
 # Soarer's converter
