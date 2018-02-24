@@ -138,13 +138,13 @@ https://www.eetimes.com/document.asp?doc_id=1276114
 ### S74 Positive-edge D Flip-Flop
 http://www.ti.com/lit/ds/symlink/sn74ls74a.pdf
 
-### 8-bit Shift Register
+### LS322 8-bit Shift Register
 https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
 
-### PERIPHERAL DRIVERS
+### 75477 PERIPHERAL DRIVERS
 http://www.ti.com/lit/ds/slrs025a/slrs025a.pdf
 
-It just seems to invert PB3 output in terms of logic.
+It just seems to invert PB3 output in terms of logic. A input is connected to ground with E5 jumper by default and Y output delivers Hi in the result. This can be ignored.
 
 
 # Soarer's converter
