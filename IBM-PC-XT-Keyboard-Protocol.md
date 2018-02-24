@@ -85,7 +85,7 @@ https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
 
 
 
-## Waveforms
+# Waveforms
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
