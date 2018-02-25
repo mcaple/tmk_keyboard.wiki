@@ -17,7 +17,7 @@ Reading at falling egdes:
 start-bit(0), start-bit(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
-#### Zenith protocol
+#### Clones protocol
 Reading at falling edges:
 ```
 start-bit(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
@@ -50,11 +50,10 @@ https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e3
 
 
 # Waveforms
-It seems to exist two variants, IBM XT with two start bits and Clones with one start bit.
+XT signaling seems to exist two variants; IBM XT with two start bits and Clones with one start bit.
 
-## original IBM XT
-### kbdbabel.org
-![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
+## original IBM XT(two start bits)
+This places 0 on first falling edge and 1 on second. In XT keyboard interface logic the first start bit is just ignored or has no effect.
 
 ### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
 ![](https://i.imgur.com/AS3oAIU.png)
@@ -63,8 +62,13 @@ This shows "Q"(0x10).
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
+### kbdbabel.org
+![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
-## Clones
+
+## Clones(one start bit)
+This has just one start bit on first falling edge.
+
 ### Microtech made in Brazil
 ![](https://i.imgur.com/7t2zfnI.png)
 
