@@ -69,7 +69,7 @@ According to Tech Ref's schematic singals are read on **falling edge** by 8-bit 
 
 
 ## Clones(one start bit)
-This has just one start bit on first falling edge.
+They have just one start bit on first falling edge and their clock is fast in comparison with original.
 
 ### Microtech made in Brazil
 ![](https://i.imgur.com/7t2zfnI.png)
