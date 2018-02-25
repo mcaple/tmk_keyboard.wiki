@@ -65,6 +65,8 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
+According to Tech Ref's schematic singals are read on **falling edge** by 8-bit shift register.
+
 
 ## Clones(one start bit)
 This has just one start bit on first falling edge.
