@@ -103,16 +103,21 @@ With two flip-flops clock signal from keyboard gets synchronized and **inverse**
 
 IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit7 is stored in shift register.
 
-### 8088 IRQ1(interrupt 09h)
-`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of S74 and shift register though PB7.
-`KBD_RESET` resets keyboard with pulling clock line low for 20ms, keyboard is expected to return 0xAA(p5-32).
-
+## BIOS code
 - KB_INT: p5-50 of Tech Ref 
 - VECTOR TABLE: p5-102 of Tec Ref
 - KBD_RESET: p5-98 of Tech Ref
 - Tec Ref: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
+### 8088 IRQ1(interrupt 09h)
+`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of S74 and shift register though PB7.
 Scan code 0xFF means overrun.
+
+### Keyboard reset
+`KBD_RESET` resets keyboard with pulling clock line low for 20ms, keyboard is expected to return 0xAA(p5-32).
+
+### PORT_B, KB_CTL(61h)
+PortB bit7(PB7) clears shift register and IRQ1 with asserting 1. PORTB bit6(PB6) controls clock line, which is 1 normally.
 
 
 ## Chip data
