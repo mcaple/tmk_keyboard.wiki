@@ -95,7 +95,7 @@ This shows released "Z"(0xAC).
 
 
 # XT Keyboard Interface
-Keyboard interface is comprised of 8-bit shift register and flip-flops.
+XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips.
 
 ## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
