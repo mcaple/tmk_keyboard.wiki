@@ -50,6 +50,9 @@ https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e3
 
 
 # Waveforms
+It seems to exist two variants, IBM XT with two start bits and Clones with one start bit.
+
+## original IBM XT
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
@@ -60,27 +63,30 @@ This shows "Q"(0x10).
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
-### Unknown without start bit
+
+## Clones
+### Microtech made in Brazil
 ![](https://i.imgur.com/7t2zfnI.png)
 
 No startbit. This shows "A"(0x1E) on left and "S"(0x1F) on right.
 
-https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
+- https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
+- https://geekhack.org/index.php?topic=17458.msg2566372#msg2566372
+
 
 ### Leading Edge DC-2014
 ![](https://i.imgur.com/ri9WCn3.png)
 
 This shows released "Z"(0xAC).
+- https://geekhack.org/index.php?topic=17458.msg701240#msg701240
 
-
-## Problematic Keyboards
 ### Zenith Z-150
+![](http://i.imgur.com/9EaWXlh.png)
+
+- https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
 - https://github.com/tmk/tmk_keyboard/pull/437
 - https://github.com/namato/tmk_z150
 
-![](http://i.imgur.com/9EaWXlh.png)
-
-No stop bit?
 
 # Interface
 ## TechRef '84 Schematic
