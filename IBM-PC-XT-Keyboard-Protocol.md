@@ -14,13 +14,13 @@ Or just ignore first falling egdge(0) of IBM XT and wait for start-bit(1).
 #### IBM XT protocol
 Reading at falling egdes:
 ```
-start-bit(0), start-bit(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 #### Clones protocol
 Reading at falling edges:
 ```
-start-bit(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 ### code
@@ -98,13 +98,18 @@ This shows released "Z"(0xAC).
 ## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
 
+## Protocol
+With two flip-flops clock signal from keyboard gets synchronized and **inverse** in system, this gives positive-edge(rising) on CLK pin of shift register(LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
+
+IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit7 is stored in shift register.
+
 ## Chip data
 ### LS175 D Flip-Flop
 D inputs is stored during the LOW to HIGH clock transition.
 
 http://www.uni-kl.de/elektronik-lager/417744
 
-With two flip-flops clock signal gets synchronized and inverse, this gives positive-edge on CLK pin of shift register at falling edge of clock signal from keyboard.
+
 
 Two clock domains synchronization. Clock signal from keyboard and XT system internal clock.
 
