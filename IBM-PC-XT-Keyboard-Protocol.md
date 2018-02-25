@@ -94,14 +94,16 @@ This shows released "Z"(0xAC).
 - https://github.com/namato/tmk_z150
 
 
-# Interface
+# XT Keyboard Interface
+Keyboard interface is comprised of 8-bit shift register and flip-flops.
+
 ## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
 
 ## Protocol
 With two flip-flops clock signal from keyboard gets synchronized and **inverse** in system, this gives positive-edge(rising) on CLK pin of shift register(LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
 
-IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit7 is stored in shift register.
+IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit7 is stored in shift register. After that data line is kept low until IRQ1 is cleared.
 
 ## BIOS code
 - KB_INT: p5-50 of Tech Ref 
