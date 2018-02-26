@@ -105,6 +105,27 @@ With two flip-flops clock signal from keyboard gets synchronized and **inverse**
 
 IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit7 is stored in shift register. After that data line is kept low until IRQ1 is cleared.
 
+
+Quoted from useful comment of AT2XT keyboard converter.
+```
+;	The XT interface is very simple.  Bits are shifted into an 74LS322 shift
+;	register.  When the start bit reaches the high-order bit of the shift
+;	register, it sets an interrupt, disables shifting and pulls data low one
+;	shift time later.  In other words, the start bit is shifted out.
+;	The bit order is LSB first for 8 data bits.  After that, the interface
+;	is essentially blind until the PC has picked up the character.
+;
+;	Many keyboards start out by strobing a low "pseudo-start"  bit, then
+;	follow with a high "real start".  Apparently, this results in more
+;	stable performace.  We'll do the same thing.
+;
+;	Clock is held low by the PC as an inhibit--the keyboard should (and
+;	cannot) send data until both data and clock lines have been allowed
+;	to go high.
+```
+https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L466-L479
+
+
 ## BIOS code
 - KB_INT: p5-50 of Tech Ref 
 - VECTOR TABLE: p5-102 of Tec Ref
