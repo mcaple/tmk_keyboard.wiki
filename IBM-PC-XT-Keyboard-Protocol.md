@@ -252,4 +252,4 @@ allows users to attach AT keyboards to XT class computers.
 
 http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
 
-https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221
+https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
