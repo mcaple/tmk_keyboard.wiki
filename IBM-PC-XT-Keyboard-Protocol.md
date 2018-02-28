@@ -183,7 +183,7 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 - Lynk 122 Key terminal keyboard doesn't work with the latest firmware, use version 1.03 instead.
 https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
 
-- On startup as reset pulse the converter ouputs low for 200us on clock line and immediately 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
+- On startup as reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
 
 # XT protocol explanation
 https://www.cs.cmu.edu/~jmcm/info/key2.txt
