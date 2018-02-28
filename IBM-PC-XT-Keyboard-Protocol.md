@@ -1,15 +1,15 @@
 ## TMK impl.
-Seems that it should read data line at ~~rising~~ falling edge of clock accroding to TechRef schematic and waveforms, but this code reads at falling edge(or low level).
+Seems that converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms, but this code reads at falling edge(or low level).
 
 ### TODO
 - Configuring interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
 - else clause cannot be reached.
 - start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
 
-### IBM XT and Zenith/Leading Edge(without start bit)
-To distinguish the two variants of protocol read data line at the first falling edge. It is IBM XT if data is low(0) and otherwise Zenith/Leading Edge.
+### IBM XT(Lynk) and Clones(Zenith/Leading Edge/Microtech)
+To distinguish the two variants of singnaling needs to read data line at the first falling edge. It is IBM XT if data is low(0) and otherwise Clones.
 
-Or just ignore first falling egdge(0) of IBM XT and wait for start-bit(1).
+Or **just ignore first falling egdge(0)** of IBM XT and wait for start-bit(1). This appears to be promising.
 
 #### IBM XT protocol
 Reading at falling egdes:
