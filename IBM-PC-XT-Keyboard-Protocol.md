@@ -27,7 +27,7 @@ start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 ### Reference code(ATMega32u4)
-
+https://github.com/tmk/tmk_keyboard/tree/xt_rev2
 ```
 // interrupt at falling edge
 #define XT_INT_INIT()  do {    \
