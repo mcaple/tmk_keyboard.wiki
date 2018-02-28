@@ -1,5 +1,5 @@
 ## TMK impl.
-Seems that converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms, but this code reads at falling edge(or low level).
+Seems that keyboard host should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
 ### TODO
 - Configuring interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
