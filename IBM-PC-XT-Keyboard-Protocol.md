@@ -62,6 +62,8 @@ This shows "Q"(0x10).
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
+The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard while version 1.03 works.
+
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
@@ -96,6 +98,7 @@ This shows "A"(0x1E) on left and "S"(0x1F) on right.
 
 Note that you have to read this signaling at falling edge legitimately while other keyboards can be read at rising egde also.
 
+Soarer's converter doesn't work with this keyboard, it seems to read data line at rising edge of clock.
 
 
 # XT Keyboard Interface
