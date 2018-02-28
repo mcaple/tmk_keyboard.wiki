@@ -2,8 +2,8 @@
 Keyboard host/converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
 ### TODO
-- Hard reset is still needed?(Leading Edge, Zenith)
-- work with Microtech?
+- Test: Hard reset is still needed?(Leading Edge, Zenith)
+- Test: works with Microtech signal?
 
 ### Singal format variants
 To distinguish the two variants of format/singnaling:
