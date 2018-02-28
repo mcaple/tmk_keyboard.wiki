@@ -159,30 +159,12 @@ Quoted from useful comment of AT2XT keyboard converter.
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L466-L479
 
 
-## PC XT BIOS code
-- KB_INT: p5-50 of Tech Ref 
-- VECTOR TABLE: p5-102 of Tec Ref
-- KBD_RESET: p5-98 of Tech Ref
-- Tec Ref: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
-
-### 8088 IRQ1(interrupt 09h)
-`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of S74 and shift register though PB7.
-Scan code 0xFF means overrun.
-
-### Keyboard reset
-`KBD_RESET` resets keyboard with **pulling clock line low for 20ms**, keyboard is expected to return 0xAA(p5-32).
-
-### PORT_B, KB_CTL(61h)
-PortB bit7(PB7) clears shift register and IRQ1 with asserting 1. PORTB bit6(PB6) controls clock line, which is 1 normally.
-
 
 ## Chip data
 ### LS175 D Flip-Flop
 D inputs is stored during the LOW to HIGH clock transition.
 
 http://www.uni-kl.de/elektronik-lager/417744
-
-
 
 Two clock domains synchronization. Clock signal from keyboard and XT system internal clock.
 
@@ -199,6 +181,26 @@ https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
 http://www.ti.com/lit/ds/slrs025a/slrs025a.pdf
 
 It just seems to invert PB3 output in terms of logic. A input is connected to ground with E5 jumper by default and Y output delivers Hi in the result. This can be ignored.
+
+
+
+# PC XT BIOS code
+- KB_INT: p5-50 of Tech Ref 
+- VECTOR TABLE: p5-102 of Tec Ref
+- KBD_RESET: p5-98 of Tech Ref
+- Tec Ref: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
+
+### 8088 IRQ1(interrupt 09h)
+`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of S74 and shift register though PB7.
+Scan code 0xFF means overrun.
+
+### Keyboard reset
+`KBD_RESET` resets keyboard with **pulling clock line low for 20ms**, keyboard is expected to return 0xAA(p5-32).
+
+### PORT_B, KB_CTL(61h)
+PortB bit7(PB7) clears shift register and IRQ1 with asserting 1. PORTB bit6(PB6) controls clock line, which is 1 normally.
+
+
 
 
 # Soarer's converter
