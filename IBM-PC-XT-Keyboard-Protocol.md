@@ -2,26 +2,25 @@
 Keyboard host/converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
 ### TODO
-- Configuring interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
-- else clause cannot be reached.
-- start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
+- Hard reset is still needed?(Leading Edge, Zenith)
+- work with Microtech?
 
-### IBM XT(Lynk) and Clones(Zenith/Leading Edge/Microtech)
-To distinguish the two variants of singnaling:
+### Singal format variants
+To distinguish the two variants of format/singnaling:
 
-1) read data line at the first falling edge of clock line. It is IBM XT if data is low(0) and otherwise Clones.
+a) read data line at the first falling edge of clock line. It is IBM XT if data is low(0) and otherwise Clones.
 
 Or
 
-2) **just ignore first falling egdge(0)** of IBM XT and wait for start-bit(1). This appears to be promising.
+b) **just ignore first falling egdge(0)** of IBM XT and wait for start-bit(1). This appears to be promising.
 
-#### IBM XT protocol
+#### 1. IBM XT format(Lynk)
 Reading at falling egdes:
 ```
 start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
-#### Clones protocol
+#### 2. Clones format(Zenith/Leading Edge/Microtech)
 Reading at falling edges:
 ```
 start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
