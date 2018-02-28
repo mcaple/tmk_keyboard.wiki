@@ -71,13 +71,6 @@ According to Tech Ref's schematic singals are read on **falling edge** by 8-bit 
 ## Clones(one start bit)
 They have just one start bit on first falling edge and their clock is fast in comparison with original.
 
-### Microtech made in Brazil
-![](https://i.imgur.com/7t2zfnI.png)
-
-No startbit. This shows "A"(0x1E) on left and "S"(0x1F) on right.
-
-- https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
-- https://geekhack.org/index.php?topic=17458.msg2566372#msg2566372
 
 
 ### Leading Edge DC-2014
@@ -92,6 +85,17 @@ This shows released "Z"(0xAC).
 - https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
 - https://github.com/tmk/tmk_keyboard/pull/437
 - https://github.com/namato/tmk_z150
+
+### Microtech made in Brazil
+![](https://i.imgur.com/7t2zfnI.png)
+
+This shows "A"(0x1E) on left and "S"(0x1F) on right.
+
+- https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
+- https://geekhack.org/index.php?topic=17458.msg2566372#msg2566372
+
+Note that you have to read this signaling at falling edge legitimately while other keyboards can be read at rising egde also.
+
 
 
 # XT Keyboard Interface
