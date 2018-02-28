@@ -133,7 +133,7 @@ Quoted from useful comment of AT2XT keyboard converter.
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L466-L479
 
 
-## BIOS code
+## PC XT BIOS code
 - KB_INT: p5-50 of Tech Ref 
 - VECTOR TABLE: p5-102 of Tec Ref
 - KBD_RESET: p5-98 of Tech Ref
@@ -144,7 +144,7 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 Scan code 0xFF means overrun.
 
 ### Keyboard reset
-`KBD_RESET` resets keyboard with pulling clock line low for 20ms, keyboard is expected to return 0xAA(p5-32).
+`KBD_RESET` resets keyboard with **pulling clock line low for 20ms**, keyboard is expected to return 0xAA(p5-32).
 
 ### PORT_B, KB_CTL(61h)
 PortB bit7(PB7) clears shift register and IRQ1 with asserting 1. PORTB bit6(PB6) controls clock line, which is 1 normally.
@@ -183,6 +183,7 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 - Lynk 122 Key terminal keyboard doesn't work with the latest firmware, use version 1.03 instead.
 https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
 
+- On startup the converter ouputs low for 200us on clock line and immediately after that 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
 
 # XT protocol explanation
 https://www.cs.cmu.edu/~jmcm/info/key2.txt
