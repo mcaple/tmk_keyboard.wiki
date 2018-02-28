@@ -1,5 +1,5 @@
 ## TMK impl.
-Seems that keyboard host should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
+Keyboard host/converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
 ### TODO
 - Configuring interrupt at rising edge of clock line and `wait_clock_lo(20);` doesn't seem to be reasonable.
@@ -7,9 +7,13 @@ Seems that keyboard host should **read data line at falling edge of clock** accr
 - start/stop bit may be handled tricky to work with weird XT keyboards like Zenith.
 
 ### IBM XT(Lynk) and Clones(Zenith/Leading Edge/Microtech)
-To distinguish the two variants of singnaling needs to read data line at the first falling edge. It is IBM XT if data is low(0) and otherwise Clones.
+To distinguish the two variants of singnaling:
 
-Or **just ignore first falling egdge(0)** of IBM XT and wait for start-bit(1). This appears to be promising.
+1) read data line at the first falling edge of clock line. It is IBM XT if data is low(0) and otherwise Clones.
+
+Or
+
+2) **just ignore first falling egdge(0)** of IBM XT and wait for start-bit(1). This appears to be promising.
 
 #### IBM XT protocol
 Reading at falling egdes:
@@ -23,25 +27,48 @@ Reading at falling edges:
 start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
-### code
+### Reference code(ATMega32u4)
 
 ```
 // interrupt at falling edge
 #define XT_INT_INIT()  do {    \
     EICRA |= ((1<<ISC11) |      \
-              (1<<ISC10));      \
+              (0<<ISC10));      \
 } while (0)
 ```
-https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e38/converter/xt_usb/config.h#L58-L60
 
 
 ```
 ISR(XT_INT_VECT)
 {
-tbd
+    static enum {
+        START, BIT0, BIT1, BIT2, BIT3, BIT4, BIT5, BIT6, BIT7, END
+    } state = START;
+    static uint8_t data = 0;
+
+    // This is needed if using PCINT which can be called on both falling and rising edge
+    if (clock_in()) return;
+
+    switch (state) {
+        case START:
+            // ignore start(0) bit
+            if (!data_in()) return;
+            break;
+        case BIT0 ... BIT7:
+            data >>= 1;
+            if (data_in())
+                data |= 0x80;
+            break;
+    }
+    if (++state == END) {
+        pbuf_enqueue(data);
+        state = START;
+        data = 0;
+    }
+    return;
 }
 ```
-https://github.com/tmk/tmk_keyboard/blob/a9bce90c6090803a728592ae7ea563e2f3286e38/tmk_core/protocol/xt_interrupt.c#L67-L94
+
 
 
 
@@ -180,10 +207,12 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 
 - Since version 1.1 of his firmware Soarer has supported the 'reset pin', that 5th pin, that enable keyboards like the Leading Edge DC-2014 to work. It's mapped to PB7 (pin 12) on the atmega32u4. Great news for people that use the Teensy, but, I use the Pro Micro and PB7 isn't pinned out. https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
 
+- Hard reset pin outputs 500ms low pulse on PB7.
+
 - Lynk 122 Key terminal keyboard doesn't work with the latest firmware, use version 1.03 instead.
 https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
 
-- On startup as reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
+- On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
 
 # XT protocol explanation
 https://www.cs.cmu.edu/~jmcm/info/key2.txt
