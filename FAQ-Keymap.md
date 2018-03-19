@@ -297,7 +297,9 @@ Span: }Ç Swed: ,* Swiss: $£ UK: #~.
 Swed:<|> Swiss:<\> UK:\| Brazil: \|.
 ```
 
-### Other than US-QWERTY layout
+### Non US-QWERTY layout
+Assume that you are using non-US-QWERTY layout on your OS here.
+
 Computer world is absolutely US-centric and you have to think keymap in **US-QWERTY** way. Use 'Q'(`KC_Q`) for 'A' and 'Z'(`KC_Z`) for 'W' in [French-AZERTY](https://en.wikipedia.org/wiki/AZERTY) keyboard, for example.
 
 This is woe of us, who are minorities belong to rest of the world :)
