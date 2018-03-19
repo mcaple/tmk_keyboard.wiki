@@ -296,3 +296,8 @@ Span: }Ç Swed: ,* Swiss: $£ UK: #~.
 3 Typical language mappings: Belg:<\> FrCa:«°» Dan:<\> Dutch:]|[ Fren:<> Ger:<|> Ital:<> LatAm:<> Nor:<> Span:<>
 Swed:<|> Swiss:<\> UK:\| Brazil: \|.
 ```
+
+### Other than US-QWERTY layout
+Computer world is absolutely US-centric and you have to think keymap in **US-QWERTY** way. Use 'Q'(`KC_Q`) for 'A' and 'Z'(`KC_Z`) for 'W' in [French-AZERTY](https://en.wikipedia.org/wiki/AZERTY) keyboard, for example.
+
+This is woe of us, who are minorities belong to rest of the world :)
