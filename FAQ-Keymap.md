@@ -303,3 +303,23 @@ Assume that you are using non-US-QWERTY layout on your OS here.
 Computer world is absolutely US-centric and you have to think keymap in **US-QWERTY** way. Use 'Q'(`KC_Q`) for 'A' and 'Z'(`KC_Z`) for 'W' in [French-AZERTY](https://en.wikipedia.org/wiki/AZERTY) keyboard, for example.
 
 This is woe of us, who are minorities belong to rest of the world :)
+
+
+## Control LED when changing Layers
+You can hook API for this purpose. `hook_layer_change()` is called when `layer_state` is changed and you can define the function to control your LED.
+
+This is example from FC660C keymap file, it controls its LED when Layer1 state is changed.
+
+https://github.com/tmk/tmk_keyboard/blob/22f6cb273e347214bee1c31182764155a584a942/keyboard/fc660c/unimap_emu.c#L57-L65
+```
+#include "hook.h"
+void hook_layer_change(uint32_t layer_state)
+{
+    // lights LED on Insert when layer 1 is enabled
+    if (layer_state & (1L<<1)) {
+        PORTB &= ~(1<<5);
+    } else {
+        PORTB |=  (1<<5);
+    }
+}
+```
