@@ -323,3 +323,16 @@ void hook_layer_change(uint32_t layer_state)
     }
 }
 ```
+
+## Tap key(dual-role key) doesn't work for me
+At this time 'TAPPING_TERM' is only parameter for tap key. It is 200ms by default and you have to relase a key within the term to get 'tap' action and otherwise 'hold' action will come out.
+
+You can configure in your `config.h`.
+https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/config.h#L43-L44
+```
+/* period of tapping(ms) */
+#define TAPPING_TERM    300
+```
+
+Also see this entry for Tapping or Tap key.
+https://github.com/tmk/tmk_keyboard/wiki/Keymap#4-tapping
