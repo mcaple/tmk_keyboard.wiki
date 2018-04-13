@@ -31,7 +31,7 @@ Keymap code: https://gist.github.com/tmk/daa925e817cb2a80cd5bc55c4c7c81bd
 https://forum.colemak.com/topic/2158-dreymars-big-bag-of-keyboard-tricks-usb2usb-edition/#p18407
 
 
-## QWERTY on AZERTY
+## QWERTY on AZERTY host
 This is intended to use QWERTY layout forcibly somehow on host where AZERTY keyboard is expected. The keymap is tricky due to TMK key action limitation and craziness of AZERTY. [This issue](https://github.com/tmk/tmk_keyboard/issues/540) may mitigate this in future.
 
 https://geekhack.org/index.php?topic=69169.msg2592504#msg2592504
