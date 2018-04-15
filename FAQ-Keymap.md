@@ -336,3 +336,13 @@ https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/config.h#L43-L44
 
 Also see this entry for Tapping or Tap key.
 https://github.com/tmk/tmk_keyboard/wiki/Keymap#4-tapping
+
+## Mac keyboard layout setting
+Especially when you are using keyboard with physical ISO or JIS layout Mac may not recognize your keyboard type immediately and you have to specify the type manually.
+
+https://support.apple.com/kb/PH25495?locale=en_US&viewlocale=en_US
+
+### ISO keys strangely swapped?
+Try the above first. Go 'System Preferences -> Keyboard -> Input Sources' and replace current one with other source, for example, use 'British - PC' instead of 'British' for UK keyboard or vice versa.
+
+If this doesn't resolve your problem search the web for further infos or it is time to configure in your firmware keymap.
