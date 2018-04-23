@@ -1,11 +1,3 @@
-
-
-
-
-
-
-
-
 # Waveforms
 Host or converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
