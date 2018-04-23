@@ -1,72 +1,3 @@
-## TMK impl.
-Keyboard host/converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
-
-### TODO
-- Test: Hard reset is still needed?(Leading Edge, Zenith)
-- Test: works with Microtech signal?
-
-### Singal format variants
-To distinguish the two variants of format/singnaling:
-
-a) read data line at the first falling edge of clock line. It is IBM XT if data is low(0) and otherwise Clones.
-
-Or
-
-b) **just ignore first falling egdge(0)** of IBM XT and wait for start-bit(1). This appears to be promising.
-
-#### 1. IBM XT format(Lynk)
-Reading at falling egdes:
-```
-start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
-```
-
-#### 2. Clones format(Zenith/Leading Edge/Microtech)
-Reading at falling edges:
-```
-start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
-```
-
-### Reference code(ATMega32u4)
-https://github.com/tmk/tmk_keyboard/tree/xt_rev2
-```
-// interrupt at falling edge
-#define XT_INT_INIT()  do {    \
-    EICRA |= ((1<<ISC11) |      \
-              (0<<ISC10));      \
-} while (0)
-```
-
-
-```
-ISR(XT_INT_VECT)
-{
-    static enum {
-        START, BIT0, BIT1, BIT2, BIT3, BIT4, BIT5, BIT6, BIT7, END
-    } state = START;
-    static uint8_t data = 0;
-
-    // This is needed if using PCINT which can be called on both falling and rising edge
-    if (clock_in()) return;
-
-    switch (state) {
-        case START:
-            // ignore start(0) bit
-            if (!data_in()) return;
-            break;
-        case BIT0 ... BIT7:
-            data >>= 1;
-            if (data_in())
-                data |= 0x80;
-            break;
-    }
-    if (++state == END) {
-        pbuf_enqueue(data);
-        state = START;
-        data = 0;
-    }
-    return;
-}
-```
 
 
 
@@ -76,10 +7,17 @@ ISR(XT_INT_VECT)
 
 
 # Waveforms
+Host or converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
+
 XT signaling seems to exist two variants; IBM XT with two start bits and Clones with one start bit.
 
 ## original IBM XT(two start bits)
 This places 0 on first falling edge and 1 on second. In XT keyboard interface logic the first start bit is just ignored or has no effect.
+
+Reading at falling egdes:
+```
+start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+```
 
 ### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
 ![](https://i.imgur.com/AS3oAIU.png)
@@ -99,7 +37,10 @@ According to Tech Ref's schematic singals are read on **falling edge** by 8-bit 
 ## Clones(one start bit)
 They have just one start bit on first falling edge and their clock is fast in comparison with original.
 
-
+Reading at falling edges:
+```
+start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+```
 
 ### Leading Edge DC-2014
 ![](https://i.imgur.com/ri9WCn3.png)
@@ -291,3 +232,52 @@ allows users to attach AT keyboards to XT class computers.
 http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
 
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
+
+
+
+# TMK Implementation
+### TODO
+- Test: Hard reset is still needed?(Leading Edge, Zenith)
+- Test: works with Microtech signal?
+
+### Reference code(ATMega32u4)
+https://github.com/tmk/tmk_keyboard/tree/xt_rev2
+```
+// interrupt at falling edge
+#define XT_INT_INIT()  do {    \
+    EICRA |= ((1<<ISC11) |      \
+              (0<<ISC10));      \
+} while (0)
+```
+
+
+```
+ISR(XT_INT_VECT)
+{
+    static enum {
+        START, BIT0, BIT1, BIT2, BIT3, BIT4, BIT5, BIT6, BIT7, END
+    } state = START;
+    static uint8_t data = 0;
+
+    // This is needed if using PCINT which can be called on both falling and rising edge
+    if (clock_in()) return;
+
+    switch (state) {
+        case START:
+            // ignore start(0) bit
+            if (!data_in()) return;
+            break;
+        case BIT0 ... BIT7:
+            data >>= 1;
+            if (data_in())
+                data |= 0x80;
+            break;
+    }
+    if (++state == END) {
+        pbuf_enqueue(data);
+        state = START;
+        data = 0;
+    }
+    return;
+}
+```
