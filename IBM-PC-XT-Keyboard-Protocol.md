@@ -3,7 +3,7 @@ Host or converter should **read data line at falling edge of clock** accroding t
 
 XT signaling seems to exist two variants; IBM XT with two start bits and Clones with one start bit.
 
-## original IBM XT(two start bits)
+## Original IBM XT(two start bits)
 This places 0 on first falling edge and 1 on second. In XT keyboard interface logic the first start bit is just ignored or has no effect.
 
 Reading at falling egdes:
