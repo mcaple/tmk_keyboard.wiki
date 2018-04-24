@@ -198,10 +198,10 @@ http://www.minuszerodegrees.net/manuals/IBM_5150_Technical_Reference_6322507_APR
 
 http://bitsavers.org/pdf/ibm/pc/xt/
 
-### Code Set 1
+### Scan Code Set 1
 http://www.computer-engineering.org/ps2keyboard/scancodes1.html
 
-
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-2.html
 
 ### PC/XT wave form:
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
