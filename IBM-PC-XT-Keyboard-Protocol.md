@@ -199,6 +199,8 @@ http://www.minuszerodegrees.net/manuals/IBM_5150_Technical_Reference_6322507_APR
 http://bitsavers.org/pdf/ibm/pc/xt/
 
 ### Scan Code Set 1
+https://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
+
 http://www.computer-engineering.org/ps2keyboard/scancodes1.html
 
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-2.html
