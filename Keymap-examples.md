@@ -38,6 +38,13 @@ https://geekhack.org/index.php?topic=69169.msg2592504#msg2592504
 
 Keymap Editor link: https://goo.gl/zz2DUx
 
+
+## Vim arrow
+
+> I make vim arrow keymap (Control + H, J, K, L to left, down, up, right arrows)
+
+https://github.com/tmk/tmk_keyboard/pull/555
+
 # Share you idea here
 ## Space-Fn locking
 
