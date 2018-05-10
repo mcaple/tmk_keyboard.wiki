@@ -54,3 +54,37 @@ Would be great to make a space-fn keymap, with locking mecanism. If you need you
 - Permanent layer toggle on secondary layer, on the lock key
 - Tap action for "space" on secondary layer to return to primary
 Is it doable? Is it the right way? Bonus: With two space bars (think Atreus with both thumbs on space), you could implement fn1 on left with locking on right, fn2 on right with locking on left, and unlock on both...
+
+## Flash LED on key presses
+It turns on Leds for 100ms when any key is pressed, for a fun. You can add this code to your keymap file
+
+```
+diff --git a/keyboard/fc660c/unimap.c b/keyboard/fc660c/unimap.c
+index 77c3350..9dbd04c 100644
+--- a/keyboard/fc660c/unimap.c
++++ b/keyboard/fc660c/unimap.c
+@@ -17,3 +17,21 @@ const action_t actionmaps[][UNIMAP_ROWS][UNIMAP_COLS] PROGMEM = {
+         LCTL,LGUI,LALT,          SPC,                     RALT,RCTL,GRV, LEFT,DOWN,RGHT
+     ),
+ };
++
++
++#define LED_ON()        PORTB &= ~(1<<5 | 1<<6)
++#define LED_OFF()       PORTB |=  (1<<5 | 1<<6)
++#define LED_DURATION    100
++static uint16_t last_ms = 0;
++void hook_matrix_change(keyevent_t event) {
++    if (event.pressed) {
++        LED_ON();
++        last_ms = timer_read();
++    }
++}
++
++void hook_keyboard_loop(void) {
++    if (TIMER_DIFF_16(last_ms, timer_read()) > LED_DURATION) {
++        LED_OFF();
++    }
++}
+```
+
+https://geekhack.org/index.php?topic=88439.msg2606655#msg2606655
