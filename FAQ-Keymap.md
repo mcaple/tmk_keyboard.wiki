@@ -1,6 +1,9 @@
 ## READ FIRST
 https://github.com/tmk/tmk_core/blob/master/doc/keymap.md
 
+## KEYMAP, ACTIONMAP and UNIMAP
+KEYMAP is legacy format which uses 8-bit keycodes while ACTIONMAP is new one which uses 16-bit action codes. UNIMAP is a kind of ACTIONMAP and used mainly for Keymap Editor.
+
 ## How to get keycode
 See [doc/keycode.txt](https://github.com/tmk/tmk_core/blob/master/doc/keycode.txt).
 Keycodes are actually defined in [common/keycode.h](https://github.com/tmk/tmk_core/blob/master/common/keycode.h).
