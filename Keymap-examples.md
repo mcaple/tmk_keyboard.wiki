@@ -3,6 +3,22 @@ https://github.com/tmk/tmk_keyboard/issues/265
 
 ---
 
+## SpaceFN
+Refer to this topic on GeekHack for discussion on the layout.
+
+https://geekhack.org/index.php?topic=51069.0
+
+### Code
+TBD
+
+### Keymap Editor
+SpaceFN layout: https://goo.gl/aFmnbY
+
+This link itself is for HHKB but you can select your TMK product in 'Base Firmware File' to download proper firmware.
+
+
+
+
 ## Reverse-shifted for numbers
 With pressing Shift and '1' key you get **1** while with just '1' key you get **!**.
 - https://geekhack.org/index.php?topic=41989.msg1959718#msg1959718
