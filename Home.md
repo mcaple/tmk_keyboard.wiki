@@ -93,9 +93,8 @@ dfu-programmer <controller> reset
 
 - `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Conveter) or **atmega32u2**(for other Converters and Alps64). 
 
-- `<your_firmware.hex>` part should be file path to firmware hex file.
+- `<your_firmware.hex>` part should be file path to firmware hex file. You can copy file path by draging the firmware file from Finder or Explorer into terminal window like [this](https://lifehacker.com/5382503/quickly-copy-file-paths-to-your-command-prompt-via-drag-and-drop).
 
-See manual of dfu-programmer for the detail. 
 
 ### Permission
 On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
