@@ -17,10 +17,13 @@ Before install you can find your device under 'Other Devices'.
 
 image::http://i.imgur.com/HbWkXbE.png?1[Before install]
 
-After install it will be located under 'LibUSB-Win32 Devices'.
+After install it will be located under 'LibUSB-Win32 Devices' or
 
 image::http://i.imgur.com/Kg8SAnV.png?1[After install]
 
+under 'Atmel USB Devices'.
+
+image::https://i.imgur.com/8ZczrmH.png
 
 == Troubleshooting
 Try to reinstall driver first, you may have to uninstall driver first. Also see http://imgur.com/a/bnwzy .
