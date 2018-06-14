@@ -23,7 +23,7 @@ image::http://i.imgur.com/Kg8SAnV.png?1[After install]
 
 under 'Atmel USB Devices'.
 
-image::https://i.imgur.com/8ZczrmH.png
+image::https://i.imgur.com/8ZczrmH.png[After install 2]
 
 == Troubleshooting
 Try to reinstall driver first, you may have to uninstall driver first. Also see http://imgur.com/a/bnwzy .
