@@ -99,7 +99,7 @@ On Linux and Mac OSX you will need proper permission to program a microcontrolle
 
 
 ## QMK Toolbox
-This also probably works. https://github.com/qmk/qmk_toolbox
+This probably works for TMK also. https://github.com/qmk/qmk_toolbox
 
 You can download from: https://github.com/qmk/qmk_toolbox/releases
 
