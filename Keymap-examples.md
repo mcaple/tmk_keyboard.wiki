@@ -43,6 +43,11 @@ http://www.keyboard-layout-editor.com/#/gists/3f4485a4bef29532c9d25c522d221037
 Keymap code: https://gist.github.com/tmk/daa925e817cb2a80cd5bc55c4c7c81bd
 
 
+## Colemak
+### Plain Colemak layout on Keymap Editor
+You will be able to use this as starting point.
+https://goo.gl/t2b5W4
+
 ## Colemak and extended layout by DreymaR
 https://forum.colemak.com/topic/2158-dreymars-big-bag-of-keyboard-tricks-usb2usb-edition/#p18407
 
