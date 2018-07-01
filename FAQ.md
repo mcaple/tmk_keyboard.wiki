@@ -246,3 +246,14 @@ NKRO keyboard tends to work with some BIOS/EFI while not with others. 6KRO is li
 ### AtLibUsbDfu.dll not found
 Remove current driver and reinstall one FLIP provides from DeviceManager.
 http://imgur.com/a/bnwzy
+
+## How to add extra button on PS/2 converter
+You can add your code in `matrix_scan()` function to scan the buttons.
+https://github.com/tmk/tmk_keyboard/blob/master/converter/ps2_usb/matrix.c#L144
+
+The function is called repeatedly every so often in main loop and would be good place to add your code in this case. TMK converters translate scancode got from keyboard into key stataus as a bit in array `matrix[]`.
+
+I think you can add state of those buttons into the array `matrix[]` using scancodes unused in your keyboard, for example F13(0x08) and F14(0x10). Use 'matrix_make()` and `matrix_break()` to change status of the button, like `matrix_make(0x08)` when it is pressed.
+https://github.com/tmk/tmk_keyboard/blob/master/converter/ps2_usb/matrix.c#L407-L423
+
+https://geekhack.org/index.php?topic=72052.msg2630974#msg2630974
