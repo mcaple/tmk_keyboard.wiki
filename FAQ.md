@@ -248,6 +248,10 @@ Remove current driver and reinstall one FLIP provides from DeviceManager.
 http://imgur.com/a/bnwzy
 
 ## How to add extra button on PS/2 converter
+> Sorry if this was asked already, could you describe the steps needed to add two extra buttons to the ps2_usb tmk converter? Or is there some support already? 
+> I mean, buttons connected directly to some pins of the atmega32u4. 
+> Thanks!
+
 You can add your code in `matrix_scan()` function to scan the buttons.
 https://github.com/tmk/tmk_keyboard/blob/master/converter/ps2_usb/matrix.c#L144
 
