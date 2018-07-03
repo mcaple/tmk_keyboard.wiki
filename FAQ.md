@@ -252,6 +252,8 @@ http://imgur.com/a/bnwzy
 > I mean, buttons connected directly to some pins of the atmega32u4. 
 > Thanks!
 
+https://geekhack.org/index.php?topic=72052.msg2630974#msg2630974
+
 You can add your code in `matrix_scan()` function to scan the buttons.
 https://github.com/tmk/tmk_keyboard/blob/master/converter/ps2_usb/matrix.c#L144
 
@@ -260,4 +262,5 @@ The function is called repeatedly every so often in main loop and would be good 
 I think you can add state of those buttons into the array `matrix[]` using scancodes unused in your keyboard, for example F13(0x08) and F14(0x10). Use 'matrix_make()` and `matrix_break()` to change status of the button, like `matrix_make(0x08)` when it is pressed.
 https://github.com/tmk/tmk_keyboard/blob/master/converter/ps2_usb/matrix.c#L407-L423
 
-https://geekhack.org/index.php?topic=72052.msg2630974#msg2630974
+### Code by Laser
+https://geekhack.org/index.php?topic=14618.msg2632125#msg2632125
