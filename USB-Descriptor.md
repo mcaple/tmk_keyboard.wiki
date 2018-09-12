@@ -47,7 +47,7 @@ Device Descriptor:
 ```
 
 ## On Windows
-These tools can be used to get the info.
+These tools can be used to get descriptors.
 
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 
