@@ -61,5 +61,9 @@ This gives you info perhaps?
 
 
 
-# Explanation of USB Descriptor in 'USB in a NutShell'
+# USB Descriptor in 'USB in a NutShell'
 https://www.beyondlogic.org/usbnutshell/usb5.shtml
+
+
+# HID Riport Descriptor
+https://github.com/tmk/tmk_keyboard/wiki/HID-Report-Descriptor
