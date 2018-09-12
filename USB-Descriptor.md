@@ -1,0 +1,63 @@
+# How to get descriptor
+## On Linux
+You can use `lsusb -v` to get descriptor. To designate your device give vendor and product ID to `-d` option.
+
+    lsusb -v -d feed:cafe
+
+You will see output like below.
+
+```
+Bus 001 Device 035: ID feed:caaa  
+Device Descriptor:
+  bLength                18
+  bDescriptorType         1
+  bcdUSB               1.10
+  bDeviceClass            0 (Defined at Interface level)
+  bDeviceSubClass         0 
+  bDeviceProtocol         0 
+  bMaxPacketSize0         8
+  idVendor           0xfeed 
+  idProduct          0xcaaa 
+  bcdDevice            1.04
+  iManufacturer           1 t.m.k.
+  iProduct                2 HHKB mod
+  iSerial                 0 
+  bNumConfigurations      1
+  Configuration Descriptor:
+    bLength                 9
+    bDescriptorType         2
+    wTotalLength          109
+    bNumInterfaces          4
+    bConfigurationValue     1
+    iConfiguration          0 
+    bmAttributes         0xa0
+      (Bus Powered)
+      Remote Wakeup
+    MaxPower              100mA
+    Interface Descriptor:
+      bLength                 9
+      bDescriptorType         4
+      bInterfaceNumber        0
+      bAlternateSetting       0
+      bNumEndpoints           1
+      bInterfaceClass         3 Human Interface Device
+      bInterfaceSubClass      1 Boot Interface Subclass
+      bInterfaceProtocol      1 Keyboard
+...
+```
+
+## On Windows
+- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
+
+- [Thesycon USB Descriptor Dumper](http://www.thesycon.de/eng/usb_descriptordumper.shtml)
+
+
+## On MacOS
+This gives you info perhaps?
+
+    system_profiler SPUSBDataType
+
+
+
+# Explanation of USB Descriptor in 'USB in a NutShell'
+https://www.beyondlogic.org/usbnutshell/usb5.shtml
