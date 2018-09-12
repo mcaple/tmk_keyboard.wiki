@@ -47,6 +47,8 @@ Device Descriptor:
 ```
 
 ## On Windows
+These tools can be used to get the info.
+
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 
 - [Thesycon USB Descriptor Dumper](http://www.thesycon.de/eng/usb_descriptordumper.shtml)
