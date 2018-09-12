@@ -65,5 +65,5 @@ This gives you info perhaps?
 https://www.beyondlogic.org/usbnutshell/usb5.shtml
 
 
-# HID Riport Descriptor
+# HID Report Descriptor
 https://github.com/tmk/tmk_keyboard/wiki/HID-Report-Descriptor
