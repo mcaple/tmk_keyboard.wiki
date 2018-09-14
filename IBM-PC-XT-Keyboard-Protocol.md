@@ -73,6 +73,7 @@ IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit7 is stored in 
 
 
 Quoted from useful comment of AT2XT keyboard converter.
+https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L466-L479
 ```
 ;	The XT interface is very simple.  Bits are shifted into an 74LS322 shift
 ;	register.  When the start bit reaches the high-order bit of the shift
@@ -85,12 +86,13 @@ Quoted from useful comment of AT2XT keyboard converter.
 ;	follow with a high "real start".  Apparently, this results in more
 ;	stable performace.  We'll do the same thing.
 ;
+```
+```
 ;	Clock is held low by the PC as an inhibit--the keyboard should (and
 ;	cannot) send data until both data and clock lines have been allowed
 ;	to go high.
 ```
-https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L466-L479
-
+This is not true. To inhibit keyboard from sending **Data** is hold low, while holding Clock means soft [keyboard reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#keyboard-reset).
 
 
 ## Chip data
