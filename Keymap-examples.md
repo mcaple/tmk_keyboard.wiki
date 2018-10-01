@@ -48,8 +48,12 @@ Keymap code: https://gist.github.com/tmk/daa925e817cb2a80cd5bc55c4c7c81bd
 You will be able to use this as starting point.
 https://goo.gl/t2b5W4
 
-## Colemak and extended layout by DreymaR
+### Colemak and extended layout by DreymaR
 https://forum.colemak.com/topic/2158-dreymars-big-bag-of-keyboard-tricks-usb2usb-edition/#p18407
+
+### Colemak keymap file for HHKB JP
+https://github.com/tmk/tmk_keyboard/pull/577
+https://github.com/tmk/tmk_keyboard/blob/924ae8be4f668e99c95c585fbf3025013d2fee9d/keyboard/hhkb/keymap_jp_colemak.c
 
 
 ## QWERTY on AZERTY host
