@@ -141,7 +141,7 @@ PortB bit7(PB7) clears shift register and IRQ1 with asserting 1. PORTB bit6(PB6)
 # Soarer's converter
 [XT/AT/PS2/Terminal to USB Converter with NKRO](https://geekhack.org/index.php?topic=17458.0)
 
-- Since version 1.1 of his firmware Soarer has supported the 'reset pin', that 5th pin, that enable keyboards like the Leading Edge DC-2014 to work. It's mapped to PB7 (pin 12) on the atmega32u4. Great news for people that use the Teensy, but, I use the Pro Micro and PB7 isn't pinned out. https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
+- Since version 1.1**0** of his firmware Soarer has supported the 'reset pin', that 5th pin, that enable keyboards like the Leading Edge DC-2014 to work. It's mapped to PB7 (pin 12) on the atmega32u4. Great news for people that use the Teensy, but, I use the Pro Micro and PB7 isn't pinned out. https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
 
 - Hard reset pin outputs 500ms low pulse on PB7.
 
