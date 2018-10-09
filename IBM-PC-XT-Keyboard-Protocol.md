@@ -239,7 +239,8 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
 - Test: works with Microtech signal?
 
 ### Reference code(ATMega32u4)
-https://github.com/tmk/tmk_keyboard/tree/xt_rev2
+https://github.com/tmk/tmk_keyboard/blob/b6cc5394b86ddc8ada190778032604257bedbf1b/tmk_core/protocol/xt_interrupt.c#L91-L135
+
 ```
 // interrupt at falling edge
 #define XT_INT_INIT()  do {    \
@@ -252,27 +253,44 @@ https://github.com/tmk/tmk_keyboard/tree/xt_rev2
 ```
 ISR(XT_INT_VECT)
 {
+    /*
+     * XT signal format consits of 10 or 9 clocks and sends start bits and 8-bit data,
+     * which should be read on falling edge of clock.
+     *
+     *  start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
+     *
+     * Original IBM XT keyboard sends start(0) bit while some of clones don't.
+     * Start(0) bit is read as low on data line while start(1) as high.
+     *
+     * https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol
+     */
     static enum {
-        START, BIT0, BIT1, BIT2, BIT3, BIT4, BIT5, BIT6, BIT7, END
+        START, BIT0, BIT1, BIT2, BIT3, BIT4, BIT5, BIT6, BIT7
     } state = START;
     static uint8_t data = 0;
 
+    uint8_t dbit = XT_DATA_READ();
+
     // This is needed if using PCINT which can be called on both falling and rising edge
-    if (clock_in()) return;
+    //if (XT_CLOCK_READ()) return;
 
     switch (state) {
         case START:
             // ignore start(0) bit
-            if (!data_in()) return;
+            if (!dbit) return;
             break;
         case BIT0 ... BIT7:
             data >>= 1;
-            if (data_in())
+            if (dbit)
                 data |= 0x80;
             break;
     }
-    if (++state == END) {
-        pbuf_enqueue(data);
+    if (state++ == BIT7) {
+        ringbuf_put(&rb, data);
+        if (ringbuf_is_full(&rb)) {
+            XT_DATA_LO();  // inhibit keyboard sending
+            print("Full");
+        }
         state = START;
         data = 0;
     }
