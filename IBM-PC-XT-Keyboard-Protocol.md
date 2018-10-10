@@ -44,8 +44,7 @@ This shows released "Z"(0xAC).
 ![](http://i.imgur.com/9EaWXlh.png)
 
 - https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
-- https://github.com/tmk/tmk_keyboard/pull/437
-- https://github.com/namato/tmk_z150
+
 
 ### Microtech made in Brazil
 ![](https://i.imgur.com/7t2zfnI.png)
@@ -212,11 +211,15 @@ http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456
 ### PC/XT wave form:
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 
-### XT Zenith Z-150:
-https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html
+### Zenith Z-150 XT:
+- discussion: https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html
+- namato's Z-150 converter repo: https://github.com/namato/tmk_z150 ([my thought](https://github.com/tmk/tmk_keyboard/pull/437))
+
 
 ### Leading edge DC-2014:
-https://geekhack.org/index.php?topic=17458.msg701240#msg701240
+- waveform: https://geekhack.org/index.php?topic=17458.msg701240#msg701240
+- pcb pics:https://geekhack.org/index.php?topic=17458.msg670757#msg670757
+- hard reset is needed?: https://geekhack.org/index.php?topic=17458.msg672060#msg672060
 
 ### IBM Model F XT wave form:
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
@@ -235,8 +238,15 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
 
 # TMK Implementation
 ### TODO
-- Test: Hard reset is still needed?(Leading Edge, Zenith)
-- Test: works with Microtech signal?
+#### Test: Hard reset is still needed?(Leading Edge, Zenith)
+- [Zenith Z-150](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-60.html#p425932) certainly needs.
+
+#### Test: works with Microtech signal?
+
+#### Reset pin for ProMicro
+ProMicro has no pinout for PB7, 
+https://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448-30.html
+
 
 ### Reference code(ATMega32u4)
 https://github.com/tmk/tmk_keyboard/blob/b6cc5394b86ddc8ada190778032604257bedbf1b/tmk_core/protocol/xt_interrupt.c#L91-L135
