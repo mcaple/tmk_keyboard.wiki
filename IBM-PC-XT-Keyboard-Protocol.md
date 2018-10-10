@@ -237,6 +237,9 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
 
 
 # TMK Implementation
+- Discussion: https://geekhack.org/index.php?topic=94649.0
+- Source code: https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
+
 ### TODO
 #### Test: Hard reset is still needed?(Leading Edge, Zenith)
 - [Zenith Z-150](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-60.html#p425932) certainly needs.
