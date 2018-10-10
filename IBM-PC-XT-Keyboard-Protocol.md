@@ -310,15 +310,3 @@ ISR(XT_INT_VECT)
     return;
 }
 ```
-
-### History
-Tested with AT2XT converter and PS/2 keyboard(Realforce 101).
-
-|commit|description|
-|------|-------|
-|alh8400| This works for me(@tmk) except for E0-escpaed keys. |
-|5cbc226| Doesn't work for me. This changes interrupt timing from falling to **rising edge**. |
-|8a92f25| Protocol code is rewrote by me and interrupt timing is changed to **falling edge** again. |
-|773a919| Still works for me. |
-|acbea7f| Still works for me. This configures pin setting once and read pin without wait to make data read timing fast. |
-|acbea7f| E0-escpaed keys support. Cleaner keymaps. |
