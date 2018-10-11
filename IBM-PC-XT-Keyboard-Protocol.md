@@ -127,7 +127,7 @@ https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
 ### SN75477 PERIPHERAL DRIVERS
 http://www.ti.com/lit/ds/slrs025a/slrs025a.pdf
 
-PB3 output of 8255A is connected to SN75477 through E5 jumper. It seems that PB3 signal is inverted by this chip and can control keyboard data line when enabling this connection by E5 but it is disabled by default. PB3 can be ignored??
+PB2(misslabeled PB3 on schematic of TechRef '84?) output of 8255A is connected to SN75477 through E5 jumper. It seems that PB2 signal is inverted by this chip and can control keyboard data line when enabling this connection by E5 but it is disabled by default. PB2 can be ignored??
 
 
 
@@ -146,8 +146,12 @@ PB3 output of 8255A is connected to SN75477 through E5 jumper. It seems that PB3
 ### PORT_B, KB_CTL(61h)
 Asserting PortB bit7(PB7) of 8255A clears shift register and IRQ1. PORTB bit6(PB6) of 8255A controls clock line, which is 1 normally.
 
-### PB3 data line control
-It seems that PB3 signal is inverted by this chip and can control keyboard data line when enabling this connection by E5 but it is disabled by default. PB3 should be ignored??
+### PB2 data line control
+This is misslabeled PB3 on schematic of TechRef '84. It seems that PB2 signal is inverted by SN75477 and can control keyboard data line when enabling this connection by E5 but it is disabled by default. PB2 should be ignored??
+
+In p.45(1-26) of this reference PB2 is called as 'Spare'.
+http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
+
 
 
 # Soarer's converter
