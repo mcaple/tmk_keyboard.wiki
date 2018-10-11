@@ -93,7 +93,7 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 ;	cannot) send data until both data and clock lines have been allowed
 ;	to go high.
 ```
-This is not true. To inhibit keyboard from sending **Data** is hold low, while holding Clock means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#keyboard-soft-reset).
+This is not true. To inhibit keyboard from sending **Data** is hold low, while holding Clock means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
 
 
 ## Chip data
