@@ -155,7 +155,7 @@ Asserting PortB bit7(PB7) of 8255A clears shift register and IRQ1. PORTB bit6(PB
 
 - Since version 1.1**0** of his firmware Soarer has supported the 'reset pin', that 5th pin, that enable keyboards like the Leading Edge DC-2014 to work. It's mapped to PB7 (pin 12) on the atmega32u4. Great news for people that use the Teensy, but, I use the Pro Micro and PB7 isn't pinned out. https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
 
-- Hard reset pin outputs 500ms low pulse on PB7.
+- Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset.
 
 - Lynk 122 Key terminal keyboard doesn't work with the latest firmware, use version 1.03 instead.
 https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
