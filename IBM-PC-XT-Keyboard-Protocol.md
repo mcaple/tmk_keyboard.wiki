@@ -23,7 +23,7 @@ The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard w
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
-According to Tech Ref's schematic singals are read on **falling edge** by 8-bit shift register.
+According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
 
 
 ## Clones(one start bit)
@@ -64,6 +64,8 @@ XT keyboard interface is defined just with 8-bit shift register and flip-flops T
 
 ## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
+
+p.148 http://www.reenigne.org/crtc/PC-XT.pdf
 
 ## Protocol
 With two flip-flops clock signal from keyboard gets synchronized and **inverse** in system, this gives positive-edge(rising) on CLK pin of shift register(LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
@@ -119,10 +121,10 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 
 
 # PC XT BIOS code
-- KB_INT: p5-50 of Tech Ref 
-- VECTOR TABLE: p5-102 of Tec Ref
-- KBD_RESET: p5-98 of Tech Ref
-- Tec Ref: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
+- KB_INT: p5-50 of TechRef 
+- VECTOR TABLE: p5-102 of TechRef
+- KBD_RESET: p5-98 of TechRef
+- TechRef: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 ### 8088 IRQ1(interrupt 09h)
 `KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of S74 and shift register though PB7.
