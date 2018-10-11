@@ -138,8 +138,7 @@ It just seems to invert PB3 output of 8255A in terms of logic. A input is connec
 - TechRef: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 ### 8088 IRQ1(interrupt 09h)
-`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of 74LS74(U70) and shift register though PB7 of 8255A.
-Scan code 0xFF means overrun.
+`KB_INT` routine is called on each IRQ1 and it clears IRQ1 asserting on 74LS74(U70) and shift register via hi(1) pulse on PB7 of 8255A. Scan code 0xFF means overrun.
 
 ### Keyboard soft reset
 `KBD_RESET` resets keyboard with **pulling clock line low for 20ms**(p5-98), keyboard is expected to return 0xAA(p5-32).
