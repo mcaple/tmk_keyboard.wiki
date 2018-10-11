@@ -99,7 +99,7 @@ This is not true. To inhibit keyboard from sending **Data** is hold low, while h
 ## Keyboard hard reset
 XT host resets keyboard through KBDRESET pin of keyboard connector, which is connected to reset signal output of 8284A clock oscillator.(See TechRef '84 p.138 below.) The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
 
-Sorarer's converter outputs 500ms low pulse on PB7 for hard reset. Also TMK converter does same thing wit `XT_RESET()` defined in `config.h`.
+Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset. Also TMK converter does same thing wit `XT_RESET()` defined in `config.h`.
 
 p.138 http://www.reenigne.org/crtc/PC-XT.pdf
 
@@ -138,14 +138,14 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 - TechRef: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 ### 8088 IRQ1(interrupt 09h)
-`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of 74LS74(U70) and shift register though PB7.
+`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of 74LS74(U70) and shift register though PB7 of 8255A.
 Scan code 0xFF means overrun.
 
 ### Keyboard soft reset
 `KBD_RESET` resets keyboard with **pulling clock line low for 20ms**(p5-98), keyboard is expected to return 0xAA(p5-32).
 
 ### PORT_B, KB_CTL(61h)
-PortB bit7(PB7) clears shift register and IRQ1 with asserting 1. PORTB bit6(PB6) controls clock line, which is 1 normally.
+Asserting PortB bit7(PB7) of 8255A clears shift register and IRQ1. PORTB bit6(PB6) of 8255A controls clock line, which is 1 normally.
 
 
 
