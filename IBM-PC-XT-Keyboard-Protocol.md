@@ -131,7 +131,7 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 Scan code 0xFF means overrun.
 
 ### Keyboard soft reset
-`KBD_RESET` resets keyboard with **pulling clock line low for 20ms**, keyboard is expected to return 0xAA(p5-32).
+`KBD_RESET` resets keyboard with **pulling clock line low for 20ms**(p5-98), keyboard is expected to return 0xAA(p5-32).
 
 ### PORT_B, KB_CTL(61h)
 PortB bit7(PB7) clears shift register and IRQ1 with asserting 1. PORTB bit6(PB6) controls clock line, which is 1 normally.
