@@ -93,7 +93,7 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 ;	cannot) send data until both data and clock lines have been allowed
 ;	to go high.
 ```
-This is not true. To inhibit keyboard from sending **Data** is hold low, while holding Clock means soft [keyboard reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#keyboard-reset).
+This is not true. To inhibit keyboard from sending **Data** is hold low, while holding Clock means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#keyboard-soft-reset).
 
 
 ## Chip data
@@ -130,7 +130,7 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 `KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of S74 and shift register though PB7.
 Scan code 0xFF means overrun.
 
-### Keyboard reset
+### Keyboard soft reset
 `KBD_RESET` resets keyboard with **pulling clock line low for 20ms**, keyboard is expected to return 0xAA(p5-32).
 
 ### PORT_B, KB_CTL(61h)
