@@ -68,9 +68,9 @@ XT keyboard interface is defined just with 8-bit shift register and flip-flops T
 p.148 http://www.reenigne.org/crtc/PC-XT.pdf
 
 ## Protocol
-With two flip-flops clock signal from keyboard gets synchronized and **inverse** in system, this gives positive-edge(rising) on CLK pin of shift register(LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
+With two flip-flops clock signal from keyboard gets synchronized and **inverse** in system, this gives positive-edge(rising) on CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
 
-IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit7 is stored in shift register. After that data line is kept low until IRQ1 is cleared.
+IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. After that data line is kept low until IRQ1 is cleared.
 
 
 Quoted from useful comment of AT2XT keyboard converter.
@@ -118,13 +118,13 @@ Two clock domains synchronization. Clock signal from keyboard and XT system inte
 https://www.eetimes.com/document.asp?doc_id=1276114
 
 
-### S74 Positive-edge D Flip-Flop
+### 74LS74 Positive-edge D Flip-Flop
 http://www.ti.com/lit/ds/symlink/sn74ls74a.pdf
 
-### LS322 8-bit Shift Register
+### 74LS322 8-bit Shift Register
 https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
 
-### 75477 PERIPHERAL DRIVERS
+### SN75477 PERIPHERAL DRIVERS
 http://www.ti.com/lit/ds/slrs025a/slrs025a.pdf
 
 It just seems to invert PB3 output in terms of logic. A input is connected to ground with E5 jumper by default and Y output delivers Hi in the result. This can be ignored.
@@ -138,7 +138,7 @@ It just seems to invert PB3 output in terms of logic. A input is connected to gr
 - TechRef: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 ### 8088 IRQ1(interrupt 09h)
-`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of S74 and shift register though PB7.
+`KB_INT` routine is called on each IRQ1 and it clears IRQ1 assert of 74LS74(U70) and shift register though PB7.
 Scan code 0xFF means overrun.
 
 ### Keyboard soft reset
