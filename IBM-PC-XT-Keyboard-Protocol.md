@@ -97,7 +97,7 @@ This is not true. To inhibit keyboard from sending **Data** is hold low, while h
 
 
 ## Keyboard hard reset
-XT host resets keyboard through KBDRESET pin of keyboard connector, which is connected to reset signal output of 8284A clock oscillator. The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
+XT host resets keyboard through KBDRESET pin of keyboard connector, which is connected to reset signal output of 8284A clock oscillator.(See TechRef '84 p.138 below.) The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
 
 Sorarer's converter outputs 500ms low pulse on PB7 for hard reset. Also TMK converter does same thing wit `XT_RESET()` defined in `config.h`.
 
