@@ -127,7 +127,7 @@ https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
 ### SN75477 PERIPHERAL DRIVERS
 http://www.ti.com/lit/ds/slrs025a/slrs025a.pdf
 
-It just seems to invert PB3 output of 8255A in terms of logic. A input is connected to ground with E5 jumper by default and Y output delivers Hi in the result. This can be ignored.
+PB3 output of 8255A is connected to SN75477 through E5 jumper. It seems that PB3 signal is inverted by this chip and can control keyboard data line when enabling this connection by E5 but it is disabled by default. PB3 can be ignored??
 
 
 
@@ -146,7 +146,8 @@ It just seems to invert PB3 output of 8255A in terms of logic. A input is connec
 ### PORT_B, KB_CTL(61h)
 Asserting PortB bit7(PB7) of 8255A clears shift register and IRQ1. PORTB bit6(PB6) of 8255A controls clock line, which is 1 normally.
 
-
+### PB3 data line control
+It seems that PB3 signal is inverted by this chip and can control keyboard data line when enabling this connection by E5 but it is disabled by default. PB3 should be ignored??
 
 
 # Soarer's converter
