@@ -127,7 +127,7 @@ https://www.unicornelectronics.com/ftp/Data%20Sheets/74ls322.pdf
 ### SN75477 PERIPHERAL DRIVERS
 http://www.ti.com/lit/ds/slrs025a/slrs025a.pdf
 
-It just seems to invert PB3 output in terms of logic. A input is connected to ground with E5 jumper by default and Y output delivers Hi in the result. This can be ignored.
+It just seems to invert PB3 output of 8255A in terms of logic. A input is connected to ground with E5 jumper by default and Y output delivers Hi in the result. This can be ignored.
 
 
 
