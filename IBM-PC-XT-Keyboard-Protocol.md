@@ -186,7 +186,7 @@ PB2(misslabeled PB3 on schematic of TechRef '84?) output of 8255A is connected t
 - TechRef: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 ### 8088 IRQ1(interrupt 09h)
-`KB_INT` routine is called on each IRQ1 and it clears IRQ1 asserting on 74LS74(U70) and shift register via hi(1) pulse on PB7 of 8255A. Scan code 0xFF means overrun.
+`KB_INT` routine is called on each IRQ1 and it clears IRQ1 and shift register by hi(1) pulse of PB7 on 8255A. Scan code 0xFF means overrun.
 
 ### Keyboard soft reset
 `KBD_RESET` resets keyboard with **pulling clock line low for 20ms**(p5-98), keyboard is expected to return 0xAA(p5-32).
