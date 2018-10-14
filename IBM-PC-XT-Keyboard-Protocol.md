@@ -95,6 +95,8 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 ```
 This is not true. To inhibit keyboard from sending **Data** is hold low, while holding Clock means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
 
+## Connector
+DIN 5P 240-degree
 
 ## Keyboard hard reset
 XT host resets keyboard through KBDRESET pin of keyboard connector, which is connected to reset signal output of 8284A clock oscillator.(See TechRef '84 p.138 below.) The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
