@@ -103,7 +103,7 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 ;	cannot) send data until both data and clock lines have been allowed
 ;	to go high.
 ```
-It appears BIOS doesn't control Clock line except for soft reset.
+It appears BIOS doesn't control Clock line except for soft reset(holding low for 20ms).
 
 ### 2) PC HARDWARE FAQ
 Q) 3.26  How does the keyboard interface work? [From: jhallen@world.std.com (Joseph H Allen)]
@@ -139,7 +139,7 @@ scan-codes.  Codes 128-255 are the release codes- they're the same as the
 scan codes, but with the high bit set.  The XT keyboard has only 84 keys, so
 not all of the scan-codes are used.
 ```
-
+Assuming shcematic of TechRef is correct XT uses holding **Data** line low to inhibit sending, though this refers to **Clock(CTS)**.
 
 ## Connector
 DIN 5P 240-degree
