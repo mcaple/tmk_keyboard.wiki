@@ -77,7 +77,7 @@ start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 start(0) strobes low on data line while start(1) does high.
 Original PC/XT keyboard spits out start(0) but some ohters don't for some reason.
 
-**You have to ignore start(0), wait for start(1) and then recevie the 8-bit data.**
+**Ignore start(0), wait for start(1) and then recevie the 8-bit data.**
 
 
 IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. After that data line is kept low until IRQ1 is cleared.
