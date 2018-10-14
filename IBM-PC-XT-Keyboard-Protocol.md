@@ -72,7 +72,12 @@ With two flip-flops clock signal from keyboard gets synchronized and **inverse**
 
 IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. After that data line is kept low until IRQ1 is cleared.
 
+After 7th data bit **Data** line is hold low unitl BIOS gets data received by the shift register.
 
+Holding **Clock** line for 20ms means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
+
+
+### 1) comment of AT2XT keyboard converter
 Quoted from useful comment of AT2XT keyboard converter.
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L466-L479
 ```
@@ -89,11 +94,52 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 ;
 ```
 ```
+;	At some point, the XT host will drop the keyboard clock
+;	line for 20 mS or more.	 When this happens, we need to
+;	simulate a keyboard reset.
+```
+```
 ;	Clock is held low by the PC as an inhibit--the keyboard should (and
 ;	cannot) send data until both data and clock lines have been allowed
 ;	to go high.
 ```
-This is not true. To inhibit keyboard from sending **Data** is hold low, while holding Clock means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
+It appears BIOS doesn't control Clock line except for soft reset.
+
+### 2) PC HARDWARE FAQ
+Q) 3.26  How does the keyboard interface work? [From: jhallen@world.std.com (Joseph H Allen)]
+https://www.cs.cmu.edu/~jmcm/info/key2.txt
+```
+The XT keyboard's interface almost captures the above elegance (indeed it is
+the only elegant thing about the XT, IMHO).  The interface uses a 5-pin DIN
+connector with these signal assignments:
+
+     1     CLK/CTS (open-collector)
+     2     RxD
+     3     RESET
+     4     GND
+     5     +5V
+
+When the keyboard has a byte to send to the computer, it shifts 9 bits out
+to the data line (RxD) with nine clock pulses on the CLK line.  The data
+format is 1 start bit, followed by 8 data bits.  The baud rate is roughly
+2000 bits per second and is not precisely defined.  Once a byte is
+completely transmitted, the computer holds the Clear-To-Send (CTS) line low
+to prevent the keyboard from sending any more bytes until the keyboard
+interrupt handler reads the current one.  Usually a simple 9-bit clearable
+TTL shift register is used to receive keyboard data.  The 9th bit of the
+shift register is used to drive an open-collector buffer connected to the
+CTS line.  When the start-bit gets all of the way through the shift
+register, it holds the CTS line low itself.  Once the CPU reads the
+assembled byte, it has only to clear the shift register to release the CTS
+line and allow another byte to be received.  Three TTL chips or a single PAL
+can implement an entire XT keyboard interface.
+
+The data bytes which the XT sends are also simple.  Codes 0-127 are the
+scan-codes.  Codes 128-255 are the release codes- they're the same as the
+scan codes, but with the high bit set.  The XT keyboard has only 84 keys, so
+not all of the scan-codes are used.
+```
+
 
 ## Connector
 DIN 5P 240-degree
