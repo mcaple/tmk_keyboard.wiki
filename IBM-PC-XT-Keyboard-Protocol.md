@@ -275,6 +275,11 @@ http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
 
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
 
+### Pravetz 16
+Pravetz 16 is Bulgarian IBM PC/XT clone computer. Its keyboard has two specific keys for Cyrillic support. The keys marked as 'C/L Lock' and 'C/L' spits out 0x55 and 0x54 rescpectively.
+
+https://i.imgur.com/zqpAMm2.jpg
+https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
 
 
 # TMK Implementation
