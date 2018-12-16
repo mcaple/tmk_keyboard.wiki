@@ -1,3 +1,17 @@
+# TMK XT keyboard converter
+TMK XT firmware is implemented carefully in conformity with design intention of original IBM XT keyboard protocol to support virtually all of existent XT keyboards, I hope so at least. You can get firmware and info from links below.
+
+https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
+
+https://geekhack.org/index.php?topic=94649.0
+
+
+
+# Soarer's keyboard converter
+As we have discussed [here](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972.html) Soarer's converter is not completely compatible to XT keyboard protocol and it works with many of XT keyboards while it doesn't with some of them including Zenith this Z-150 XT and a few rare boards unfortunately. This is one of reasons why I did my converter.
+
+
+
 # Waveforms
 Host or converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
@@ -40,7 +54,7 @@ start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 This shows released "Z"(0xAC).
 - https://geekhack.org/index.php?topic=17458.msg701240#msg701240
 
-### Zenith Z-150
+### Zenith Z-150 XT(black label)
 ![](http://i.imgur.com/9EaWXlh.png)
 
 - https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
@@ -252,7 +266,7 @@ http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456
 ### PC/XT wave form:
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 
-### Zenith Z-150 XT:
+### Zenith Z-150 XT(black label):
 - discussion: https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html
 - namato's Z-150 converter repo: https://github.com/namato/tmk_z150 ([my thought](https://github.com/tmk/tmk_keyboard/pull/437))
 
@@ -288,7 +302,7 @@ https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
 
 ### TODO
 #### Test: Hard reset is still needed?(Leading Edge, Zenith)
-- [Zenith Z-150](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-60.html#p425932) certainly needs.
+- [Zenith Z-150 XT](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-60.html#p425932) certainly needs.
 
 #### Test: works with Microtech signal?
 
