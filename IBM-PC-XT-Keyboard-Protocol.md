@@ -1,5 +1,5 @@
 # TMK XT keyboard converter
-TMK XT firmware is implemented carefully in conformity with design intention of original IBM XT keyboard protocol to support virtually all of existent XT keyboards, I hope so at least. You can get firmware and info from links below.
+TMK XT keyboard converter firmware is implemented carefully in conformity with design intention of original IBM XT keyboard interface to support virtually all of existent XT keyboards, I hope so at least. You can get firmware and info from links below.
 
 https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
 
