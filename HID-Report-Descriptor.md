@@ -163,3 +163,47 @@ Interface2
 Use Boot keyboard interface until its report is full and NKRO keyboard interface is used only when Boot report is not enough. Modifiers is always registered with Boot report. No switching function between Boot and NKRO keyboard.
 
 Modifiers don't affect on keys of NKRO keyboard interface with some OS such as MacOS?
+
+
+## Logitech MX510 mouse
+```
+$ sudo usbhid-dump -d 046d -i255 | grep -v : | xxd -r -p | hidrd-convert -o spec
+Usage Page (Desktop),               ; Generic desktop controls (01h)
+Usage (Mouse),                      ; Mouse (02h, application collection)
+Collection (Application),
+    Usage (Pointer),                ; Pointer (01h, physical collection)
+    Collection (Physical),
+        Usage Page (Button),        ; Button (09h)
+        Usage Minimum (01h),
+        Usage Maximum (08h),
+        Logical Minimum (0),
+        Logical Maximum (1),
+        Report Count (8),
+        Report Size (1),
+        Input (Variable),
+        Report Count (0),
+        Input (Constant, Variable),
+        Usage Page (FF00h),         ; FF00h, vendor-defined
+        Usage (40h),
+        Report Count (2),
+        Report Size (8),
+        Logical Minimum (-127),
+        Logical Maximum (127),
+        Input (Variable),
+        Usage Page (Desktop),       ; Generic desktop controls (01h)
+        Usage (Wheel),              ; Wheel (38h, dynamic value)
+        Logical Minimum (-127),
+        Logical Maximum (127),
+        Report Size (8),
+        Report Count (1),
+        Input (Variable, Relative),
+        Usage (X),                  ; X (30h, dynamic value)
+        Usage (Y),                  ; Y (31h, dynamic value)
+        Logical Minimum (-2047),
+        Logical Maximum (2047),
+        Report Size (12),
+        Report Count (2),
+        Input (Variable, Relative),
+    End Collection,
+End Collection
+```
