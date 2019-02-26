@@ -109,6 +109,7 @@ You can download from: https://github.com/qmk/qmk_toolbox/releases
 
 
 # Debug
+## Debug Console
 To enable debug console use PJRC's [hid_listen tool](https://www.pjrc.com/teensy/hid_listen.html).
 
 Refer to [[FAQ#debug-console]] also.
