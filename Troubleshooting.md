@@ -21,6 +21,19 @@ You should find some devices under "Human Interface Devices" tree in Device Mana
 
 ![Windows Device Manager](https://i.imgur.com/L5jOXHr.png)
 
+### Programming mode(bootloader)
+When placing the device into programming mode(bootloader) by pressing program button Device Manager shows as follows.
+
+If you don't have driver it is located under 'Other devices'.
+
+![before install](http://i.imgur.com/HbWkXbE.png?1)
+
+After proper driver is installed it should look this.
+
+![after install](http://i.imgur.com/Kg8SAnV.png?1)
+
+See https://github.com/tmk/tmk_keyboard/wiki/Driver-install-on-Windows for driver installation.
+
 ## Linux
 You can find TMK devices with command `lsusb -dFEED:`,
 
