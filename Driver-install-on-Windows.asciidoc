@@ -2,7 +2,7 @@
 You have to install dfu-programmer or Atmel FLIP, frist. Those packages include virtually identical driver you can use the flash tools either without replacing driver.
 
 
-== Start bootloader
+== Start bootloader(Programming mode)
 You need to start bootloader and find it in Device Manager before intall driver.
 
 With TMK products you can plug in your device and press button on it to start bootloader. But it depends on device in fact you may need to consult with supplier or manual of your device.
