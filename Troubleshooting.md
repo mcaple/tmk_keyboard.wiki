@@ -32,7 +32,7 @@ After proper driver is installed it should look this.
 
 ![after install](http://i.imgur.com/Kg8SAnV.png?1)
 
-See https://github.com/tmk/tmk_keyboard/wiki/Driver-install-on-Windows for driver installation.
+See [[Driver-install-on-Windows]] for driver installation.
 
 ## Linux
 You can find TMK devices with command `lsusb -dFEED:`,
