@@ -109,12 +109,11 @@ You can download from: https://github.com/qmk/qmk_toolbox/releases
 
 
 # Debug
-Refer this.
-https://github.com/tmk/tmk_keyboard/wiki/FAQ#debug-console
+To enable debug console use PJRC's [hid_listen tool](https://www.pjrc.com/teensy/hid_listen.html).
 
-## PJRC hid_listen
-You can get debug info with this tool.
-https://www.pjrc.com/teensy/hid_listen.html
+Refer to [[FAQ#debug-console]] also.
+
+
 
 
 ## Magic commands for debug
