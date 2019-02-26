@@ -17,7 +17,7 @@ TMK device can have some USB HID interfaces(keyboard, mouse, consumer/media keys
 
 
 ## Windows
-You should find some devices under "Human Iterface Devices" tree in Device Manager and their names are "USB Input Device" and "USB Compliant ...". 
+You should find some devices under "Human Interface Devices" tree in Device Manager and their names are "USB Input Device" and "USB Compliant ...". 
 
 ![Windows Device Manager](https://i.imgur.com/L5jOXHr.png)
 
