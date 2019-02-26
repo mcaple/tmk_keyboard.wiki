@@ -16,6 +16,9 @@ TMK may be not itself enough for your need but C/C++ can do anything you want :D
 
 
 # Debug Console
+## Get hid_listen
+Download it from [PJRC page](https://www.pjrc.com/teensy/hid_listen.html).
+
 ## hid_listen can't recognize device
 When debug console of your device is not ready you will see like this:
 
