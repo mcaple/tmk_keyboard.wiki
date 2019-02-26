@@ -1,3 +1,8 @@
+# USB cable
+First, check if your cable is all right or just try other cable. 
+
+Believe me. Not negligible number of people had trouble with bad USB cable and they tend to suspect their cable at the last for some reason.
+
 # USB VID/PID
 TMK firmware uses `0xFEED` as USB Vendor id(VID) by default. It is not registered with official USB.org or other usb device databases.
 
