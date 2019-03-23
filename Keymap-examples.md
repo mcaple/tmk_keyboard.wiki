@@ -2,6 +2,13 @@
 https://github.com/tmk/tmk_keyboard/issues/265
 
 ---
+## SmartAltFn
+When `LALT` is pressed, keys `ijkl` become arrow keys(`up`, `left`, `down`, `right`) and `uohn` becomes nagvigation keys (`home`, `end`, `pageup`, `pagedown`). But if you press `alt` with other key, it acts as it should be (that means you can still use `alt+tab` to switch window and `alt+f` to open a menu).
+The code please refer https://github.com/chenzhihuai1990/tmk_keyboard/blob/master/keyboard/hhkb/keymap_smarkalt.c
+
+CONS: You can use combination such as `alt+h` to open help.
+
+PROS: You have any thing like SpaceFN while need not to tolerate with space delay.
 
 ## SpaceFN
 Refer to this topic on GeekHack for discussion on the layout.
