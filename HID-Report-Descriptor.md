@@ -207,3 +207,8 @@ Collection (Application),
     End Collection,
 End Collection
 ```
+
+## Apple Magic Keyboard model A1644
+https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
+
+https://github.com/tmk/tmk_keyboard/issues/606
