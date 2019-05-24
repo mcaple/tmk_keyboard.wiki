@@ -122,7 +122,7 @@ Refer to [[FAQ#debug-console]] also.
 - `Magic + H`
 Help
 
-- `Migic + V`
+- `Magic + V`
 Version and build options
 
 - `Magic + D`
