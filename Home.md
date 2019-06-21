@@ -117,7 +117,7 @@ Refer to [[FAQ#debug-console]] also.
 
 
 ## Magic commands for debug
-`Magic` keybind is `LShift + RShift` by default.
+`Magic` keybind is `LShift + RShift` by default on many keyboards.
 
 - `Magic + H`
 Help
