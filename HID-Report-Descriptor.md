@@ -1,5 +1,13 @@
 # How to dump report descriptor
 
+## On Windows
+- [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) (Recomended 2019-09-26)
+
+- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
+
+
+
+
 ## lsusb on Linux     
 http://www.slashdev.ca/2010/05/08/get-usb-report-descriptor-with-linux/
 
@@ -93,12 +101,6 @@ And dump descriptor and parse it
             Report Count (2),
     ...
  
-
-## On Windows
-- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
-
-- ~~http://www.thesycon.de/eng/usb_descriptordumper.shtml~~ (doesn't dump Report Descriptor)
-
 
 
 # USB NKRO Descriptor
