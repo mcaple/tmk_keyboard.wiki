@@ -48,10 +48,11 @@ Device Descriptor:
 
 ## On Windows
 These tools can be used to get descriptors.
+- [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) (Recommended 2019-09-26)
 
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 
-- [Thesycon USB Descriptor Dumper](http://www.thesycon.de/eng/usb_descriptordumper.shtml)
+
 
 
 ## On MacOS
