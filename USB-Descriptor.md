@@ -1,4 +1,12 @@
 # How to get descriptor
+
+## On Windows
+These tools can be used to get descriptors.
+- [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) (Recommended 2019-09-26)
+
+- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
+
+
 ## On Linux
 You can use `lsusb -v` to get descriptor. To designate your device give vendor and product ID to `-d` option.
 
@@ -45,12 +53,6 @@ Device Descriptor:
       bInterfaceProtocol      1 Keyboard
 ...
 ```
-
-## On Windows
-These tools can be used to get descriptors.
-- [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) (Recommended 2019-09-26)
-
-- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 
 
 
