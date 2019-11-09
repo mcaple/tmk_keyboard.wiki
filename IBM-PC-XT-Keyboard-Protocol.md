@@ -79,7 +79,8 @@ XT keyboard interface is defined just with 8-bit shift register and flip-flops T
 ## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
 
-p.148 http://www.reenigne.org/crtc/PC-XT.pdf
+D-10 http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
+D-11 p.146 http://www.reenigne.org/crtc/PC-XT.pdf
 
 ## Protocol
 With two flip-flops(LS175) clock signal from keyboard gets synchronized and inversed, it is given on CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
@@ -252,7 +253,10 @@ http://www.minuszerodegrees.net/manuals/IBM_5150_Technical_Reference_6322507_APR
 
 - pp.64  Block diagram
 
-http://bitsavers.org/pdf/ibm/pc/xt/
+http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
+
+http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
+
 
 ### Scan Code Set 1
 https://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
