@@ -190,6 +190,9 @@ Two clock domains synchronization. Clock signal from keyboard and XT system inte
 
 https://www.eetimes.com/document.asp?doc_id=1276114
 
+http://www-inst.eecs.berkeley.edu/~cs150/sp12/agenda/lec/lec16-synch.pdf
+
+https://en.wikipedia.org/wiki/Metastability_(electronics)
 
 ### 74LS74 Positive-edge D Flip-Flop
 http://www.ti.com/lit/ds/symlink/sn74ls74a.pdf
