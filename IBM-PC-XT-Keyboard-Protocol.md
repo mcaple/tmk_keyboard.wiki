@@ -262,6 +262,8 @@ http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 
 ### Scan Code Set 1
+http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
+
 https://web.archive.org/web/20090204033444/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
 
 http://www.computer-engineering.org/ps2keyboard/scancodes1.html
