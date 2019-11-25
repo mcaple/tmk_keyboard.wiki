@@ -262,13 +262,13 @@ http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 
 ### Scan Code Set 1
-https://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
+https://web.archive.org/web/20090204033444/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
 
 http://www.computer-engineering.org/ps2keyboard/scancodes1.html
 
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-2.html
 
-http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
+https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
 ### PC/XT wave form:
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
