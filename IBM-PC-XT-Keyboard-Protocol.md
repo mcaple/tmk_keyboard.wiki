@@ -180,6 +180,12 @@ p.138 http://www.reenigne.org/crtc/PC-XT.pdf
 
 PowerGood: https://en.wikipedia.org/wiki/Power_supply_unit_(computer)#Original_IBM_PC,_XT_and_AT_standard
 
+### Type-1 vs Type-2
+Type-1 requires hard reset while Type-2 doesn't.
+
+https://vintagecomputer.ca/ibm-pc-model-f-keyboard-type-1-vs-type-2/
+
+
 ## Chip data
 ### LS175 D Flip-Flop
 D inputs is stored during the LOW to HIGH clock transition.
