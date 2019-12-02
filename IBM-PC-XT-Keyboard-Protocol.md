@@ -181,9 +181,18 @@ p.138 http://www.reenigne.org/crtc/PC-XT.pdf
 PowerGood: https://en.wikipedia.org/wiki/Power_supply_unit_(computer)#Original_IBM_PC,_XT_and_AT_standard
 
 ### Type-1 vs Type-2
-Type-1 requires hard reset while Type-2 doesn't.
+IBM PC XT keyboard Type-1 requires hard reset while Type-2 doesn't.
 
 https://vintagecomputer.ca/ibm-pc-model-f-keyboard-type-1-vs-type-2/
+
+### Clones
+Some of clones are also known to need the reset.
+
+Zenith Z-150 XT:
+https://deskthority.net/viewtopic.php?f=2&t=12972&start=60#p425932
+
+Leading Edge DC-2014:
+https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
 
 
 ## Chip data
