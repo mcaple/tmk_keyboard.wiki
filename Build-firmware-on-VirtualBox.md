@@ -9,7 +9,7 @@ Install VirtualBox.
 
 Import VM image from menu `File>Import Appliance...`
 
-- [ubuntu16.04 VM image](https://drive.google.com/open?id=1Hen_EubuLGsLp-zjl3AkJD69npaYPcS2)
+- [ubuntu16.04 VM image](https://drive.google.com/a/tmk-kbd.com/uc?id=1Hen_EubuLGsLp-zjl3AkJD69npaYPcS2&export=download)
 
 Login
 -----
