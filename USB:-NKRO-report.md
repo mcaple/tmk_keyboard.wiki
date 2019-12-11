@@ -35,3 +35,7 @@ http://forums.anandtech.com/showpost.php?p=30873364&postcount=17
 
 ## TMK USB NKRO MEMO
 https://github.com/tmk/tmk_keyboard/blob/1a02ebcc612e9a9c0d87e02295c7258de3a70ccc/tmk_core/doc/USB_NKRO.txt
+
+
+## Realforce RGB AEAX01 USB Descriptor
+https://gist.github.com/tmk/7d41f0ca49a21a6c0b2f910d43e9660d
