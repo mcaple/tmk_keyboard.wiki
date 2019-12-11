@@ -135,7 +135,7 @@ Quote from v1.11 changes:
 
 
 ## Realforce RGB
-[[Realforce RGB Descriptor]]
+[Realforce RGB Descriptor](https://gist.github.com/tmk/7d41f0ca49a21a6c0b2f910d43e9660d)
 
 ```
 Interface0
