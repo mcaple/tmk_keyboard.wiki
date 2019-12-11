@@ -24,7 +24,7 @@ Check this first.
 ## Build on Windows
 Don't use WinAVR with TMK anymore unless you know what you are doing and can help yourself. Instead use one of methods below.
 
-- [[Build firmware on VirtualBox]] (recommended)
+- [[Build on VirtualBox]] (recommended)
 - [[Build on Ubuntu On Windows10]]
 - [Atmel AVR toolchain + Cygwin/MinGW](https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/doc/build.md#1-install-tools)
 
@@ -38,7 +38,7 @@ brew install avr-gcc
 brew install dfu-programmer
 ```
 
-[MacPorts](https://www.macports.org/), [CrossPack](https://obdev.at/products/crosspack/index.html) or [[Build firmware on VirtualBox]] may be option if you want.
+[MacPorts](https://www.macports.org/), [CrossPack](https://obdev.at/products/crosspack/index.html) or [[Build on VirtualBox]] may be option if you want.
 
 
 
