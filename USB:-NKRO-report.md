@@ -11,7 +11,7 @@ https://github.com/tmk/tmk_keyboard/issues/117#issuecomment-51674009
 
 Some keyboard firmwares like Soarer's, kiibohd and keyboardio use tricky keyboard report to work around this problem. 
 
-https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter-Descriptor
+[Soarer's Converter USB Descriptor](https://gist.github.com/tmk/40a0cc79072a0e5afcd36a599de42bbd)
 
 The trick removes the 'Non-US Hash' and 'Clear' from its report to prevent Linux bug, but this can cause new issue.
 
