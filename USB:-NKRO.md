@@ -3,7 +3,8 @@
 https://github.com/tmk/tmk_keyboard/blob/1a02ebcc612e9a9c0d87e02295c7258de3a70ccc/tmk_core/doc/USB_NKRO.txt
 
 ## Issue
-https://github.com/tmk/tmk_keyboard/issues/191
+### NKRO doesn't work with BIOS/UEFI
+https://github.com/tmk/tmk_keyboard/issues/475
 
 
 # Linux problem
