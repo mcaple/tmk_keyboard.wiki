@@ -1,6 +1,8 @@
-## TMK USB NKRO MEMO
+# TMK USB NKRO
+## MEMO
 https://github.com/tmk/tmk_keyboard/blob/1a02ebcc612e9a9c0d87e02295c7258de3a70ccc/tmk_core/doc/USB_NKRO.txt
 
+## Issue
 https://github.com/tmk/tmk_keyboard/issues/191
 
 
@@ -42,9 +44,11 @@ http://forums.anandtech.com/showpost.php?p=30873364&postcount=17
 
 # USB NKRO Descriptor
 
-## Soarer's NKRO/6KRO trick
+## Soarer's Converter
+
 [Soarer's Converter USB Descriptor](https://gist.github.com/tmk/40a0cc79072a0e5afcd36a599de42bbd)
 
+### NKRO/6KRO trick
 I watched HID reports from soarer's with `usbhid-dump` on Linux(or in report mode) the converter always sends two reports from interface 0(boot) and 2(NKRO) at same time. Interface0(boot keyboard) sends reports in boot protocol format(6KRO). Because report descriptor of interface0 declares Input data as **"Constant"**, in the result OS ignores reports from this interface and uses only NKRO report.
 
 ```
