@@ -16,7 +16,7 @@ https://youtu.be/TYmAb8zOPWU?t=14m2s
 
 
 # Keys not exist on your keyboard?
-You can just ignore them, any keycode should be fine but `KC_NO` is preferable to indicate the key is not exist.
+You can just ignore them and any action should be fine for the key, but `NO` is preferable to indicate the key is not exist.
 
 
 
