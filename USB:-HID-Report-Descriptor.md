@@ -1,5 +1,3 @@
-# How to dump report descriptor
-
 # On Windows and MacOS
 See this page.
 
