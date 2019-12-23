@@ -1,11 +1,9 @@
 # How to dump report descriptor
 
-## On Windows
-- [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) (Recomended 2019-09-26)
+## On Windows and MacOS
+See this page.
 
-- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
-
-
+https://github.com/tmk/tmk_keyboard/wiki/USB-Descriptor
 
 
 ## lsusb on Linux     
