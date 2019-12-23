@@ -1,10 +1,12 @@
 # How to dump report descriptor
 
-## On Windows and MacOS
+# On Windows and MacOS
 See this page.
 
 https://github.com/tmk/tmk_keyboard/wiki/USB-Descriptor
 
+
+# On Linux
 
 ## lsusb on Linux     
 http://www.slashdev.ca/2010/05/08/get-usb-report-descriptor-with-linux/
