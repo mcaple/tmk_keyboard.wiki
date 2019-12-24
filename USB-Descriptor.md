@@ -73,3 +73,7 @@ https://www.beyondlogic.org/usbnutshell/usb5.shtml
 
 # HID Report Descriptor
 https://github.com/tmk/tmk_keyboard/wiki/HID-Report-Descriptor
+
+# Descriptor Example
+## HHKB PD-KB401
+https://gist.github.com/tmk/5f22878a7ddca01e9174e5d6224395d2
