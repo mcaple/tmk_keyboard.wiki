@@ -77,3 +77,12 @@ https://github.com/tmk/tmk_keyboard/wiki/HID-Report-Descriptor
 # Descriptor Example
 ## HHKB PD-KB401
 https://gist.github.com/tmk/5f22878a7ddca01e9174e5d6224395d2
+
+## Realforce RGB AEAX01
+https://gist.github.com/tmk/7d41f0ca49a21a6c0b2f910d43e9660d
+
+## Soarer's Converter
+https://gist.github.com/tmk/40a0cc79072a0e5afcd36a599de42bbd
+
+## Apple Magic Keyboard model A1644
+https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
