@@ -86,3 +86,6 @@ https://gist.github.com/tmk/40a0cc79072a0e5afcd36a599de42bbd
 
 ## Apple Magic Keyboard model A1644
 https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
+
+## Wacom Intuos S Pen(056a:0374)
+https://gist.github.com/tmk/5f2c2fb14fcef03689a21a66f2607ccc
