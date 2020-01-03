@@ -7,6 +7,7 @@ This runs on:
 * ATmega32U2
 * AT90USB1286, 646, 647 should work
 * AT90USB162 testing...
+* ATmega32 (use this [fork](https://github.com/nuess0r/tmk_keyboard))
 
 NOTE: To enable full features of firmware you'll need 32KB flash size.
 
