@@ -41,6 +41,9 @@ See https://github.com/tmk/tmk_keyboard/issues/173
 **[bpiphany's controllers](http://bathroomepiphanies.com/controllers/)**
 - https://github.com/BathroomEpiphanies/epiphanies_tmk_keyboard
 
+**IBM Model M (Teensy++ 2.0 or AVR ATmega32)**
+- https://github.com/nuess0r/tmk_keyboard
+
 ### converters
 **M0110 to Bluetooth by AEChadwick**
 - https://geekhack.org/index.php?topic=67087.0
