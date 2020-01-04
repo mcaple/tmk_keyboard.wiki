@@ -89,3 +89,6 @@ https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
 
 ## Wacom Intuos S Pen(056a:0374)
 https://gist.github.com/tmk/5f2c2fb14fcef03689a21a66f2607ccc
+
+## Cherry GmbH G83 (RS 6000) Keyboard - G80-3600LYCEU
+https://gist.github.com/tmk/61232069866950aee280623f4901ff84
