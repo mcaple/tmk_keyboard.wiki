@@ -300,11 +300,14 @@ http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 - pcb pics:https://geekhack.org/index.php?topic=17458.msg670757#msg670757
 - hard reset is needed?: https://geekhack.org/index.php?topic=17458.msg672060#msg672060
 
-### IBM Model F XT wave form:
+### IBM Model F XT keyboard
+https://www.seasip.info/VintagePC/ibm_1501105.html
+
+#### waveform
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
-### IBM XT waveform
 https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
+
 
 ### AT2XT keyboard converter
 allows users to attach AT keyboards to XT class computers.
