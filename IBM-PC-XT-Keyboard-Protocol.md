@@ -227,6 +227,29 @@ PB2(misslabeled PB3 on schematic of TechRef '84?) output of 8255A is connected t
 - VECTOR TABLE: p5-102 of TechRef
 - KBD_RESET: p5-98 of TechRef
 - TechRef: http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
+### 8255 Port
+```
+PORT_A: Output
+        Keyboard Scan Code
+PORT_B: Output
+        PB0 + Timer 2 Gate Speaker 
+        PB1 + Speaker Data 
+        PB2 Spare 
+        PB3 Read High Switches Or Read Low Switches 
+        PB4 - Enable RAM Parity Check 
+        PB5 - Enable I/O Channel Check 
+        PB6 - Hold Keyboard Clock Low 
+        PB7 - (Enable Keyboard) Or + (Clear Keyboard)
+PORT_C: Input
+        PC0 Loop on POST 
+        PC1 + Co-Processor Installed
+        PC2 + Planar RAM Size 0
+        PC3 + Planar RAM Size 1
+        PC4 Spare 
+        PC5 + Timer Channel 2 Out
+        PC6 + I/O Channel Check 
+        PC7 + RAM Parity Check
+```
 
 ### 8088 IRQ1(interrupt 09h)
 `KB_INT` routine is called on each IRQ1 and it clears IRQ1 and shift register by hi(1) pulse of PB7 on 8255A. Scan code 0xFF means overrun.
