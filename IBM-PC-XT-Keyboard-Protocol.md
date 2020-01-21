@@ -15,15 +15,50 @@ As we have discussed [here](https://deskthority.net/keyboards-f2/xt-zenith-z-150
 # Waveforms
 Host or converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
-XT signaling seems to exist two variants; IBM XT with two start bits and Clones with one start bit.
+XT keyboard signaling seems to exist two dialects; legitimate **IBM XT with two start bits** and **Clones with one start bit**.
 
-## Original IBM XT(two start bits)
-This places 0 on first falling edge and 1 on second. In XT keyboard interface logic the first start bit is just ignored or has no effect.
+## Original IBM XT(**two start bits**)
+The keyboard places 0 on first falling edge and 1 on second. With keyboard interface logic circuit in host the first start bit is just ignored or has no effect.
 
-Reading at falling egdes:
+Let's reffer to first one as **start(0)** and second as **start(1)** here.
+
+We should read data line 10 times at falling egdes:
 ```
 start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
+
+#### Note for reading start(0)
+Without special care **start(0)** bit has only very tight time margin(around 5us) to read data line as Low because IBM XT Keyboard releases data line to Hi immediately after clock line falls without any wait. See waveform of IBM XT keyboard below.
+
+The **start(0)** happens with just two instructions below and the instruction takes only two machine cycles of Intel 8048(2.5us/cycle).
+
+        anl     bus,#0bfh       ; 0245 - 98 bf  .?  DB6(clock)=0    // 2cycles start(0) bit with data=0
+        orl     bus,#20h        ; 0247 - 88 20  .   DB5(data)=1     // 2cycles
+
+That 5us may not be enough margin even for modern microcontroller and it can misses the bit.
+
+We should hold data line down Low until catching first falling edge of clock line, and then release data line after that. This makes host read data line as Low safely at their own timing. XT keyboard controler code seems to wait for host to relase data line fair long around 225us.
+
+
+    at keyboard:
+            s0      s1   b0   b1   b2   b3
+          ___      __   __   __................
+    CLK      |____|  |_|  |_|  ................
+             ... ______________................
+    DAT   ______|      X____X__................
+             ^^^keyboard releases to Hi but host still holds Low 
+
+    at host: 
+          ___      __   __   __................
+    CLK      |____|  |_|  |_|  ................
+                 ______________................
+    DAT   ______|      X____X__................
+
+
+TODO: Look into XT host schematic and BIOS code to know when data line is hold down and released.
+
+(Not confirmed 2020-01-21)
+
 
 ### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
 ![](https://i.imgur.com/AS3oAIU.png)
@@ -40,7 +75,7 @@ The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard w
 According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
 
 
-## Clones(one start bit)
+## Clones(**one start bit**)
 They have just one start bit on first falling edge and their clock is fast in comparison with original.
 
 Reading at falling edges:
