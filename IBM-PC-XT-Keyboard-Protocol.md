@@ -27,7 +27,7 @@ We should read data line 10 times at falling egdes:
 start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
-#### Note for reading start(0)
+### Note for reading start(0)
 Without special care **start(0)** bit has only very tight time margin(around 5us) to read data line as Low because IBM XT Keyboard releases data line to Hi immediately after clock line falls without any wait. See waveform of IBM XT keyboard below.
 
 The **start(0)** happens with just two instructions below and the instruction takes only two machine cycles of Intel 8048(2.5us/cycle).
