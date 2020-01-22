@@ -225,6 +225,10 @@ IBM PC XT keyboard Type-1 requires hard reset while Type-2 doesn't.
 
 https://vintagecomputer.ca/ibm-pc-model-f-keyboard-type-1-vs-type-2/
 
+schematics of Type-1 on D-12 Type-2 on D-14.
+
+https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
+
 ### Clones
 Some of clones are also known to need the reset.
 
