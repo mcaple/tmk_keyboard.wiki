@@ -40,8 +40,9 @@ That 5us may not be enough margin even for modern microcontroller and it can mis
 After first clock falling edge XT keyboard controler code seems to wait for host to relase data line fair long around 225us.
 
 ~~We should hold data line down Low until catching first falling edge of clock line, and then release data line after that. This makes host read data line as Low safely at their own timing.~~ 
+(Some clones won't start any clocking during data line is hold Low by host. At least AT2XT converter is implemented as such.)
 
-Some clones won't start any clocking during data line is hold Low by host. At least AT2XT converter is implemented as such.
+What we can do is to read as fast as possible after the first clock. Even with ISR_NAEKED AVR@16MHz require 700ns, with normal ISR takes a few micro seconds.
 
 
     at keyboard:
@@ -58,10 +59,8 @@ Some clones won't start any clocking during data line is hold Low by host. At le
                  ______________................
     DAT   ______|      X____X__................
 
-
-TODO: Look into XT host schematic and BIOS code to know when data line is hold down and released.
-
 (Not confirmed 2020-01-21)
+
 
 ### Explanation of XT keyboard 8048 code
 Very detailed commentary for XT keybaord including BIOS
