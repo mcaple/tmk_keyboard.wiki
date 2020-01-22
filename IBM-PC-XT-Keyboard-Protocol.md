@@ -59,6 +59,11 @@ TODO: Look into XT host schematic and BIOS code to know when data line is hold d
 
 (Not confirmed 2020-01-21)
 
+### Explanation of XT keyboard 8048 code
+Very detailed commentary for XT keybaord including BIOS
+
+http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
+
 
 ### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
 ![](https://i.imgur.com/AS3oAIU.png)
