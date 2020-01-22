@@ -122,11 +122,14 @@ XT keyboard interface is defined just with 8-bit shift register and flip-flops T
 ## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
 
+
+
 D-10 http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
-D-11 p.146 http://www.reenigne.org/crtc/PC-XT.pdf
 
 ## Protocol
-With two flip-flops(LS175) clock signal from keyboard gets synchronized and inversed, it is given on CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
+With the two flip-flops in LS175 clock line pulse from keyboard gets synchronized and inversed, the synchronized clock pulse is given to CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
+
+PCLK of 8255A(2.385MHz/420ns) is given to CLK pin of LS175, so data line is sampled at 840ns after the falling edge??
 
 Data from keyboard is comprised of:
 ```
