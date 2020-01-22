@@ -37,7 +37,11 @@ The **start(0)** happens with just two instructions below and the instruction ta
 
 That 5us may not be enough margin even for modern microcontroller and it can misses the bit.
 
-We should hold data line down Low until catching first falling edge of clock line, and then release data line after that. This makes host read data line as Low safely at their own timing. XT keyboard controler code seems to wait for host to relase data line fair long around 225us.
+After first clock falling edge XT keyboard controler code seems to wait for host to relase data line fair long around 225us.
+
+~~We should hold data line down Low until catching first falling edge of clock line, and then release data line after that. This makes host read data line as Low safely at their own timing.~~ 
+
+Some clones won't start any clocking during data line is hold Low by host. At least AT2XT converter is implemented as such.
 
 
     at keyboard:
