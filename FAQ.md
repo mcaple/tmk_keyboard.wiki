@@ -59,6 +59,11 @@ File: /etc/udev/rules.d/52-tmk-keyboard.rules(in case of Ubuntu)
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="feed", MODE:="0666"
 ```
 
+## Console output lost
+Blocking main loop long may prevent console from printing message.
+
+
+
 ***
 
 # Miscellaneous
