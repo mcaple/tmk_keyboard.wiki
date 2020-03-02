@@ -384,7 +384,7 @@ https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
 
 
 ### AT2XT keyboard converter
-allows users to attach AT keyboards to XT class computers.
+allows users to attach AT keyboards to XT class computers. This converter seems not to translate Pause, Windows Application keys.
 
 http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
 
