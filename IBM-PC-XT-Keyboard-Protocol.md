@@ -80,7 +80,8 @@ The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard w
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
-According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
+
+This diagram in kbdbabel.org refers to stop bit but XT protocol doesn't use stop bit as explained above.
 
 
 ## Clones(**one start bit**)
@@ -117,7 +118,7 @@ Soarer's converter doesn't work with this keyboard, it seems to read data line a
 
 
 # XT Keyboard Interface
-XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips.
+XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips. According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
 
 ## TechRef '84 Schematic
 ![](https://i.imgur.com/Hys1DVZl.png?1)
