@@ -114,9 +114,9 @@ This shows "A"(0x1E) on left and "S"(0x1F) on right.
 - https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
 - https://geekhack.org/index.php?topic=17458.msg2566372#msg2566372
 
-Note that you have to read this signaling at falling edge legitimately while other keyboards can be read at rising egde also.
+Note that you have to read this signaling at falling edge legitimately while other clone keyboards can be read at rising edge also.
 
-Soarer's converter doesn't work with this keyboard, it seems to read data line at rising edge of clock.
+Soarer's converter doesn't work with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
 
 
 # XT Keyboard Interface
