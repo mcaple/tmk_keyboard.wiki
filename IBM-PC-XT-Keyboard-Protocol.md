@@ -75,7 +75,9 @@ This shows "Q"(0x10).
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
-The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard while version 1.03 works.
+The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard while version 1.03 works.(Due to fix for Leading Edge probably?)
+
+https://geekhack.org/index.php?topic=62168.msg1469995#msg1469995
 
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
@@ -374,6 +376,7 @@ http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 - waveform: https://geekhack.org/index.php?topic=17458.msg701240#msg701240
 - pcb pics:https://geekhack.org/index.php?topic=17458.msg670757#msg670757
 - hard reset is needed?: https://geekhack.org/index.php?topic=17458.msg672060#msg672060
+
 
 ### IBM Model F XT keyboard
 https://www.seasip.info/VintagePC/ibm_1501105.html
