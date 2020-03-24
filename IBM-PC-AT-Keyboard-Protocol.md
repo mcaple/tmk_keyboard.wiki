@@ -148,3 +148,36 @@ p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 ## Keyboard side
 ![](https://i.imgur.com/47KsLSL.png)
 p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+
+# Keyboard Scan Codes
+The following tables list the key numbers of the three scan code
+sets and their hexadecimal values. The system defaults to scan set
+2, but can be switched to set 1 or set 3 (see "Select Alternate
+Scan Codes (Hex FO)" on page 4-42). 
+
+p.200 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+## Scan Code Set 1
+In scan code set 1, each key is assigned a base scan code and, in
+some cases, extra codes to generate artificial shift states in the
+system. The typematic scan codes are identical to the base scan
+code for each key. 
+
+## Scan Code Set 2
+In scan code set 2, each key is assigned a unique 8-bit make scan
+code, which is sent when the key is pressed. Each key also sends
+a break code when the key is released. The break code consists of
+2 bytes, the first of which is the break code prefix, hex F0; the
+second byte is the same as the make scan code for that key. The
+typematic scan code for a key is the same as the key's make code. 
+
+## Scan Code Set 3
+In scan code set 3, each key is assigned a unique 8-bit make scan
+code, which is sent when the key is pressed. Each key also sends
+a break code when the key is released. The break code consists of
+2 bytes, the first of which is the break-code prefix, hex F0; the
+second byte is the same as the make scan code for that key. The
+typematic scan code for a key is the same as the key's make code.
+With this scan code set, each key sends only one scan code, and
+no keys are affected by the state of any other keys.
