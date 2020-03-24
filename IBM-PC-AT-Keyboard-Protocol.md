@@ -194,3 +194,15 @@ p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 ### 83-key
 ![](https://i.imgur.com/xqBwyMd.png)
 http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
+
+
+# Weirdness
+## White/Beige label Zenith Z-150
+### F7, BlueCube
+I have a beige-label, which is the AT model. It works fine with the linked PS/2 -> USB converter, after a DIN -> PS/2 converter as well of course. I can try to find the DIN -> PS/2 converter online if that matters, it looks very generic.
+The only issue I've run into is that the F7 key only works over PS/2, the USB converter seems to prevent that specific key from being sent (the internal buzzer still beeps when it is pressed, the PC just never recieves the code).
+I have tried a BlueCube and it doesn't work at all, strangely enough.
+https://deskthority.net/viewtopic.php?p=293309#p293309
+
+### TMK PS/2 INT doesn't work
+https://deskthority.net/viewtopic.php?p=297627#p297627
