@@ -1,0 +1,150 @@
+# Technical Reference
+
+- http://bitsavers.org/pdf/ibm/pc/at/
+- http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+# Protocol
+p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+### Clock and Data Signals 
+The keyboard and system communicate over the 'clock' and
+'data' lines. The source of each of these lines is an
+open-collector device on the keyboard that allows either the
+keyboard or the system to force a line to an inactive (low) level.
+When no communication is occurring, the 'clock' line is at an
+active (high) level. The state of the 'data' line is held
+active(high) by the keyboard.
+When the system sends data to the keyboard, it forces the 'data'
+line to an inactive level and allows the 'clock' line to go to an
+active level.
+An inactive signal will have a value of at least 0, but not greater
+than +0.7 volts. A signal at the inactive level is a logical O. An
+active signal will have a value of at least +2.4, but not greater
+than +5.5 volts. A signal at the active level is a logical 1.
+Voltages are measured between a signal source and the dc
+network ground.
+The keyboard 'clock' line provides the clocking signals used to
+clock serial data to and from the keyboard. If the host system
+forces the 'clock' line to an inactive level, keyboard transmission
+is inhibited.
+When the keyboard sends data to, or receives data from the
+system, it generates the 'clock' signal to time the data. The
+system can prevent the keyboard from sending data by forcing the
+'clock' line to an inactive level; the 'data' line may be active or
+inactive during this time.
+During the BAT, the keyboard allows the 'clock' and 'data' lines
+to go to an active level. 
+
+### Data Stream
+Data transmissions to and from the keyboard consist of an II-bit
+data stream (Mode 2) sent serially over the 'data' line. A logical
+1 is sent at an active (high) level. The following table shows the
+functions of the bits. 
+
+```
+| Bit | Function                        |
+|-----|---------------------------------|
+| 1   | Start bit (always 0)            |
+| 2   | Data bit 0 (least-significant)  |
+| 3   | Data bit 1                      |
+| 4   | Data bit 2                      |
+| 5   | Data bit 3                      |
+| 6   | Data bit 4                      |
+| 7   | Data bit 5                      |
+| 8   | Data bit 6                      |
+| 9   | Data bit 7 (most-significant)   |
+| 10  | Parity bit (odd parity)         |
+| 11  | Stop bit (always 1)             |                                      
+```
+
+The parity bit is either 1 or 0, and the 8 data bits, plus the parity
+bit, always have an odd number of 1 's.
+
+Note: Mode 1 is a 9-bit data stream that does not have a
+parity bit or stop bit and the start bit is always 1. 
+
+
+### Keyboard Data Output
+When the keyboard is ready to send data, it first checks for a
+keyboard-inhibit or system request-to-send status on the 'clock'
+and 'data' lines. If the 'clock' line is inactive (low), data is
+stored in the keyboard buffer. If the 'clock' line is active (high)
+and the 'data' line is inactive (request-to-send), data is stored in
+the keyboard buffer, and the keyboard receives system data.
+If the 'clock' and 'data' lines are both active, the keyboard sends
+the 0 start bit, 8 data bits, the parity bit, and the stop bit. Data
+will be valid before the trailing edge and beyond the leading edge
+of the clock pulse. During transmission, the keyboard checks the
+'clock' line for an active level at least every 60 milliseconds. If
+the system lowers the 'clock' line from an active level after the
+keyboard starts sending data, a condition known as line contention
+occurs, and the keyboard stops sending data. If line contention
+occurs before the leading edge of the 10th clock signal (parity
+bit), the keyboard buffer returns the 'clock' and 'data' lines to
+an active level. If contention does not occur by the 10th clock
+signal, the keyboard completes the transmission. Following line
+contention, the system mayor may not request the keyboard to
+resend the data. 
+Following a transmission, the system can inhibit the keyboard
+until the system processes the input, or until it requests that a
+response be sent.
+
+### Keyboard Data Input
+When the system is ready to send data to the keyboard, it first
+checks to see if the keyboard is sending data. If the keyboard is
+sending, but has not reached the 10th 'clock' signal, the system
+can override the keyboard output by forcing the keyboard 'clock'
+line to an inactive (low) level. If the keyboard transmission is
+beyond the 10th 'clock' signal, the system must receive the
+transmission.
+If the keyboard is not sending, or if the system elects to override
+the keyboard's output, the system forces the keyboard 'clock'
+line to an inactive level for more than 60 microseconds while
+preparing to send data. When the system is ready to send the start
+bit (the 'data' line will be inactive), it allows the 'clock' line to
+go to an active (high) level.
+The keyboard checks the state of the' clock' line at intervals of
+no more than 10 milliseconds. If a system request-to-send (RTS)
+is detected, the keyboard counts 11 bits. After the 10th bit, the
+keyboard checks for an active level on the 'data' line, and if the
+line is active, forces it inactive, and counts one more bit. This
+action signals the system that the keyboard has received its data.
+Upon receipt of this signal, the system returns to a ready state, in
+which it can accept keyboard output, or goes to the inhibited state
+until it is ready. 
+
+If the keyboard 'data' line is found at an inactive level following
+the 10th bit, a framing error has occurred, and the keyboard
+continues to count until the 'data' line becomes active. The
+keyboard then makes the 'data' line inactive and sends a Resend.
+Each system command or data transmission to the keyboard
+requires a response from the keyboard before the system can send
+its next output. The keyboard will respond within 20 milliseconds
+unless the system prevents keyboard output. If the keyboard
+response is invalid or has a parity error, the system sends the
+command or data again. However, the two byte commands
+require special handling. If hex F3 (Set Typematic Rate/Delay),
+hex FO (Select Alternate Scan Codes), or hex ED (Set/Reset
+Mode Indicators) have been sent and acknowledged, and the
+value byte has been sent but the response is invalid or has a parity
+error, the system will resend both the command and the value
+byte. 
+
+
+# Keyobard interface
+Pin3(NC/Reset) is not controlled by host.
+
+## Connector
+![](https://i.imgur.com/uByYgbv.png)
+p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+## Host side
+![](https://i.imgur.com/hX4YUTN.png)
+p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+![](https://i.imgur.com/xmvGaDz.png)
+p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+## Keyboard side
+![](https://i.imgur.com/47KsLSL.png)
+p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
