@@ -131,31 +131,6 @@ error, the system will resend both the command and the value
 byte. 
 
 
-# Keyobard interface
-Pin3/F(NC/Reset) is not controlled by host and not used by keyboard.
-
-## Connector
-![](https://i.imgur.com/uByYgbv.png)
-p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-## Host side
-![](https://i.imgur.com/hX4YUTN.png)
-p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-https://i.imgur.com/xmvGaDz.png
-
-p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-https://i.imgur.com/4XbSv3o.png
-
-p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
-
-## Keyboard side
-![](https://i.imgur.com/47KsLSL.png)
-p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-![](https://i.imgur.com/xqBwyMd.png)
-http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 
 # Keyboard Scan Codes
@@ -189,3 +164,33 @@ second byte is the same as the make scan code for that key. The
 typematic scan code for a key is the same as the key's make code.
 With this scan code set, each key sends only one scan code, and
 no keys are affected by the state of any other keys.
+
+
+
+# Keyobard Interface
+Pin3/F(NC/Reset) is not controlled by host and not used by keyboard.
+
+## Connector
+![](https://i.imgur.com/uByYgbv.png?1)
+p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+## Host side
+![](https://i.imgur.com/hX4YUTN.png)
+p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+https://i.imgur.com/xmvGaDz.png
+
+p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+https://i.imgur.com/4XbSv3o.png
+
+p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
+
+## Keyboard side
+### 101-key
+![](https://i.imgur.com/47KsLSL.png)
+p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+### 83-key
+![](https://i.imgur.com/xqBwyMd.png)
+http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
