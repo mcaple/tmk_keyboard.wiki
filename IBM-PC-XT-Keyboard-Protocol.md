@@ -218,8 +218,7 @@ XT keyboard interface is defined just with 8-bit shift register and flip-flops T
 D-10: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 ## Keyboard side schemaitcs
-
-![](https://i.imgur.com/6Q4xU62.png)
+![](https://i.imgur.com/6Q4xU62.png?1)
 ![](https://i.imgur.com/ftxuaTV.png)
 D-12, D-14: https://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
