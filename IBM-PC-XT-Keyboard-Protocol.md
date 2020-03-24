@@ -119,15 +119,7 @@ Note that you have to read this signaling at falling edge legitimately while oth
 Soarer's converter doesn't work with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
 
 
-# XT Keyboard Interface
-XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips. According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
 
-## TechRef '84 Schematic
-![](https://i.imgur.com/Hys1DVZl.png?1)
-
-
-
-D-10 http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 ## Protocol
 With the two flip-flops in LS175 clock line pulse from keyboard gets synchronized and inversed, the synchronized clock pulse is given to CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
@@ -215,26 +207,40 @@ not all of the scan-codes are used.
 ```
 Assuming shcematic of TechRef is correct XT uses holding **Data** line low to inhibit sending, though this refers to **Clock(CTS)**.
 
+
+
+# XT Keyboard Interface
+XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips. According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
+
+
+## Host side schematics
+![](https://i.imgur.com/QAxVIsD.png)
+D-10 http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
+
+
 ## Connector
 DIN 5P 240-degree
 
+
 ## Keyboard hard reset
-XT host resets keyboard through KBDRESET pin of keyboard connector, which is connected to reset signal output of 8284A clock oscillator.(See TechRef '84 p.138 below.) The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
+XT host outputs reset signal to keyboard through KBDRESET pin of keyboard connector(D-10), which is controlled by reset output pin of 8284A clock oscillator(RESET on D-2, ~RESETDRV on D-3). The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
 
 Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset. Also TMK converter does same thing wit `XT_RESET()` defined in `config.h`.
 
-p.138 http://www.reenigne.org/crtc/PC-XT.pdf
+D-2,3,10: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 8284A: https://en.wikipedia.org/wiki/Intel_8284
 
 PowerGood: https://en.wikipedia.org/wiki/Power_supply_unit_(computer)#Original_IBM_PC,_XT_and_AT_standard
 
 ### Type-1 vs Type-2
-IBM PC XT keyboard Type-1 requires hard reset while Type-2 doesn't.
+IBM PC XT keyboard Type-1 requires hard reset while Type-2 doesn't not conneted to the reset pin.
 
 https://vintagecomputer.ca/ibm-pc-model-f-keyboard-type-1-vs-type-2/
 
 schematics of Type-1 on D-12 Type-2 on D-14.
+![](https://i.imgur.com/6Q4xU62.png)
+![](https://i.imgur.com/ftxuaTV.png)
 
 https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
@@ -248,7 +254,10 @@ Leading Edge DC-2014:
 https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
 
 
-## Chip data
+## Chip datasheets
+### 8048
+https://www.ceibo.com/eng/datasheets/Intel-8048-Manual.pdf
+
 ### LS175 D Flip-Flop
 D inputs is stored during the LOW to HIGH clock transition.
 
