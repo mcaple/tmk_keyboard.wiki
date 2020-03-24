@@ -8,7 +8,7 @@ https://geekhack.org/index.php?topic=94649.0
 
 
 # Soarer's keyboard converter
-As we have discussed [here](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972.html) Soarer's converter is not completely compatible to XT keyboard protocol, it works with many of XT keyboards while it doesn't with some of them including Zenith this Z-150 XT and a few rare boards unfortunately. This is one of reasons why I did my converter.
+As we have discussed [here](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972.html) Soarer's converter is not completely compatible to XT keyboard protocol, it works with many of XT keyboards while it doesn't with some of them including Zenith [Black label Z-150 XT](https://deskthority.net/viewtopic.php?p=351086#p351086) and a few rare boards unfortunately. This is one of reasons why I did my converter.
 
 
 
