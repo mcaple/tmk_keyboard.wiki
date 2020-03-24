@@ -132,7 +132,7 @@ byte.
 
 
 # Keyobard interface
-Pin3(NC/Reset) is not controlled by host.
+Pin3/F(NC/Reset) is not controlled by host and not used by keyboard.
 
 ## Connector
 ![](https://i.imgur.com/uByYgbv.png)
@@ -142,12 +142,20 @@ p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 ![](https://i.imgur.com/hX4YUTN.png)
 p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
-![](https://i.imgur.com/xmvGaDz.png)
+https://i.imgur.com/xmvGaDz.png
+
 p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+https://i.imgur.com/4XbSv3o.png
+
+p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
 
 ## Keyboard side
 ![](https://i.imgur.com/47KsLSL.png)
 p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+![](https://i.imgur.com/xqBwyMd.png)
+http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 
 # Keyboard Scan Codes
