@@ -164,12 +164,17 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 ;	line for 20 mS or more.	 When this happens, we need to
 ;	simulate a keyboard reset.
 ```
+
+BIOS holds Clock line Low for 20ms to issue keyboard soft reset.
+
 ```
 ;	Clock is held low by the PC as an inhibit--the keyboard should (and
 ;	cannot) send data until both data and clock lines have been allowed
 ;	to go high.
 ```
-It appears BIOS doesn't control Clock line except for soft reset(holding low for 20ms).
+
+In XT protocol host can **hold Data line low** to inhibit keyboard to send data, not Clock line.
+
 
 ### 2) PC HARDWARE FAQ
 Q) 3.26  How does the keyboard interface work? [From: jhallen@world.std.com (Joseph H Allen)]
