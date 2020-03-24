@@ -226,7 +226,7 @@ D-12, D-14: https://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Refe
 DIN 5P 240-degree
 
 
-## Keyboard hard reset
+## Keyboard Hard Reset
 XT host outputs reset signal to keyboard through KBDRESET pin of keyboard connector(D-10), which is controlled by reset output pin of 8284A clock oscillator(RESET on D-2, ~RESETDRV on D-3). The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
 
 Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset. Also TMK converter does same thing wit `XT_RESET()` defined in `config.h`.
