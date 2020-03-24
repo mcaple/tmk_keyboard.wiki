@@ -410,21 +410,37 @@ https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
 
 
 # TMK Implementation
+## TMK IBMPC converter
+- Discussion: https://geekhack.org/index.php?topic=103648.0
+- https://github.com/tmk/tmk_keyboard/tree/master/converter/ibmpc_usb
+- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/ibmpc.c
+
+## TMK XT converter
 - Discussion: https://geekhack.org/index.php?topic=94649.0
-- Source code: https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
-
-### TODO
-#### Test: Hard reset is still needed?(Leading Edge, Zenith)
-- [Zenith Z-150 XT](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-60.html#p425932) certainly needs.
-
-#### Test: works with Microtech signal?
-
-#### Reset pin for ProMicro
-ProMicro has no pinout for PB7, 
-https://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448-30.html
+- https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
+- https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/xt_interrupt.c
 
 
-### Reference code(ATMega32u4)
+## Implementation Concerns on AVR
+Start(0) bit of IBM XT keyboard is seriously time-critical on clock's falling edge ISR.
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#note-for-reading-start0
+
+### USB SOF interrupt
+It takes 3us every 1ms and can prevent signal handling of the start(0) bit. It will be required to disable it on LUFA.
+- https://github.com/tmk/tmk_keyboard/commit/ab16474335a7ef96898ce1c5004f2ba56fe3879e
+
+### INTERRUPT_CONTROL_ENDPOINT of LUFA
+This feature can block other executions and prevents converter from handling signal.
+- https://github.com/tmk/tmk_keyboard/commit/a7ccdc25b1f9b9c35591fa736fe688ca323084f3
+- https://github.com/tmk/tmk_keyboard/commit/fefe1028de9d27cf6e714b4948ff63179f46a296
+
+### ISR prologue
+Auto-generated ISR prologue is executed before running ISR code. To read data line immediately after clock's falling edge you should keep the prologue small as possible.
+
+You should write ISR codes elaborately and prevent calling function in ISR, or you will have to define naked ISR with assembly.
+
+
+## Reference code(ATMega32u4)
 https://github.com/tmk/tmk_keyboard/blob/b6cc5394b86ddc8ada190778032604257bedbf1b/tmk_core/protocol/xt_interrupt.c#L91-L135
 
 ```
@@ -483,3 +499,12 @@ ISR(XT_INT_VECT)
     return;
 }
 ```
+
+
+### TODO
+#### Reset pin for ProMicro
+ProMicro has no pinout for PB7.
+https://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448-30.html
+
+IBMPC converter controls both PB7 and PB6 for reset, you can use PB6 on Pro Micro.
+XT converter still requires to be fixed.
