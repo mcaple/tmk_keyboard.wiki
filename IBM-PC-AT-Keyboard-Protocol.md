@@ -202,7 +202,18 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 I have a beige-label, which is the AT model. It works fine with the linked PS/2 -> USB converter, after a DIN -> PS/2 converter as well of course. I can try to find the DIN -> PS/2 converter online if that matters, it looks very generic.
 The only issue I've run into is that the F7 key only works over PS/2, the USB converter seems to prevent that specific key from being sent (the internal buzzer still beeps when it is pressed, the PC just never recieves the code).
 I have tried a BlueCube and it doesn't work at all, strangely enough.
+
+http://www.newegg.com/Product/Product.aspx?Item=9SIA8SV3807929
+
 https://deskthority.net/viewtopic.php?p=293309#p293309
 
 ### TMK PS/2 INT doesn't work
 https://deskthority.net/viewtopic.php?p=297627#p297627
+
+### Doesn't work even with PS/2 port on PC
+I tried using a very generic at to ps2 adapter then a blue cube and didn't have any luck. The keyboard lights up the first time you plug it in.
+
+Edit: I was messing with the adapters and if I go from at to ps2 into my ps2 port the keyboard works during post.
+Edit 2: It only works for a few moments during post. Eventually it stops beeping.
+
+https://deskthority.net/viewtopic.php?p=353558#p353558
