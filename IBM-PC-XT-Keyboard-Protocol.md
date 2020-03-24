@@ -215,8 +215,13 @@ XT keyboard interface is defined just with 8-bit shift register and flip-flops T
 
 ## Host side schematics
 ![](https://i.imgur.com/QAxVIsD.png)
-D-10 http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
+D-10: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
+## Keyboard side schemaitcs
+
+![](https://i.imgur.com/6Q4xU62.png)
+![](https://i.imgur.com/ftxuaTV.png)
+D-12, D-14: https://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 ## Connector
 DIN 5P 240-degree
@@ -238,11 +243,6 @@ IBM PC XT keyboard Type-1 requires hard reset while Type-2 doesn't not conneted 
 
 https://vintagecomputer.ca/ibm-pc-model-f-keyboard-type-1-vs-type-2/
 
-schematics of Type-1 on D-12 Type-2 on D-14.
-![](https://i.imgur.com/6Q4xU62.png)
-![](https://i.imgur.com/ftxuaTV.png)
-
-https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 ### Clones
 Some of clones are also known to need the reset.
