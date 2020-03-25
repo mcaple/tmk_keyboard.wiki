@@ -54,11 +54,10 @@ start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 
 ## References
 ### Explanation of XT keyboard 8048 code
-Very detailed commentary for XT keybaord including BIOS
+Very detailed commentary for XT keybaord
 
 http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
 
-http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20ROM%20disassemblies.html
 
 ### Comments of AT2XT keyboard converter
 Quoted from useful comment of AT2XT keyboard converter.
