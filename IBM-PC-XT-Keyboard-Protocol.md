@@ -322,24 +322,6 @@ http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 
 
-# Soarer's converter
-[XT/AT/PS2/Terminal to USB Converter with NKRO](https://geekhack.org/index.php?topic=17458.0)
-
-## Speculation on XT protocol of Soarer's converter
-https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter#xt-protocol
-
-## Infos
-- Zenith Z-150 XT. As we have discussed [here](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972.html) Soarer's converter is not completely compatible to XT keyboard protocol, it works with many of XT keyboards while it doesn't with some of them including Zenith [Black label Z-150 XT](https://deskthority.net/viewtopic.php?p=351086#p351086) and a few rare boards unfortunately.
-
-- Leading Edge DC-2014. Since version 1.10 of his firmware Soarer has supported the 'reset pin', that 5th pin, that enable keyboards like the Leading Edge DC-2014 to work. It's mapped to PB7 (pin 12) on the atmega32u4. Great news for people that use the Teensy, but, I use the Pro Micro and PB7 isn't pinned out. https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
-
-- Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset.
-
-- Lynk 122 Key terminal keyboard doesn't work with the latest firmware, use version 1.03 instead.
-https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
-
-- On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
-
 
 
 # Resource
@@ -506,3 +488,72 @@ https://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller
 
 IBMPC converter controls both PB7 and PB6 for reset, you can use PB6 on Pro Micro.
 XT converter still requires to be fixed.
+
+
+
+
+
+
+# Soarer's converter
+[XT/AT/PS2/Terminal to USB Converter with NKRO](https://geekhack.org/index.php?topic=17458.0)
+
+https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter
+
+## Speculation on XT protocol of Soarer's converter
+**This is my wild guess and sepeculation for how it works.**
+
+Soarer's converter reads data line at rising edge of clock.
+
+The converter will have to use ISR at falling edge of clock line to support both AT and XT protocol. For AT signal it reads data line just after the interrupt, while it may wait for rising edge of clock and then read for XT signal.
+
+Note: In XT protocol data line should be read at falling edge of clock for legitimate implementation.
+
+- Since version 1.10 of his firmware Soarer has supported the 'reset pin', which is mapped to PB7. Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset.
+
+- On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
+
+
+### IBM XT
+Soarer's converter have been known to work well with IBM XT keyboards.
+
+The converter sees start bit(1), 8 data bits and pseudo stop bit(always 0) when reading data line in the that way.
+
+The converter can assembly and process one-byete data after first 9 bits are received, and then the stop bit is ignored. The stop bit will be ignored as invalid start bit on next receiving frame, perhaps.
+
+### Clones 
+The converter sees start bit(1), 8 data bits simply and will work with straight clones except for keyboards below.
+
+
+#### Lynk 122-key Terminal
+This keyboard doesn't work with (v1.10-)v1.12 and does with v1.03. 
+
+https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
+
+The fix at v1.10 for Leading Edge DC-2014 causes this probably. Lynk low part period of clock is a little longer than IBM XT and much longer than Leading Edge at the last clock in particular.
+
+My guess is that v1.10 fix shortened waiting time for rising edge and the converter doesn't wait enough for Lynx slow clock since then. In the result the converter misses rising edge of (the last) clock of Lynk.
+
+https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
+
+#### Microtech Brazilian XT
+This keyboard signaling is unique and very different from other clones but this is still compatible to XT. Reading this at rising edge doesn't work at all clearly and we have to read at falling edge legitimately.
+
+The keyboard doesn't work with Soarer's converter. This is one of the reasons why I speculate that the converter reads data line at rising edge of clock.
+
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#microtech-made-in-brazil
+
+#### Leading Edge DC-2014
+The covnerter had had problem with Leading Edge DC-2014 XT keyboard until it was fixed at v1.10.
+Period between falling and rising edge on the keyboard is very short and the converter could have missed the rising edge until then.
+
+https://geekhack.org/index.php?topic=17458.msg701240#msg701240
+
+#### Zenith Z-150 XT Black label
+Zenith black label Z-150 doesn't work even with v1.12 Soarer's converter.
+
+https://deskthority.net/viewtopic.php?p=351086#p351086
+
+Its clock pulse is fast like Leading Edge DC-2014 but it doesn't seem to matter after v1.10 fix.
+On the first clock data line changes earlier after rising edge as compared to other keyboards. This causes the converter to miss start bit, perhaps.
+
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#zenith-z-150-xtblack-label
