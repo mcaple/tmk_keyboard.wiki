@@ -58,6 +58,7 @@ Very detailed commentary for XT keybaord including BIOS
 
 http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
 
+http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20ROM%20disassemblies.html
 
 ### Comments of AT2XT keyboard converter
 Quoted from useful comment of AT2XT keyboard converter.
