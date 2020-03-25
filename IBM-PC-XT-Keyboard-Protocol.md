@@ -80,6 +80,7 @@ start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 
 ### Leading Edge DC-2014
 ![](https://i.imgur.com/ri9WCn3.png)
+![](https://i.imgur.com/3oZlk4t.png)
 
 This shows released "Z"(0xAC).
 - https://geekhack.org/index.php?topic=17458.msg701240#msg701240
