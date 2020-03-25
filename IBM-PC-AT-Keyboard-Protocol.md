@@ -3,6 +3,9 @@
 - http://bitsavers.org/pdf/ibm/pc/at/
 - http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
+## IBM 84-key Model F (AT) keyboard ROM
+http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_AT_INTERN.TEXT
+
 # Protocol
 p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
