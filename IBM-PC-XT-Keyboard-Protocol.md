@@ -176,6 +176,8 @@ D-12, D-14: https://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Refe
 DIN 5P 240-degree
 ![](https://i.imgur.com/NR5bzth.png)
 
+## Pull up resistors
+2K Ohm on Keyboard and 4.7K on host.
 
 ## Keyboard Hard Reset
 XT host outputs reset signal to keyboard through KBDRESET pin of keyboard connector(D-10), which is controlled by reset output pin of 8284A clock oscillator(RESET on D-2, ~RESETDRV on D-3). The 8284A chips uses 'PowerGood' signal from power supply unit as original source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
