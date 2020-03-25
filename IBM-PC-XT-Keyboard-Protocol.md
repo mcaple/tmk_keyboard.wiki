@@ -170,7 +170,7 @@ D-10: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83
 ## Keyboard side schemaitcs
 ![](https://i.imgur.com/6Q4xU62.png?1)
 ![](https://i.imgur.com/ftxuaTV.png)
-D-12, D-14: https://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
+D-12, D-14: http://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 ## Connector
 DIN 5P 240-degree
