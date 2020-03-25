@@ -47,8 +47,32 @@ W105	timeout	timeout while writing the first byte of a 2-byte command
 W205	timeout	timeout while writing the second byte of a 2-byte command
 ```
 
-# Simple Logic Analyzer
-https://deskthority.net/viewtopic.php?f=7&t=4567
+
+# XT Protocol
+**This is my wild guess and sepeculation for how it works.**
+
+The converter will have to use ISR at falling edge of clock line to support both AT and XT protocol. For AT signal it reads data line just after the interrupt, while it may wait for rising edge of clock and then read for XT signal.
+
+Note: In XT protocol data line should be read at falling edge of clock for legitimate implementation.
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol
+
+## Leading Edge DC-2014
+The covnerter had had problem with Leading Edge DC-2014 XT keyboard until it was fixed at v1.10.
+Period between falling and rising edge on the keyboard is very short and the converter could have missed the rising edge until then.
+
+https://geekhack.org/index.php?topic=17458.msg701240#msg701240
+
+## Lynk 122-key Terminal
+This keyboard doesn't work with (v1.10-)v1.12 and does with v1.03. 
+
+https://geekhack.org/index.php?topic=62168.msg1469995#msg1469995
+
+The fix at v1.10 for Leading Edge DC-2014 causes this probably. Lynk low part period of clock is a little longer than IBM XT and much longer than Leading Edge at the last clock in particular.
+
+My guess is that v1.10 fix shortened waiting time for rising edge and the converter doesn't wait enough for Lynx slow clock since then. In the result the converter misses rising edge of (the last) clock of Lynk.
+
+https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
+
 
 # Release History
 ```
@@ -85,3 +109,6 @@ v0.994 Added suspend support, with remote wake-up
 v0.992 Fixed minor incompatibility with Linux (backslash key not repeating etc.)
 v0.99  First public release
 ```
+
+# Simple Logic Analyzer
+https://deskthority.net/viewtopic.php?f=7&t=4567
