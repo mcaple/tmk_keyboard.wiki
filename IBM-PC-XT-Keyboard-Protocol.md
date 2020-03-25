@@ -336,12 +336,24 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
 
 
-### AT2XT keyboard converter
+### AT2XT keyboard converter for PIC
 allows users to attach AT keyboards to XT class computers. This converter seems not to translate Pause, Windows Application keys.
 
+#### Version 0.94 of 2011
 http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
 
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
+
+#### Extended version RT 0.1d of 2015
+http://www.vcfed.org/forum/showthread.php?15907-AT-to-XT-Keyboard-Converter&p=370330#post370330
+
+
+
+### AT2XT written in Rust for MSP430
+This is still maintained actively as of 2020.
+
+https://github.com/cr1901/AT2XT
+
 
 ### Pravetz 16
 Pravetz 16 is Bulgarian IBM PC/XT clone computer. Its keyboard has two specific keys for Cyrillic support. The keys marked as 'C/L Lock' and 'C/L' spits out 0x55 and 0x54 rescpectively.
