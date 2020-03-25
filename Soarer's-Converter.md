@@ -69,6 +69,8 @@ The converter sees start bit(1), 8 data bits and pseudo stop bit(always 0) when 
 
 The converter can assembly and process one-byete data after first 9 bits are received, and then the stop bit is ignored. The stop bit will be ignored as invalid start bit on next receiving frame, perhaps.
 
+Soarer's converter have been known to work well with IBM XT keyboards.
+
 ## Clones 
 The converter sees start bit(1), 8 data bits simply and will work with straight clones except for keyboards below.
 
