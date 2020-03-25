@@ -26,7 +26,7 @@ Host or converter should **read data line at falling edge of clock** accroding t
 XT keyboard signaling seems to exist two dialects; legitimate **IBM XT with two start bits** and **Clones with one start bit**.
 
 ## Original IBM XT(**two start bits**)
-The keyboard places 0 on first falling edge and 1 on second. With keyboard interface logic circuit in host the first start bit is just ignored or has no effect.
+The keyboard places 0 on first falling edge and 1 on second. The first start bit should be ignored or has no effect in XT host interface.
 
 Let's reffer to first one as **start(0)** and second as **start(1)** here.
 
@@ -36,37 +36,14 @@ start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 ### Note for reading start(0)
-Without special care **start(0)** bit has only very tight time margin(around 5us) to read data line as Low because IBM XT Keyboard releases data line to Hi immediately after clock line falls without any wait. See waveform of IBM XT keyboard below.
+The **start(0)** bit has very tight time margin(around 5us) to read data line as Low because IBM XT Keyboard releases data line to Hi immediately after clock line falls without any wait. See waveform of IBM XT keyboard below.
 
-The **start(0)** happens with just two instructions below and the instruction takes only two machine cycles of Intel 8048(2.5us/cycle).
+The **start(0)** happens with just two machine instructions like below and the instructions take only two machine cycles of Intel 8048(2.5us/cycle) each.
 
-        anl     bus,#0bfh       ; 0245 - 98 bf  .?  DB6(clock)=0    // 2cycles start(0) bit with data=0
+        anl     bus,#0bfh       ; 0245 - 98 bf  .?  DB6(clock)=0    // 2cycles
         orl     bus,#20h        ; 0247 - 88 20  .   DB5(data)=1     // 2cycles
 
-That 5us may not be enough margin even for modern microcontroller and it can misses the bit.
-
-After first clock falling edge XT keyboard controler code seems to wait for host to relase data line fair long around 225us.
-
-~~We should hold data line down Low until catching first falling edge of clock line, and then release data line after that. This makes host read data line as Low safely at their own timing.~~ 
-(Some clones won't start any clocking during data line is hold Low by host. At least AT2XT converter is implemented as such.)
-
-What we can do is to read as fast as possible after the first clock. Even with ISR_NAEKED AVR@16MHz require 700ns, with normal ISR takes a few micro seconds.
-
-
-    at keyboard:
-            s0      s1   b0   b1   b2   b3
-          ___      __   __   __................
-    CLK      |____|  |_|  |_|  ................
-               ________________................
-    DAT   ____|        X____X__................
-              ^keyboard releases to Hi but host still holds Low 
-
-    at host: 
-          ___      __   __   __................
-    CLK      |____|  |_|  |_|  ................
-          .... ________________................
-    DAT   ____|        X____X__................
-          ^host keeps data line low
+That 5us may not be enough margin even for modern microcontroller and it can misses the bit without special care. What we can do is to read as fast as possible after the first clock. With AVR with 16MHz  ISR elaborately defined with C takes a few micro seconds(aroudn 3us) and ISR_NAEKED with simple assembly code require 700ns.
 
 
 
