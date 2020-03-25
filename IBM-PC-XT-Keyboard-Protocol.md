@@ -14,7 +14,6 @@ You can get firmware and info from links below.
 
 
 
-
 # Protocol
 Host or converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
@@ -60,7 +59,7 @@ Very detailed commentary for XT keybaord including BIOS
 http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
 
 
-### 1) comment of AT2XT keyboard converter
+### Comments of AT2XT keyboard converter
 Quoted from useful comment of AT2XT keyboard converter.
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L466-L479
 ```
@@ -152,19 +151,19 @@ Soarer's converter doesn't work with this keyboard, ~~it seems to read data line
 
 
 # XT Keyboard Interface
-XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips. According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
 
-With the two flip-flops of LS175 clock line pulse from keyboard gets synchronized and inversed, the synchronized clock pulse is given to CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
-
-PCLK of 8255A(2.385MHz/420ns) is given to CLK pin of LS175, so data line is sampled at 840ns after the falling edge??
-
-IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. After that data line is kept low until IRQ1 is cleared.
-
-After 7th data bit **Data** line is hold low unitl BIOS gets data received by the shift register.
-
-Holding **Clock** line for 20ms means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
 
 ## Host side schematics
+XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips. 
+
+With the two flip-flops of LS175 clock line pulse from keyboard gets synchronized and inversed, the synchronized clock pulse is given to CLK pin of shift register(74LS322), in the result **data is read at falling edge of clock line**.
+
+PCLK of 8255A(2.385MHz or 420ns per cycle) is given to CLK pin of LS175, so it takes 840ns to sample data line after falling edge of keyboard clock line??
+
+IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. Data line is kept low until BIOS gets data from the shift register and IRQ1 is cleared.
+
+Holding clock line for 20ms means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
+
 ![](https://i.imgur.com/QAxVIsD.png)
 D-10: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
