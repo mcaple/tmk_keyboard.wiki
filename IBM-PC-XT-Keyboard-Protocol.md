@@ -174,6 +174,7 @@ D-12, D-14: https://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Refe
 
 ## Connector
 DIN 5P 240-degree
+![](https://i.imgur.com/NR5bzth.png)
 
 
 ## Keyboard Hard Reset
