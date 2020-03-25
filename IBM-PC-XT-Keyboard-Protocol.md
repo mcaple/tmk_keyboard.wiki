@@ -1,9 +1,17 @@
-# TMK XT keyboard converter
-TMK XT keyboard converter firmware is implemented carefully in conformity with design intention of original IBM XT keyboard interface to support virtually all of existent XT keyboards, I hope so at least. You can get firmware and info from links below.
+# TMK Converter for XT keyboard
+The goal is to emulate behaviour of [IBM XT PC host interface comprised of logic ICs](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#host-side-schematics) and to support virtually all of existent XT keyboards in the result. I hope so at least.
+You can get firmware and info from links below.
 
-https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
 
-https://geekhack.org/index.php?topic=94649.0
+## TMK IBMPC Converter
+- https://github.com/tmk/tmk_keyboard/tree/master/converter/ibmpc_usb
+- https://geekhack.org/index.php?topic=103648.0
+
+## TMK XT Converter
+- https://github.com/tmk/tmk_keyboard/tree/master/converter/xt_usb
+- https://geekhack.org/index.php?topic=94649.0
+
+
 
 
 
