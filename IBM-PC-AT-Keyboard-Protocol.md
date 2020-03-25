@@ -204,6 +204,8 @@ p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 ![](https://i.imgur.com/xqBwyMd.png)
 http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
+## Pull up resistors
+2K Ohm on 101-key and 10K on host.
 
 
 # Weirdness
