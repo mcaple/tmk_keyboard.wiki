@@ -130,6 +130,9 @@ value byte has been sent but the response is invalid or has a parity
 error, the system will resend both the command and the value
 byte. 
 
+## Waveform
+![](http://www.kbdbabel.org/signaling/kbd_signaling_ps2.png)
+
 
 
 
@@ -194,6 +197,7 @@ p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 ### 83-key
 ![](https://i.imgur.com/xqBwyMd.png)
 http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
+
 
 
 # Weirdness
