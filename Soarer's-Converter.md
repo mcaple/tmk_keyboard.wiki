@@ -13,6 +13,13 @@ Clock	        PD1
 Keyboard Reset 	PB7
 ```
 
+Reset is needed for some of XT keyboards likes IBM XT Type-1, Zenith Z-150 and Leading Edge.
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-hard-reset
+
+For Reset Pro Micro users need to use modified version firmware because Pro Micro has no pin for PB7.
+https://deskthority.net/viewtopic.php?p=187874#p187874
+
+
 # Diagnostic Output
 The converter outputs some cryptic diagnostic information when in use - it's especially useful to see what is happening when it starts up.
 
