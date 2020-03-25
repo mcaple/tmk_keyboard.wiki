@@ -15,16 +15,12 @@ You can get firmware and info from links below.
 
 
 
-
-
-
-
-# Waveforms
+# Protocol
 Host or converter should **read data line at falling edge of clock** accroding to TechRef schematic and waveforms.
 
 XT keyboard signaling seems to exist two dialects; legitimate **IBM XT with two start bits** and **Clones with one start bit**.
 
-## Original IBM XT(**two start bits**)
+## IBM XT(two start bits)
 The keyboard places 0 on first falling edge and 1 on second. The first start bit should be ignored or has no effect in XT host interface.
 
 Let's reffer to first one as **start(0)** and second as **start(1)** here.
@@ -34,43 +30,21 @@ We should read data line 10 times at falling egdes:
 start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
-### Note for reading start(0)
+### Note for start(0)
 The **start(0)** bit has very tight time margin(around 5us) to read data line as Low because IBM XT Keyboard releases data line to Hi immediately after clock line falls without any wait. See waveform of IBM XT keyboard below.
 
 The **start(0)** happens with just two machine instructions like below and the instructions take only two machine cycles of Intel 8048(2.5us/cycle) each.
 
-        anl     bus,#0bfh       ; 0245 - 98 bf  .?  DB6(clock)=0    // 2cycles
-        orl     bus,#20h        ; 0247 - 88 20  .   DB5(data)=1     // 2cycles
+```
+0245: 98 BF   ANL BUS,#$BF     ; ok, CLK high: pull it low
+0247: 88 20   ORL BUS,#$20     ; and release DATA..
+```
 
 That 5us may not be enough margin even for modern microcontroller and it can misses the bit without special care. What we can do is to read as fast as possible after the first clock. With AVR with 16MHz  ISR elaborately defined with C takes a few micro seconds(aroudn 3us) and ISR_NAEKED with simple assembly code require 700ns.
 
 
 
-### Explanation of XT keyboard 8048 code
-Very detailed commentary for XT keybaord including BIOS
-
-http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
-
-
-### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
-![](https://i.imgur.com/AS3oAIU.png)
-
-This shows "Q"(0x10).
-
-https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
-
-The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard while version 1.03 works.(Due to fix for Leading Edge probably?)
-
-https://geekhack.org/index.php?topic=62168.msg1469995#msg1469995
-
-### kbdbabel.org
-![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
-
-
-This diagram in kbdbabel.org refers to stop bit but XT protocol doesn't use stop bit as explained above.
-
-
-## Clones(**one start bit**)
+## Clones(one start bit)
 They have just one start bit on first falling edge and their clock is fast in comparison with original.
 
 Reading at falling edges:
@@ -78,54 +52,12 @@ Reading at falling edges:
 start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
-### Leading Edge DC-2014
-![](https://i.imgur.com/ri9WCn3.png)
-![](https://i.imgur.com/3oZlk4t.png)
 
-This shows released "Z"(0xAC).
-- https://geekhack.org/index.php?topic=17458.msg701240#msg701240
+## References
+### Explanation of XT keyboard 8048 code
+Very detailed commentary for XT keybaord including BIOS
 
-### Zenith Z-150 XT(black label)
-![](http://i.imgur.com/9EaWXlh.png)
-
-- https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
-
-
-### Microtech made in Brazil
-![](https://i.imgur.com/7t2zfnI.png)
-
-This shows "A"(0x1E) on left and "S"(0x1F) on right.
-
-- https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
-- https://geekhack.org/index.php?topic=17458.msg2566372#msg2566372
-
-Note that you have to read this signaling at falling edge legitimately while other clone keyboards can be read at rising edge also.
-
-Soarer's converter doesn't work with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
-
-
-
-
-## Protocol
-With the two flip-flops in LS175 clock line pulse from keyboard gets synchronized and inversed, the synchronized clock pulse is given to CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
-
-PCLK of 8255A(2.385MHz/420ns) is given to CLK pin of LS175, so data line is sampled at 840ns after the falling edge??
-
-Data from keyboard is comprised of:
-```
-start(0), start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
-```
-start(0) strobes low on data line while start(1) does high.
-Original PC/XT keyboard spits out start(0) but some ohters don't for some reason.
-
-**Ignore start(0), wait for start(1) and then recevie the 8-bit data.**
-
-
-IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. After that data line is kept low until IRQ1 is cleared.
-
-After 7th data bit **Data** line is hold low unitl BIOS gets data received by the shift register.
-
-Holding **Clock** line for 20ms means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
+http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
 
 
 ### 1) comment of AT2XT keyboard converter
@@ -161,47 +93,76 @@ BIOS holds Clock line Low for 20ms to issue keyboard soft reset.
 In XT protocol host can **hold Data line low** to inhibit keyboard to send data, not Clock line.
 
 
-### 2) PC HARDWARE FAQ
-Q) 3.26  How does the keyboard interface work? [From: jhallen@world.std.com (Joseph H Allen)]
-https://www.cs.cmu.edu/~jmcm/info/key2.txt
-```
-The XT keyboard's interface almost captures the above elegance (indeed it is
-the only elegant thing about the XT, IMHO).  The interface uses a 5-pin DIN
-connector with these signal assignments:
 
-     1     CLK/CTS (open-collector)
-     2     RxD
-     3     RESET
-     4     GND
-     5     +5V
 
-When the keyboard has a byte to send to the computer, it shifts 9 bits out
-to the data line (RxD) with nine clock pulses on the CLK line.  The data
-format is 1 start bit, followed by 8 data bits.  The baud rate is roughly
-2000 bits per second and is not precisely defined.  Once a byte is
-completely transmitted, the computer holds the Clear-To-Send (CTS) line low
-to prevent the keyboard from sending any more bytes until the keyboard
-interrupt handler reads the current one.  Usually a simple 9-bit clearable
-TTL shift register is used to receive keyboard data.  The 9th bit of the
-shift register is used to drive an open-collector buffer connected to the
-CTS line.  When the start-bit gets all of the way through the shift
-register, it holds the CTS line low itself.  Once the CPU reads the
-assembled byte, it has only to clear the shift register to release the CTS
-line and allow another byte to be received.  Three TTL chips or a single PAL
-can implement an entire XT keyboard interface.
 
-The data bytes which the XT sends are also simple.  Codes 0-127 are the
-scan-codes.  Codes 128-255 are the release codes- they're the same as the
-scan codes, but with the high bit set.  The XT keyboard has only 84 keys, so
-not all of the scan-codes are used.
-```
-Assuming shcematic of TechRef is correct XT uses holding **Data** line low to inhibit sending, though this refers to **Clock(CTS)**.
+
+
+# Waveforms
+## Two start bits
+### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
+![](https://i.imgur.com/AS3oAIU.png)
+
+This shows "Q"(0x10).
+
+https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
+
+The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard while version 1.03 works.(Due to fix for Leading Edge probably?)
+
+https://geekhack.org/index.php?topic=62168.msg1469995#msg1469995
+
+### kbdbabel.org
+![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
+
+
+This diagram in kbdbabel.org refers to stop bit but XT protocol doesn't use stop bit as explained above.
+
+
+
+## One start bit
+### Leading Edge DC-2014
+![](https://i.imgur.com/ri9WCn3.png)
+![](https://i.imgur.com/3oZlk4t.png)
+
+This shows released "Z"(0xAC).
+- https://geekhack.org/index.php?topic=17458.msg701240#msg701240
+
+### Zenith Z-150 XT(black label)
+![](http://i.imgur.com/9EaWXlh.png)
+
+- https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html#p354189
+
+
+### Microtech made in Brazil
+![](https://i.imgur.com/7t2zfnI.png)
+
+This shows "A"(0x1E) on left and "S"(0x1F) on right.
+
+- https://geekhack.org/index.php?topic=17458.msg2564783#msg2564783
+- https://geekhack.org/index.php?topic=17458.msg2566372#msg2566372
+
+Note that you have to read this signaling at falling edge legitimately while other clone keyboards can be read at rising edge also.
+
+Soarer's converter doesn't work with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
+
+
+
+
 
 
 
 # XT Keyboard Interface
 XT keyboard interface is defined just with 8-bit shift register and flip-flops TTL chips. According to TechRef's schematic singals are read on **falling edge** by 8-bit shift register.
 
+With the two flip-flops of LS175 clock line pulse from keyboard gets synchronized and inversed, the synchronized clock pulse is given to CLK pin of shift register(74LS322), in the result **keyboard data is read at falling edge of keyboard clock**.
+
+PCLK of 8255A(2.385MHz/420ns) is given to CLK pin of LS175, so data line is sampled at 840ns after the falling edge??
+
+IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. After that data line is kept low until IRQ1 is cleared.
+
+After 7th data bit **Data** line is hold low unitl BIOS gets data received by the shift register.
+
+Holding **Clock** line for 20ms means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
 
 ## Host side schematics
 ![](https://i.imgur.com/QAxVIsD.png)
@@ -217,7 +178,7 @@ DIN 5P 240-degree
 
 
 ## Keyboard Hard Reset
-XT host outputs reset signal to keyboard through KBDRESET pin of keyboard connector(D-10), which is controlled by reset output pin of 8284A clock oscillator(RESET on D-2, ~RESETDRV on D-3). The 8284A chips uses 'PowerGood' signal from power supply unit as orignal source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
+XT host outputs reset signal to keyboard through KBDRESET pin of keyboard connector(D-10), which is controlled by reset output pin of 8284A clock oscillator(RESET on D-2, ~RESETDRV on D-3). The 8284A chips uses 'PowerGood' signal from power supply unit as original source of the reset signal. The reset output of the chip is also used to initializes 8086 processor and other chips on XT system.
 
 Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset. Also TMK converter does same thing wit `XT_RESET()` defined in `config.h`.
 
