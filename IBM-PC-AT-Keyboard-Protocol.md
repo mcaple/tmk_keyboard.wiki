@@ -200,12 +200,12 @@ p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar
 ![](https://i.imgur.com/47KsLSL.png)
 p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
-### 83-key
+### 84-key
 ![](https://i.imgur.com/xqBwyMd.png)
 http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 ## Pull up resistors
-2K Ohm on 101-key and 10K on host.
+2K Ohm on 84-key and 10K on host.
 
 
 # Weirdness
