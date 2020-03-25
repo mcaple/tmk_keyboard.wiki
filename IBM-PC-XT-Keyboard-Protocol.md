@@ -15,8 +15,7 @@ You can get firmware and info from links below.
 
 
 
-# Soarer's keyboard converter
-As we have discussed [here](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972.html) Soarer's converter is not completely compatible to XT keyboard protocol, it works with many of XT keyboards while it doesn't with some of them including Zenith [Black label Z-150 XT](https://deskthority.net/viewtopic.php?p=351086#p351086) and a few rare boards unfortunately. This is one of reasons why I did my converter.
+
 
 
 
@@ -320,10 +319,18 @@ http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 
 
+
+
 # Soarer's converter
 [XT/AT/PS2/Terminal to USB Converter with NKRO](https://geekhack.org/index.php?topic=17458.0)
 
-- Since version 1.1**0** of his firmware Soarer has supported the 'reset pin', that 5th pin, that enable keyboards like the Leading Edge DC-2014 to work. It's mapped to PB7 (pin 12) on the atmega32u4. Great news for people that use the Teensy, but, I use the Pro Micro and PB7 isn't pinned out. https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
+## Speculation on XT protocol of Soarer's converter
+https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter#xt-protocol
+
+## Infos
+- Zenith Z-150 XT. As we have discussed [here](https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972.html) Soarer's converter is not completely compatible to XT keyboard protocol, it works with many of XT keyboards while it doesn't with some of them including Zenith [Black label Z-150 XT](https://deskthority.net/viewtopic.php?p=351086#p351086) and a few rare boards unfortunately.
+
+- Leading Edge DC-2014. Since version 1.10 of his firmware Soarer has supported the 'reset pin', that 5th pin, that enable keyboards like the Leading Edge DC-2014 to work. It's mapped to PB7 (pin 12) on the atmega32u4. Great news for people that use the Teensy, but, I use the Pro Micro and PB7 isn't pinned out. https://geekhack.org/index.php?topic=17458.msg1501460;topicseen#msg1501460
 
 - Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset.
 
