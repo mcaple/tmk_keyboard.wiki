@@ -138,8 +138,11 @@ byte.
 
 ## Waveform
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_ps2.png)
+http://www.kbdbabel.org/
 
-
+![](https://i.imgur.com/qXJTNjH.png)
+![](https://i.imgur.com/Ef8EpIy.png)
+http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 
 
 # Keyboard Scan Codes
