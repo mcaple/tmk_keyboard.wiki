@@ -186,6 +186,9 @@ Pin3/F(NC/Reset) is not controlled by host and not used by keyboard.
 ![](https://i.imgur.com/uByYgbv.png?1)
 p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
+![](https://i.imgur.com/0vD4YIv.png)
+http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
+
 ## Host side
 ![](https://i.imgur.com/hX4YUTN.png)
 p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
