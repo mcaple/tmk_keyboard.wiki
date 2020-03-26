@@ -305,6 +305,12 @@ http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
+http://bitsavers.org/pdf/ibm/pc/pc/
+
+http://bitsavers.org/pdf/ibm/pc/xt/
+
+http://bitsavers.org/pdf/ibm/pc/at/
+
 
 ### Scan Code Set 1
 http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
