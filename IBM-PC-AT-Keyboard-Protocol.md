@@ -30,9 +30,9 @@ than +5.5 volts. A signal at the active level is a logical 1.
 Voltages are measured between a signal source and the dc
 network ground.
 The keyboard 'clock' line provides the clocking signals used to
-clock serial data to and from the keyboard. If the host system
+clock serial data to and from the keyboard. **If the host system
 forces the 'clock' line to an inactive level, keyboard transmission
-is inhibited.
+is inhibited.**
 When the keyboard sends data to, or receives data from the
 system, it generates the 'clock' signal to time the data. The
 system can prevent the keyboard from sending data by forcing the
