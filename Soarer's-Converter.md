@@ -99,6 +99,3 @@ v0.994 Added suspend support, with remote wake-up
 v0.992 Fixed minor incompatibility with Linux (backslash key not repeating etc.)
 v0.99  First public release
 ```
-
-# Simple Logic Analyzer
-https://deskthority.net/viewtopic.php?f=7&t=4567
