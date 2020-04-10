@@ -54,8 +54,13 @@ start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 
-## Idea
+## Idea on How to discriminate IBM XT and Clones
+We can know it by checking clock and data line while in idle state on startup?
 
+    1. IBM XT: clock:Hi, data:low
+    2. Clones: clock:Hi, data:Hi
+
+This may be useful in case that it is hard to read start(0) correctly.
 
 
 
