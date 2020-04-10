@@ -21,7 +21,7 @@ Host can hold data line low to inhibit keyboard from sending data.
 
 XT keyboard signaling seems to exist two dialects; legitimate **IBM XT with two start bits** and **Clones with one start bit**.
 
-## IBM XT(two start bits)
+## 1. IBM XT(two start bits)
 The keyboard places 0 on first falling edge and 1 on second. The first start bit should be ignored or has no effect in XT host interface.
 
 Let's reffer to first one as pseudo **start(0)** and second as **start(1)** here.
@@ -45,7 +45,7 @@ That 5us may not be enough margin even for modern microcontroller and it can mis
 
 
 
-## Clones(one start bit)
+## 2. Clones(one start bit)
 They have just one start bit on first falling edge and their clock is fast in comparison with original.
 
 Reading at falling edges:
