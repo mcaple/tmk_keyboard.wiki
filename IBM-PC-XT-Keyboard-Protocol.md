@@ -93,7 +93,8 @@ https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm-L4
 ;	simulate a keyboard reset.
 ```
 
-BIOS holds Clock line Low for 20ms to issue keyboard soft reset.
+BIOS holds Clock line Low for 20ms to issue keyboard soft reset. And Data line should be Hi probably. See
+[keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
 
 ```
 ;	Clock is held low by the PC as an inhibit--the keyboard should (and
@@ -283,6 +284,9 @@ PORT_C: Input
 
 ### Keyboard soft reset
 `KBD_RESET` resets keyboard with **pulling clock line low for 20ms**(p5-98), keyboard is expected to return 0xAA(p5-32).
+
+And **Data line should be Hi** probably. Keyboard checks if Data line is Hi for a while. See around 0287-02BE.
+http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_XT_INTERN.TEXT
 
 ### PORT_B, KB_CTL(61h)
 Asserting PortB bit7(PB7) of 8255A clears shift register and IRQ1. PORTB bit6(PB6) of 8255A controls clock line, which is 1 normally.
