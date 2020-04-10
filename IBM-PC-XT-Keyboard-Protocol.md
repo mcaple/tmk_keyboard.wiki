@@ -54,6 +54,11 @@ start(1), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7
 ```
 
 
+## Idea
+
+
+
+
 ## References
 ### Explanation of XT keyboard 8048 code
 Very detailed commentary for XT keybaord
