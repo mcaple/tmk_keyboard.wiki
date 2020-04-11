@@ -235,3 +235,8 @@ Edit: I was messing with the adapters and if I go from at to ps2 into my ps2 por
 Edit 2: It only works for a few moments during post. Eventually it stops beeping.
 
 https://deskthority.net/viewtopic.php?p=353558#p353558
+
+
+# Resources
+## TrackPoint Engineering Specifications for version 3E
+https://web.archive.org/web/20100526161812/http://wwwcssrv.almaden.ibm.com/trackpoint/download.html
