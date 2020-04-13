@@ -38,8 +38,8 @@ https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 | SparkFun Pro Micro/3.3V Sketch     | 1b4f | 9206 |
 | SparkFun Pro Micro/3.3V Bootloader | 1b4f | 9203 |
 | SparkFun Pro Micro/3.3V Sketch     | 1b4f | 9204 |
-| Leonardo Bootloader                | 2341 | 0036 |
-| Leonardo Sketch                    | 2341 | 8036 |
+| Arduino Leonardo Bootloader        | 2341 | 0036 |
+| Arduino Leonardo Sketch            | 2341 | 8036 |
 
 ## udev Rules  on Linux
 On Linux like ubuntu you will have to place this setting on /etc/udev/rules.d to prevent ModemManager from doing weirdness with Pro Micro.
