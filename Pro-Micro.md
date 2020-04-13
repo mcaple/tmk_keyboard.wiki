@@ -21,8 +21,47 @@ Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't
 
 
 # Bootloader
+It seems that some have SparkFun bootloader and others have Arduino one.
+
 ## SparkFun Pro Micro Caterina
 https://github.com/sparkfun/Arduino_Boards/tree/master/sparkfun/avr/bootloaders/caterina
 
 ## Arduino Leonardo Caterina
 https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
+
+
+# USB VID/PID
+
+| Device | VID | PID |
+|-|-|-|
+| SparkFun Pro Micro/5V Bootloader   | 1b4f | 9205 |
+| SparkFun Pro Micro/3.3V Sketch     | 1b4f | 9206 |
+| SparkFun Pro Micro/3.3V Bootloader | 1b4f | 9203 |
+| SparkFun Pro Micro/3.3V Sketch     | 1b4f | 9204 |
+| Leonardo Bootloader                | 2341 | 0036 |
+| Leonardo Sketch                    | 2341 | 8036 |
+
+## udev Rules  on Linux
+On Linux like ubuntu you will have to place this setting on /etc/udev/rules.d to prevent ModemManager from doing weirdness with Pro Micro.
+
+```
+# SparkFun Pro Micro USB
+# http://wiki.bauwe.nl/Arduino/ProMicro
+# https://forum.sparkfun.com/viewtopic.php?t=38582
+# ID_MM_DEVICE_IGNORE doesn't work, ID_MM_PORT_IGNORE does a job instead for some reason 2020-03-23
+# 3.3V Pro Micro bootloader
+ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="9203", ENV{ID_MM_DEVICE_IGNORE}="1", ENV{ID_MM_PORT_IGNORE}="1"
+# 3.3V Pro Micro sketch
+ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="9204", ENV{ID_MM_DEVICE_IGNORE}="1", ENV{ID_MM_PORT_IGNORE}="1"
+# 5V Pro Micro bootloader
+ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="9205", ENV{ID_MM_DEVICE_IGNORE}="1", ENV{ID_MM_PORT_IGNORE}="1"
+# 5V Pro Micro sketch
+ATTRS{idVendor}=="1b4f", ATTRS{idProduct}=="9206", ENV{ID_MM_DEVICE_IGNORE}="1", ENV{ID_MM_PORT_IGNORE}="1"
+
+
+
+# Arduino Leonardo bootloader(ACM)
+ATTRS{idVendor}=="2341", ATTRS{idProduct}=="0036", ENV{ID_MM_DEVICE_IGNORE}="1", ENV{ID_MM_PORT_IGNORE}="1"
+# Arduino Leonardo sketch serial port(ACM)
+ATTRS{idVendor}=="2341", ATTRS{idProduct}=="8036", ENV{ID_MM_DEVICE_IGNORE}="1", ENV{ID_MM_PORT_IGNORE}="1"
+```
