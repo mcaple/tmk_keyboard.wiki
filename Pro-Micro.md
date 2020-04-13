@@ -1,7 +1,7 @@
 # Solder bridge J1
 **It should be bridged for 5V Pro Micro.**
 
-Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at both RAW and VCC pin in my test. This is due to forward voltage drop of protection diode D2 in schematic below. The low voltage may cause something wrong with old power hog keyboard.
+Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at both VCC and RAW pin in my test. This is due to forward voltage drop of protection diode D2 in schematic below. The low voltage may cause something wrong with old power hog keyboard.
 
 **Cheap Pro Micros clones come without the bridge** unfortunately, I believe it is just laziness or ignorance of its manufacturers or vendors. **Make solder bridge on J1 immediately withoug asking questions** if you don't want to check schematics or voltage with mulitimeter yourself.
 
