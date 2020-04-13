@@ -72,7 +72,7 @@ https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 How to program
 ==============
 ## Avrdude
-Reset to start bootloader and then run command like below.
+Reset to start bootloader and then run command like below **within 8 seconds**.
 
 `avrdude -patmega32u4 -cavr109 -b57600 -Uflash:w:blahblah.hex -P/dev/ttyACM1`
 
