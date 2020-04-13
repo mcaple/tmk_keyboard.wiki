@@ -1,4 +1,5 @@
-# Solder bridge J1
+Solder bridge J1
+================
 **It should be bridged for 5V Pro Micro.**
 
 Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at both VCC and RAW pin in my test. This is due to forward voltage drop of protection diode D2 in schematic below. The low voltage may cause something wrong with old power hog keyboard.
@@ -12,7 +13,8 @@ Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
 
 
-# Schematic
+Schematic
+=========
 ![](https://i.imgur.com/hXHxz8X.png)
 
 Note that you can't get direct 5V from USB on RAW pin.
@@ -21,17 +23,27 @@ RAW pin is used when you need to give external power. You don't need that for ke
 
 
 
-# Pinout
+Pinout
+======
 ![](https://i.imgur.com/QtLjX01.png)
 
 
-# Bootloader
+Bootloader
+==========
 It seems that some have SparkFun bootloader and others have Arduino one.
 
 ## SparkFun Pro Micro Caterina
+Press reset button twice quick successsion to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool within 8 seconds to program firmware into Pro Micro.
+
+https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/32U4Note.pdf
+
+### Source Code
 https://github.com/sparkfun/Arduino_Boards/tree/master/sparkfun/avr/bootloaders/caterina
 
 ## Arduino Leonardo Caterina
+Press reset button to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool within 8 seconds to program firmware into Pro Micro.
+
+### Source Code
 https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 
 
@@ -44,7 +56,8 @@ Reset to start bootloader and then run command like below.
 Change hex file and device file part depeding on your environment.
 
 
-# USB VID/PID
+USB VID/PID
+===========
 
 | Device | VID | PID |
 |-|-|-|
@@ -79,3 +92,13 @@ ATTRS{idVendor}=="2341", ATTRS{idProduct}=="0036", ENV{ID_MM_DEVICE_IGNORE}="1",
 # Arduino Leonardo sketch serial port(ACM)
 ATTRS{idVendor}=="2341", ATTRS{idProduct}=="8036", ENV{ID_MM_DEVICE_IGNORE}="1", ENV{ID_MM_PORT_IGNORE}="1"
 ```
+
+
+Troubles
+========
+## Northgate Omnikey 102 and RT101+ with PS/2 Converter
+With the keyboards [the conveter doesn't work on Pro Micro](https://geekhack.org/index.php?topic=14618.msg2878689#msg2878689) sometimes when plugin. To recover from this requires trying reset and replug several/many times. [Solder bridge on J1 solved](https://geekhack.org/index.php?topic=14618.msg2888239#msg2888239) the issue magically.
+
+[This issue doesn't happen on Teensy](https://geekhack.org/index.php?topic=14618.msg2878689#msg2878689), which gives USB 5V directly through VCC pin.
+
+
