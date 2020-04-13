@@ -49,7 +49,7 @@ Change hex file and device file part depeding on your environment.
 | Device | VID | PID |
 |-|-|-|
 | SparkFun Pro Micro/5V Bootloader   | 1b4f | 9205 |
-| SparkFun Pro Micro/3.3V Sketch     | 1b4f | 9206 |
+| SparkFun Pro Micro/5V Sketch       | 1b4f | 9206 |
 | SparkFun Pro Micro/3.3V Bootloader | 1b4f | 9203 |
 | SparkFun Pro Micro/3.3V Sketch     | 1b4f | 9204 |
 | Arduino Leonardo Bootloader        | 2341 | 0036 |
