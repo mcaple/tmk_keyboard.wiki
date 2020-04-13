@@ -11,9 +11,13 @@ Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't
 
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
 
+
 # Schematic
 ![](https://i.imgur.com/hXHxz8X.png)
 
+
+# Pinout
+![](https://i.imgur.com/QtLjX01.png)
 
 
 # Bootloader
