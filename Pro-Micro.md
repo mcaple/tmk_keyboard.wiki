@@ -1,3 +1,25 @@
+I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve the problem yourself.
+
+That being said, I know that people go with cheaper one and dare to walk into trouble. Go on!
+
+
+### Altenatives
+#### TMK Converters
+You can support this project with getting prebuilt converter from here.
+
+https://geekhack.org/index.php?topic=72052.0
+
+#### Teensy2.0
+This makes your life a lot easier than getting Pro Miro.
+
+https://www.pjrc.com/store/teensy.html
+
+
+5V vs 3.3V
+==========
+Use Pro Micro 5V for keyboard converter.
+
+
 Solder bridge J1
 ================
 **It should be bridged for 5V Pro Micro.**
@@ -47,13 +69,30 @@ Press reset button to enter bootloader mode which remains for only 8 seconds. Th
 https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 
 
-# How to program
+How to program
+==============
 ## Avrdude
 Reset to start bootloader and then run command like below.
 
 `avrdude -patmega32u4 -cavr109 -b57600 -Uflash:w:blahblah.hex -P/dev/ttyACM1`
 
 Change hex file and device file part depeding on your environment.
+
+
+
+Fuse/Lock Bits
+==============
+| Bit | Pro Micro 5V | Pro Micro 3.3V | Leonardo |
+|-----|--------------|----------------|----------|
+|Ext Fuse | CB | FE| CB |
+|Low Fuse | FF | FF| FF |
+|High Fuse| D8 | D8| D8 |
+|Lock | 2F | 2F | 2F |
+|UnLock| 3F | 3F | 3F |
+
+https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/boards.txt#L74
+
+https://github.com/arduino/ArduinoCore-avr/blob/master/boards.txt#L282
 
 
 USB VID/PID
