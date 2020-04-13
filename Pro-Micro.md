@@ -15,6 +15,11 @@ Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't
 # Schematic
 ![](https://i.imgur.com/hXHxz8X.png)
 
+Note that you can't get direct 5V from USB on RAW pin.
+
+RAW pin is used when you need to give external power. You don't need that for keyboards anyway.
+
+
 
 # Pinout
 ![](https://i.imgur.com/QtLjX01.png)
