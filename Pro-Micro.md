@@ -33,7 +33,7 @@ Bootloader
 It seems that some have SparkFun bootloader and others have Arduino one.
 
 ## SparkFun Pro Micro Caterina
-Press reset button twice quick successsion to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool within 8 seconds to program firmware into Pro Micro.
+Press reset button **twice** in quick successsion to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
 
 https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/32U4Note.pdf
 
@@ -41,7 +41,7 @@ https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/32U4Note.pdf
 https://github.com/sparkfun/Arduino_Boards/tree/master/sparkfun/avr/bootloaders/caterina
 
 ## Arduino Leonardo Caterina
-Press reset button to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool within 8 seconds to program firmware into Pro Micro.
+Press reset button to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
 
 ### Source Code
 https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
