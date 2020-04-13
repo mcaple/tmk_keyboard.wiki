@@ -7,7 +7,7 @@ Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at bo
 
 **Use VCC pin to power keyboard**, do not use RAW pin. RAW pin still gives the low voltage even with the solder bridge.
 
-Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. It is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to handle for beginners.
+Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. It is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
 
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
 
