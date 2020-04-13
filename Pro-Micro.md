@@ -30,6 +30,12 @@ https://github.com/sparkfun/Arduino_Boards/tree/master/sparkfun/avr/bootloaders/
 https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 
 
+# How to program
+
+     $ avrdude -patmega32u4 -cavr109 -b57600 -Uflash:w:blahblah.hex -P /dev/ttyACM1
+
+
+
 # USB VID/PID
 
 | Device | VID | PID |
