@@ -5,7 +5,7 @@ Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at bo
 
 **Cheap Pro Micros clones come without the bridge** unfortunately, I believe it is just laziness or ignorance of its manufacturers or vendors. **Make solder bridge on J1 immediately withoug asking questions** if you don't want to check schematics or voltage with mulitimeter yourself.
 
-**Use VCC pin to power keyboard**, do not use RAW pin. RAW pin still gives the low voltage even with the solder bridge.
+**Use VCC pin to power 5V onto keyboard**, do not use RAW pin. RAW pin still gives the low voltage even with the solder bridge.
 
 Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. It is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
 
