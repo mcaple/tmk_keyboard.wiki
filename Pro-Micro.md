@@ -31,9 +31,12 @@ https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 
 
 # How to program
+## Avrdude
+Reset to start bootloader and then run command like below.
 
-     $ avrdude -patmega32u4 -cavr109 -b57600 -Uflash:w:blahblah.hex -P /dev/ttyACM1
+`avrdude -patmega32u4 -cavr109 -b57600 -Uflash:w:blahblah.hex -P/dev/ttyACM1`
 
+Change hex file and device file part depeding on your environment.
 
 
 # USB VID/PID
