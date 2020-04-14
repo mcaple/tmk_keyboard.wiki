@@ -52,7 +52,7 @@ User-defined global registers by means of global register asm and / or -ffixed-n
 
 
 ### Call-Used Registers
-The call-used or call-clobbered general purpose registers (GPRs) are registers that might be destroyed (clobbered) by a function call.
+The call-used or call-clobbered general purpose registers (GPRs) are **registers that might be destroyed (clobbered) by a function call.**
 
 #### R18–R27, R30, R31
 These GPRs are call clobbered. An ordinary function may use them without restoring the contents. Interrupt service routines (ISRs) must save and restore each register they use.
@@ -73,23 +73,25 @@ The zero-register is implicity call-saved (implicit because R1 is a fixed regist
 During compilation the compiler may come up with an arbitrary number of ''pseudo registers'' which will be allocated to ''hard registers'' during register allocation.
 
  * Pseudos that don't get a hard register will be put into a stack slot and loaded / stored as needed.
- *  In order to access stack locations, avr-gcc will set up a 16-bit frame pointer in R29:R28 (Y) because the stack pointer (SP) cannot be used to access stack slots.
- * The stack grows downwards.  Smaller addresses are at the bottom of the drawing at the right.
+ *  In order to access stack locations, avr-gcc will set up a 16-bit **frame pointer in R29:R28 (Y)** because the stack pointer (SP) cannot be used to access stack slots.
+ * The stack grows downwards.  Smaller addresses are at the bottom of the drawing below.
  * Stack pointer and frame pointer are not aligned, i.e. 1-byte aligned.
- * After the function prologue, the frame pointer will point one byte below the stack frame, i.e. Y+1 points to the bottom of the stack frame.
- * Any of "incoming arguments", "saved registers" or "stack slots" in the drawing at the right may be empty.
+ * After the function prologue, **the frame pointer will point one byte below the stack frame**, i.e. Y+1 points to the bottom of the stack frame.
+ * Any of "incoming arguments", "saved registers" or "stack slots" in the drawing below may be empty.
  * Even "return address" may be empty which happens for functions that are tail-called.
 
 Frame Layout after Function Prologue:
-
-
-||
-|-|
-|incoming arguments|
-|return address (2–3 bytes)|
-|saved registers|
-|stack slots, Y+1 points at the bottom|
-
+```
++-------------------------------------+
+|incoming arguments                   |
++-------------------------------------+
+|return address (2–3 bytes)           |
++-------------------------------------+
+|saved registers                      |
++-------------------------------------+
+|stack slots                          |
++-------------------------------------+  Y+1
+```
 
 
 ## Calling Convention
