@@ -69,7 +69,7 @@ The remaining GPRs are call-saved, i.e. a function that uses such a registers mu
 The zero-register is implicity call-saved (implicit because R1 is a fixed register).
 
 
-### Frame Layout
+## Frame Layout
 During compilation the compiler may come up with an arbitrary number of ''pseudo registers'' which will be allocated to ''hard registers'' during register allocation.
 
  * Pseudos that don't get a hard register will be put into a stack slot and loaded / stored as needed.
@@ -80,8 +80,19 @@ During compilation the compiler may come up with an arbitrary number of ''pseudo
  * Any of "incoming arguments", "saved registers" or "stack slots" in the drawing at the right may be empty.
  * Even "return address" may be empty which happens for functions that are tail-called.
 
+Frame Layout after Function Prologue:
 
-### Calling Convention
+
+||
+|-|
+|incoming arguments|
+|return address (2–3 bytes)|
+|saved registers|
+|stack slots, Y+1 points at the bottom|
+
+
+
+## Calling Convention
 
  * An argument is passed either completely in registers or completely in memory.
  * To find the register where a function argument is passed, initialize the register number ''R,,n,,'' with R26 and follow this procedure:
@@ -104,7 +115,7 @@ then
  * The result is returned in R24 (LSB) and R25 (MSB).
 
 
-### Reduced Tiny
+## Reduced Tiny
 On the Reduced Tiny cores (16 GPRs only) several modifications to the ABI above apply:
 
  * Call-saved registers are: R18–R19, R28–R29.
