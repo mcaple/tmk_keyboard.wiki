@@ -1,4 +1,4 @@
-I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve the problem yourself.
+I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve its problems yourself.
 
 That being said, I know that people go with cheaper one and dare to walk into trouble. Go on!
 
@@ -71,6 +71,17 @@ https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 
 How to program
 ==============
+## Start bootloader
+Press reset button twice in quick successsion to enter bootloader mode.
+
+![](https://cdn.sparkfun.com/assets/6/d/3/4/a/523c8e23757b7fbe5f8b4584.png)
+
+I'd recommend **soldering push button between RST and GND pin**.
+Bridging between the pins with tweezers will work but this doesn't give reliable result, in particular when you are in trouble.
+
+Arduino Leonardo Caterina Bootloader requires pressing once, though, press twice anyway if you don't know you Pro Micro has which one.
+
+
 ## Avrdude
 Reset to start bootloader and then run command like below **within 8 seconds**.
 
