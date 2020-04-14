@@ -82,6 +82,9 @@ During compilation the compiler may come up with an arbitrary number of ''pseudo
 
 Frame Layout after Function Prologue:
 ```
+start address/top
+:
+:
 +-------------------------------------+
 |incoming arguments                   |
 +-------------------------------------+
@@ -90,7 +93,10 @@ Frame Layout after Function Prologue:
 |saved registers                      |
 +-------------------------------------+
 |stack slots                          |
-+-------------------------------------+  Y+1
++-------------------------------------+ < Y+1
+:
+:
+last address/bottom
 ```
 
 
