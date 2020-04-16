@@ -103,11 +103,11 @@ last address/bottom
 ## Calling Convention
 
  * An argument is passed either completely in registers or completely in memory.
- * To find the register where a function argument is passed, initialize the register number ''R,,n,,'' with R26 and follow this procedure:
+ * To find the register where a function argument is passed, initialize the register number Rn with R26 and follow this procedure:
   1. If the argument size is an odd number of bytes, round up the size to the next even number.
-  1. Subtract the rounded size from the register number ''R,,n,,''.
-  1. If the new ''R,,n,,'' is at least R8 and the size of the object is non-zero, then the low-byte of the argument is passed in ''R,,n,,''.  Subsequent bytes of the argument are passed in the subsequent registers, i.e. in increasing register numbers.
-  1. If the new register number ''R,,n,,'' is smaller than R8 or the size of the argument is zero, the argument will be passed in memory.
+  1. Subtract the rounded size from the register number Rn.
+  1. If the new Rn is at least R8 and the size of the object is non-zero, then the low-byte of the argument is passed in Rn.  Subsequent bytes of the argument are passed in the subsequent registers, i.e. in increasing register numbers.
+  1. If the new register number Rn is smaller than R8 or the size of the argument is zero, the argument will be passed in memory.
   1. If the current argument is passed in memory, stop the procedure: All subsequent arguments will also be passed in memory.
   1. If there are arguments left, goto 1. and proceed with the next argument.
  * Return values with a size of 1 byte up to and including a size of 8 bytes will be returned in registers.  Return values whose size is outside that range will be returned in memory.
@@ -116,7 +116,9 @@ last address/bottom
  * Arguments of varargs functions are passed on the stack.  This applies even to the named arguments.
 
 For example, suppose a function with the following prototype:
-  {{{int func (char a, long b);}}}
+
+    int func (char a, long b);
+
 then
  * a will be passed in R24.
  * b will be passed in R20, R21, R22 and R23 with the LSB in R20 and the MSB in R23.
@@ -127,7 +129,7 @@ then
 On the Reduced Tiny cores (16 GPRs only) several modifications to the ABI above apply:
 
  * Call-saved registers are: R18–R19, R28–R29.
- * Fixed Registers are R16 ({{{__tmp_reg__}}}) and R17 ({{{__zero_reg__}}}).
+ * Fixed Registers are R16 (`__tmp_reg__`) and R17 (`__zero_reg__`).
  * Registers used to pass arguments to functions and return values from functions are R25...R18 (instead of R25...R8).
 
 There is only limited library support both from libgcc and AVR-LibC, for example there is no float support and no printf support.
