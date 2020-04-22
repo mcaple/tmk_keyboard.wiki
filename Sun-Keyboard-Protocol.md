@@ -1,6 +1,10 @@
 TMK SUN-USB Converter
 =====================
+## Source code
 https://github.com/tmk/tmk_keyboard/tree/master/converter/sun_usb
+
+## Discussion
+https://geekhack.org/index.php?topic=105671.0
 
 
 
