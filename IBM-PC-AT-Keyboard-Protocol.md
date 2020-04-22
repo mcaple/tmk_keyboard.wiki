@@ -130,7 +130,7 @@ unless the system prevents keyboard output. If the keyboard
 response is invalid or has a parity error, the system sends the
 command or data again. However, the two byte commands
 require special handling. If hex F3 (Set Typematic Rate/Delay),
-hex FO (Select Alternate Scan Codes), or hex ED (Set/Reset
+hex F0 (Select Alternate Scan Codes), or hex ED (Set/Reset
 Mode Indicators) have been sent and acknowledged, and the
 value byte has been sent but the response is invalid or has a parity
 error, the system will resend both the command and the value
@@ -146,10 +146,7 @@ http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 
 
 # Keyboard Scan Codes
-The following tables list the key numbers of the three scan code
-sets and their hexadecimal values. The system defaults to scan set
-2, but can be switched to set 1 or set 3 (see "Select Alternate
-Scan Codes (Hex FO)" on page 4-42). 
+The system defaults to scan set 2, but can be switched to set 1 or set 3.
 
 p.200 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
@@ -177,6 +174,52 @@ typematic scan code for a key is the same as the key's make code.
 With this scan code set, each key sends only one scan code, and
 no keys are affected by the state of any other keys.
 
+
+
+# Commands from the System
+The commands may be sent to the keyboard at any time. The keyboard will respond within 20 milliseconds, except when performing the basic assurance test (BAT), or executing a Reset
+command. 
+
+p158(4-7), p.191(4-40) of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+|Command|Hex Value|
+|-|-|
+|Set/Reset Status Indicators*|ED|
+|Echo*|EE|
+|Select Alternate Scan Codes|F0|
+|Read ID|F2|
+|Set Typematic Reate/Delay*|F3|
+|Enable*|F4|
+|Default Disable*|F5|
+|Set Default*|F6|
+|Set All Keys - Typematic|F7|
+|Set All Keys - Make/Break|F8|
+|Set All Keys - Make|F9|
+|Set All Keys - Typematic/Make/Break|FA|
+|Set Key Type - Typematic|FB|
+|Set Key Type - Make/Break|FC|
+|Set Key Type - Make|FD|
+|Resend*|FE|
+|Reset*|FF|
+
+*: 84-key supports only these commands
+
+
+
+# Commands to the System
+p.163(4-12) of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+|Command|Hex Value|
+|-|-|
+|ACK|FA|
+|BAT Completion|AA|
+|Break Code Prefix|F0|
+|BAT Failure|FC|
+|Echo Response|EE|
+|Resend|FE|
+|Keyboard ID|83AB|
+|Key Detection Error|00(scan code set 2 and 3) FF(sacn code set 1)|
+|Overrun|00(scan code set 2 and 3) FF(scan code set 1)|
 
 
 # Keyobard Interface
