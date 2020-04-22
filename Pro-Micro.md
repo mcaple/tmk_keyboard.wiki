@@ -146,9 +146,8 @@ ATTRS{idVendor}=="2341", ATTRS{idProduct}=="8036", ENV{ID_MM_DEVICE_IGNORE}="1",
 
 Troubles
 ========
-## Northgate Omnikey 102 and RT101+ with PS/2 Converter
+# Northgate Omnikey 102 and RT101+ with PS/2 Converter
 With the keyboards [the conveter doesn't work on Pro Micro](https://geekhack.org/index.php?topic=14618.msg2878689#msg2878689) sometimes when plugin. To recover from this requires trying reset and replug several/many times. [Solder bridge on J1 solved](https://geekhack.org/index.php?topic=14618.msg2888239#msg2888239) the issue magically.
 
 [This issue doesn't happen on Teensy](https://geekhack.org/index.php?topic=14618.msg2878689#msg2878689), which gives USB 5V directly through VCC pin.
-
 
