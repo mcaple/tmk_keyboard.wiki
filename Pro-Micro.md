@@ -105,6 +105,22 @@ https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/boards.txt#L
 
 https://github.com/arduino/ArduinoCore-avr/blob/master/boards.txt#L282
 
+## A0-3(PF4-7)
+OCD, JTAG debug is disabled(1) in Fuse High byte. A0-3(PF4-7) pins can be used without care of JTD bit in MCUCSR.
+
+## Bootloader always after reset
+BOOTRST is enabled(0) in Fuse High byte. Note that bootloader always takes control after every reset and power cycle. This configuration is different from Teensy and many of other custom devices.
+
+## Bootloader section is locked
+Bootloader section is protected with Lock bits setting and you cannot wipe or overwrite bootloader unintentionally with normal flash programming using bootloader.
+
+In other words, you can't brick it and you should be able to access bootloader somehow.
+
+To rewrite bootloader section you need extra hardware.
+
+https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader
+
+
 
 USB VID/PID
 ===========
@@ -146,7 +162,7 @@ ATTRS{idVendor}=="2341", ATTRS{idProduct}=="8036", ENV{ID_MM_DEVICE_IGNORE}="1",
 
 Troubles
 ========
-# Northgate Omnikey 102 and RT101+ with PS/2 Converter
+## Northgate Omnikey 102 and RT101+ with PS/2 Converter
 With the keyboards [the conveter doesn't work on Pro Micro](https://geekhack.org/index.php?topic=14618.msg2878689#msg2878689) sometimes when plugin. To recover from this requires trying reset and replug several/many times. [Solder bridge on J1 solved](https://geekhack.org/index.php?topic=14618.msg2888239#msg2888239) the issue magically.
 
 [This issue doesn't happen on Teensy](https://geekhack.org/index.php?topic=14618.msg2878689#msg2878689), which gives USB 5V directly through VCC pin.
