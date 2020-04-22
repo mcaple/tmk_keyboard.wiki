@@ -146,11 +146,13 @@ http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 
 
 # Keyboard Scan Codes
-The system defaults to scan set 2, but can be switched to set 1 or set 3.
+0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 2 and 3 while 0xFF does in scan code set 1. (P.199/4-48)
+The system defaults to scan set 2, but can be switched to set 1 or set 3. (p.200)
 
-p.200 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
-0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 2 and 3 while 0xFF does in scan code set 1.
+
+Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
 
 ## Scan Code Set 1
 In scan code set 1, each key is assigned a base scan code and, in
