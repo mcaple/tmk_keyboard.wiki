@@ -150,6 +150,8 @@ The system defaults to scan set 2, but can be switched to set 1 or set 3.
 
 p.200 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
+0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 1 while 0xFF is used in scan code set 2.
+
 ## Scan Code Set 1
 In scan code set 1, each key is assigned a base scan code and, in
 some cases, extra codes to generate artificial shift states in the
