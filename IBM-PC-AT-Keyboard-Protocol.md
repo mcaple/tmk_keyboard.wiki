@@ -155,28 +155,16 @@ http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
 
 ## Scan Code Set 1
-In scan code set 1, each key is assigned a base scan code and, in
-some cases, extra codes to generate artificial shift states in the
-system. The typematic scan codes are identical to the base scan
-code for each key. 
+
 
 ## Scan Code Set 2
-In scan code set 2, each key is assigned a unique 8-bit make scan
-code, which is sent when the key is pressed. Each key also sends
-a break code when the key is released. The break code consists of
+The break code consists of
 2 bytes, the first of which is the break code prefix, hex F0; the
-second byte is the same as the make scan code for that key. The
-typematic scan code for a key is the same as the key's make code. 
+second byte is the same as the make scan code for that key.
 
 ## Scan Code Set 3
-In scan code set 3, each key is assigned a unique 8-bit make scan
-code, which is sent when the key is pressed. Each key also sends
-a break code when the key is released. The break code consists of
-2 bytes, the first of which is the break-code prefix, hex F0; the
-second byte is the same as the make scan code for that key. The
-typematic scan code for a key is the same as the key's make code.
-With this scan code set, each key sends only one scan code, and
-no keys are affected by the state of any other keys.
+The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
+second byte is the same as the make scan code for that key.
 
 
 
