@@ -403,18 +403,24 @@ Start(0) bit of IBM XT keyboard is seriously time-critical on clock's falling ed
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#note-for-reading-start0
 
 ### USB SOF interrupt
-It takes 3us every 1ms and can prevent signal handling of the start(0) bit. It will be required to disable it on LUFA.
+It takes 3us every 1ms and can prevent signal handling of the start(0) bit. It will be required to disable it on LUFA. SOF interrupt should be disabled by removing USB_Device_EnableSOFEvents() from lufa.c
+
+This commit fixed.
 - https://github.com/tmk/tmk_keyboard/commit/ab16474335a7ef96898ce1c5004f2ba56fe3879e
 
 ### INTERRUPT_CONTROL_ENDPOINT of LUFA
-This feature can block other executions and prevents converter from handling signal.
+This feature can block other executions and prevents converter from handling signal.  Handling LED report of capslock blocks around 500-1000us. This feature should be disabled by commenting out this line in Makefile
+
+    #OPT_DEFS += -DINTERRUPT_CONTROL_ENDPOINT
+
+These commits fixed.
 - https://github.com/tmk/tmk_keyboard/commit/a7ccdc25b1f9b9c35591fa736fe688ca323084f3
 - https://github.com/tmk/tmk_keyboard/commit/fefe1028de9d27cf6e714b4948ff63179f46a296
 
 ### ISR prologue
 Auto-generated ISR prologue is executed before running ISR code. To read data line immediately after clock's falling edge you should keep the prologue small as possible.
 
-You should write ISR codes elaborately and prevent calling function in ISR, or you will have to define naked ISR with assembly.
+You should write ISR codes elaborately and prevent calling function in ISR, or you will have to define ISR as [NAKED](https://www.nongnu.org/avr-libc/user-manual/group__avr__interrupts.html#ga8b4c7e44627db0a60d676213add42d64) with assembly.
 
 
 ## Reference code(ATMega32u4)
