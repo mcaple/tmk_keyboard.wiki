@@ -1,13 +1,14 @@
 # HP-HIL
 https://en.wikipedia.org/wiki/HIL_bus
 
+http://www.hparchive.com/Journals/HPJ-1987-06.pdf
+
+
 # HP-HIL Technical Reference Manual 
 http://bitsavers.informatik.uni-stuttgart.de/pdf/hp/hp-hil/45918A-90001_HP-HIL_Technical_Reference_Manual_Jan86.pdf
 
-# HP-HIL Input Devices
 
-
-# SDL receptacle
+# SDL Receptacle
 two types of SDL receptacles are used in the HP-HIL
 system: II A" and liE" keying configurations.
 To identify the keying of a receptacle, two methods are used. First, the
@@ -108,3 +109,47 @@ microseconds per frame to transmit their response after receiving a command.
 |80 .. EFh||Device-Specific Commands|
 |F0 .. F9h||RESERVED FOR FUTURE USE|
  
+
+# HP-HIL Input Devices
+## HP-HlL Touch Accessory, HP 35723A. A 12-inch user-installable touchscreen bezel which provides touch interaction with
+the host computer. The HP 35723A features a resolution of
+43x57 points maximum.
+
+##  HP-HlL Graphics Tablet, HP4591 1A. An 1 1 x1 1-inch graphics
+tablet with 1200-lines-per-inch resolution.
+
+## HP-HIL Keyboards, HP 46021A and HP 460304. The HP-HtL
+keyboards are generally supplied with the computer for which
+they were designed (e.9., HP TouchScreen ll, Vectra, and HP
+9000 Series 300), These keyboards are available in a wide
+variety of languages.
+
+## HP-HlL Mouse, HP 460604. This mouse simolifies the task of
+positioning the cursor on the screen. lt has 200-counts-perinch resolution and two buttons.
+
+## HP-HIL Rotary Control Knob, HP 460834. This module provides two-axis relative cursor positioning via a rotary knob and
+a toggle key. lt has a resolution of 480 counts per revolution.
+
+## HP-HIL Security lD Module, HP 46084A. The lD Module allows
+users to run secured application software. lt returns an identification number for identifying the computer user and is used
+in application programs to control access to program lunctions, data bases, and networks,
+
+## HP-HlL Control Dial Module, HP 460854. This module has nine
+graphics positioning dials. lt is used in graphics display applications to provide three-axis rotate, translate, scale, and other
+attribute functions. Each dial has a resolution of 480 counts
+oer revolution.
+
+## HP-HlL 32-Button Box, HP 460864
+This box provides 32 userdelinable buttons for menu selection and one user-programmable LED. lt is used in CAD/CAE applications.
+
+## HP-HlL Digitizers, HP460874 and HP46088A
+Thesedigitizers are for use in interactive graphics, graphics entry, and menu
+selection applications. Two active area sizes (A or B) are offered. They each have a resolution of 1000 lines per inch. An optional cursor with crosshair is available,
+
+## HP-HlL Quadrature Port, HP 460944
+This product provides a nine-pin subminiature connector for interfacing quadrature
+signals to HP-HlL. Three keyswitches are supported.
+
+## HP-HlL Bar-Code Reader, HP 929164
+This module provides an alternatlve to the keyboard for data entry applications. lt
+reads UPC/EAN/JAN, interleaved 2-out-o{-5, Codabar (MHI and USD-1), 3-of-9, and extended 3-of-9 codes.
