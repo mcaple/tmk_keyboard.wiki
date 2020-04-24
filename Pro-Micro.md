@@ -137,6 +137,7 @@ USB VID/PID
 ## udev Rules  on Linux
 On **Linux** like ubuntu you will have to place this setting under **/etc/udev/rules.d** to prevent **ModemManager** from doing weirdness with Pro Micro.
 
+**78-arduino.rules**:
 ```
 # SparkFun Pro Micro USB
 # http://wiki.bauwe.nl/Arduino/ProMicro
@@ -167,3 +168,6 @@ With the keyboards [the conveter doesn't work on Pro Micro](https://geekhack.org
 
 [This issue doesn't happen on Teensy](https://geekhack.org/index.php?topic=14618.msg2878689#msg2878689), which gives USB 5V directly through VCC pin.
 
+## Bootloader vanish shortly On Linux
+**ModemManger** may cause if bootloader goes away very shortly and difficult to communicate with.
+Check [udev rules](https://github.com/tmk/tmk_keyboard/wiki/Pro-Micro/_edit#udev-rules--on-linux).
