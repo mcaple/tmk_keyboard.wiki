@@ -135,7 +135,7 @@ USB VID/PID
 | Arduino Leonardo Sketch            | 2341 | 8036 |
 
 ## udev Rules  on Linux
-On Linux like ubuntu you will have to place this setting on /etc/udev/rules.d to prevent ModemManager from doing weirdness with Pro Micro.
+On **Linux** like ubuntu you will have to place this setting under **/etc/udev/rules.d** to prevent **ModemManager** from doing weirdness with Pro Micro.
 
 ```
 # SparkFun Pro Micro USB
