@@ -2,8 +2,10 @@ https://en.wikipedia.org/wiki/HIL_bus
 
 http://bitsavers.informatik.uni-stuttgart.de/pdf/hp/hp-hil/45918A-90001_HP-HIL_Technical_Reference_Manual_Jan86.pdf
 
+# HIL Keyboards
 
-## SDL receptacle
+
+# SDL receptacle
 two types of SDL receptacles are used in the HP-HIL
 system: II A" and liE" keying configurations.
 To identify the keying of a receptacle, two methods are used. First, the
@@ -18,7 +20,7 @@ The HP part numbers for the SOL receptacles are as follows:
     "E" Keying, Black, Female SDL: AMP PIN 5-520791-1 
 
 
-## Interconnection Cable
+# Interconnection Cable
 The pinouts and connections of HP-HIL cables are shown in Figure 2-4. As with
 the receptacles, the plugs are molded in colors to denote keying. Clear plugs
 are "All keyed, and correspond to white receptacles. Smoke colored plugs are IIE"
@@ -29,8 +31,12 @@ keyed and correspond to black receptacles.
 https://en.wikipedia.org/wiki/Shielded_data_link_connector
 
 
-# HIL Keyboards
 
+
+
+
+# Frame
+![](https://i.imgur.com/31v42AM.png)
 
 
 
