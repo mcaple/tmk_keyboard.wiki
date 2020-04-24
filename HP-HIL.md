@@ -56,10 +56,26 @@ address, command, data, parity, and stop) is odd.
 
 ![](https://i.imgur.com/v0wGouB.png)
 
+The SLC can receive a new frame every 153 microseconds and transmit a frame
+every 154 microseconds. This implies a minimum required idle period of 3
+microseconds between receiving frames and a minimum of 4 microseconds between
+sending frames. 
+
+
 
 
 # HIL Commands
 p.4-2
+
+In general, commands are always initiated by the System, although certain
+commands (described later) may be initiated by a device under the proper
+conditions. Unless otherwise noted, all commands will by definition be returned
+to the System (assuming a properly configured Link), preceded by any data
+reported by the addressed devices. Only one command should be pending on the
+Link at anyone time; hence the System should always wait for either the command
+to return or a sufficient period of time so as to indicate that no response is
+forthcoming before the next transmission. HP-HIL devices are allowed up to 500
+microseconds per frame to transmit their response after receiving a command. 
 
 |Opcode|Mnemonic|Description|
 |-|-|-|
