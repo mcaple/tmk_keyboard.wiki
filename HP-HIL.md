@@ -36,7 +36,25 @@ https://en.wikipedia.org/wiki/Shielded_data_link_connector
 
 
 # Frame
+The command bit distinguishes a command from data. The address field indicates
+the destination device in a frame sent by the main processor, or the source
+device in a frame sent by a device. A universal address (000) is used to send a
+single command to all devices. The a-bit data field contains the opcode for a
+command, or a bits of data. 
+
 ![](https://i.imgur.com/31v42AM.png)
+
+HP-HIL communication is a simple asynchronous serial protocol between the main
+processor and the input device. Information travels asynchronously in the Link
+in a fixed format called a "frame." Each frame cons ists of 15 bits of
+information including start, stop, command, parity, address, and data bits.
+Information packets are transmitted around the Link at the rate of 10
+microseconds per bit, or 150 microseconds per frame. The idle state of the Link is a logic "1", with the first bit in a frame (the start bit) at logic "0" and
+the last bit (the stop bit) at logic "1." The parity bit is computed so that
+the total number of logic "1" bits in the 15-bit frame (including start,
+address, command, data, parity, and stop) is odd. 
+
+![](https://i.imgur.com/v0wGouB.png)
 
 
 
