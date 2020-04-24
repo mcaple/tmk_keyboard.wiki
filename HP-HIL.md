@@ -1,8 +1,10 @@
+# HP-HIL
 https://en.wikipedia.org/wiki/HIL_bus
 
+# HP-HIL Technical Reference Manual 
 http://bitsavers.informatik.uni-stuttgart.de/pdf/hp/hp-hil/45918A-90001_HP-HIL_Technical_Reference_Manual_Jan86.pdf
 
-# HIL Keyboards
+# HP-HIL Input Devices
 
 
 # SDL receptacle
