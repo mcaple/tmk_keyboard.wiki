@@ -47,7 +47,6 @@ data stream (Mode 2) sent serially over the 'data' line. A logical
 1 is sent at an active (high) level. The following table shows the
 functions of the bits. 
 
-```
 | Bit | Function                        |
 |-----|---------------------------------|
 | 1   | Start bit (always 0)            |
@@ -61,7 +60,6 @@ functions of the bits.
 | 9   | Data bit 7 (most-significant)   |
 | 10  | Parity bit (odd parity)         |
 | 11  | Stop bit (always 1)             |                                      
-```
 
 The parity bit is either 1 or 0, and the 8 data bits, plus the parity
 bit, always have an odd number of 1 's.
