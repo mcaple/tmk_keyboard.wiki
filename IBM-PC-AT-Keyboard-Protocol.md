@@ -249,6 +249,17 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 2K Ohm on 84-key and 10K on host.
 
 
+# Keyboard ID
+## AB83
+Most of PS/2 Keyboards has this ID.
+
+## AB86
+### Cherry G80-2551 terminal keyboard
+It sends in Code Set 2 by default.
+https://deskthority.net/wiki/Cherry_G80-2551
+https://geekhack.org/index.php?topic=103648.msg2893404#msg2893404
+
+
 # Weirdness
 ## White/Beige label Zenith Z-150
 ### F7, BlueCube
