@@ -92,3 +92,7 @@ https://gist.github.com/tmk/5f2c2fb14fcef03689a21a66f2607ccc
 
 ## Cherry GmbH G83 (RS 6000) Keyboard - G80-3600LYCEU
 https://gist.github.com/tmk/61232069866950aee280623f4901ff84
+
+## NuType F1
+https://pastebin.com/fTWMypTS
+https://geekhack.org/index.php?topic=69169.msg2893824#msg2893824
