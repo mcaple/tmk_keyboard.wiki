@@ -160,6 +160,13 @@ The break code consists of
 2 bytes, the first of which is the break code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
 
+### SKIDATA2-DE(KCX50BK02-DE) by TIPRO
+https://gist.github.com/tmk/22b381c13f9a87b2e314d4caf578ac8d
+
+### Cherry G80-2551
+https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
+
+
 ## Scan Code Set 3
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
