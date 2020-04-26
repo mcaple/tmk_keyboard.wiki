@@ -166,6 +166,28 @@ second byte is the same as the make scan code for that key.
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
 
+### Specific Codes
+|Key|Code|
+|-|-|
+|無変換(Japanese Muhenkan)|85|
+|変換(Japanese Henkan)|86|
+|ひらがな|87|
+|LGUI|8B|
+|RGUI|8C|
+|Application|8D|
+
+Seen on G80-3600 and SKIDATA2-DE in Code Set 3
+
+
+## Select Code Set
+Tested F0 command with some keyboards. IBM 122-key doesn't support F0 commad at all.
+Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
+
+|keyboard|F0 00|F0 01|F0 02|F0 03|
+|-|-|-|-|-|
+|IBM 122-key 6110345|FE|FE|FE|FE|
+|Cherry G80-3600|02|FE|FA|FA|
+|SKIDATA2-DE|02|FA|FA|FA|
 
 
 # Commands from the System
