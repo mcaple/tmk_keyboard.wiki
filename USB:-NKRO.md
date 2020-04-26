@@ -151,3 +151,5 @@ Use Boot keyboard interface until its report is full and NKRO keyboard interface
 Modifiers don't affect on keys of NKRO keyboard interface with some OS such as MacOS?
 
 
+# Resources
+https://www.devever.net/~hl/usbnkro
