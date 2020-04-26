@@ -250,8 +250,18 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 
 # Keyboard ID
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#keyboardid
+
 ## AB83
 Most of PS/2 Keyboards has this ID.
+
+## AB84
+Many short keyboards, like IBM ThinkPads, and Spacesaver keyboards
+
+## AB85
+## NCD N-97
+It speaks in Code Set 3.
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-7.html#NCD97
 
 ## AB86
 ### Cherry G80-2551 terminal keyboard
@@ -259,6 +269,16 @@ It sends in Code Set 2 by default.
 https://deskthority.net/wiki/Cherry_G80-2551
 https://geekhack.org/index.php?topic=103648.msg2893404#msg2893404
 
+## AB90
+### IBM 5576 KEYBOARD-2, part number 94X1110
+This Japanese keyboard can be switched to Code Set 3.
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-8.html#bradford
+
+## BFBF
+## IBM Terminal Keyboards(Code Set 3)
+ID can be configured with DIP swithes or pins.
+http://www.seasip.info/VintagePC/ibm_1390876.html
+http://www.seasip.info/VintagePC/ibm_6110344.html
 
 # Weirdness
 ## White/Beige label Zenith Z-150
