@@ -275,3 +275,16 @@ https://deskthority.net/viewtopic.php?p=353558#p353558
 # Resources
 ## TrackPoint Engineering Specifications for version 3E
 https://web.archive.org/web/20100526161812/http://wwwcssrv.almaden.ibm.com/trackpoint/download.html
+
+## MF2 Keyboard
+The expression MF2 keyboard stands for multi-functional
+keyboard version 2. This type of keyboard was first developed and defined by IBM for use with all types of PC (XT,
+AT, PS/2). In the meantime it has become an industry standard and today nearly all PCs have an MF2 compatible keyboard.
+
+The MF2 keyboard supports 3 different sets of make and
+break codes. Code set 1 is used for XT/PC and PS/2 –30
+compatible computers. Code set 2 is used for AT and all
+other PS/2 models compatible computers and code set 3 is
+used for workstations and terminal emulations on the PC.
+
+http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
