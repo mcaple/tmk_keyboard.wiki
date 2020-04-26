@@ -152,4 +152,5 @@ Modifiers don't affect on keys of NKRO keyboard interface with some OS such as M
 
 
 # Resources
+## Myths about USB NKRO and how USB HID works
 https://www.devever.net/~hl/usbnkro
