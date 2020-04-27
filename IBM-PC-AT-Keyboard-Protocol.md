@@ -317,10 +317,33 @@ This Japanese keyboard can be switched to Code Set 3.
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-8.html#bradford
 
 ## BFBF
-## IBM Terminal Keyboards(Code Set 3)
+### IBM Terminal Keyboards(Code Set 3)
 ID can be configured with DIP swithes or pins.
 http://www.seasip.info/VintagePC/ibm_1390876.html
 http://www.seasip.info/VintagePC/ibm_6110344.html
+
+## BFB0
+### IBM RT Keyboard
+https://deskthority.net/viewtopic.php?p=105422#p105422
+
+It takes long to response commands and its num lock and caps lock LEDs are swapped.
+
+https://deskthority.net/viewtopic.php?p=105161#p105161
+
+There is Technical Reference on bitsavers.org.
+http://bitsavers.org/pdf/ibm/pc/rt/75X0232_RT_PC_Technical_Reference_Volume_1_Jun87.pdf
+
+Command F2 and ED(p.9-5):
+```
+F2 Read ID: Respond with X'BFBO'. 
+ED Set LED indicator: The LED indicators are set according to bits 5, 6, 7 of the
+subsequent byte.
+Bit LED
+5 Num lock
+6 Caps lock
+7 Scroll lock 
+```
+
 
 # Weirdness
 ## White/Beige label Zenith Z-150
