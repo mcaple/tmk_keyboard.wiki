@@ -123,6 +123,10 @@ The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard w
 
 https://geekhack.org/index.php?topic=62168.msg1469995#msg1469995
 
+## Another IBM XT
+https://geekhack.org/index.php?topic=17458.msg350637#msg350637
+
+
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
 
