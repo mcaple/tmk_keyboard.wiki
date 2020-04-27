@@ -292,6 +292,8 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 # Keyboard ID
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#keyboardid
 
+TODO: Confirm how IBM AT 84-key responds to F2 command, FA or FE?. It doesn't support the command and send Keyboard ID according to TechRef.
+
 ## AB83
 Most of PS/2 Keyboards has this ID.
 
