@@ -120,7 +120,8 @@ This shows "Q"(0x10).
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 
-## Another IBM XT
+## Another IBM PC XT
+![](https://i.imgur.com/CPrbphG.png)
 https://geekhack.org/index.php?topic=17458.msg350637#msg350637
 
 
