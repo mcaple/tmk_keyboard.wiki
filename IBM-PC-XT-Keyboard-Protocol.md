@@ -22,7 +22,7 @@ Host can hold data line low to inhibit keyboard from sending data.
 XT keyboard signaling seems to exist two dialects; legitimate **IBM XT with two start bits** and **Clones with one start bit**.
 
 ## 1. IBM XT(two start bits)
-The keyboard places 0 on first falling edge and 1 on second. The first start bit should be ignored or has no effect in XT host interface.
+IBM keyboard places 0 on first falling edge and 1 on second. The first start bit should be ignored or has no effect in XT host interface. Some of clones like Lynk also emulate this signaling.
 
 Let's reffer to first one as pseudo **start(0)** and second as **start(1)** here.
 
@@ -119,9 +119,6 @@ This shows "Q"(0x10).
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
-The latest version(1.12) of Soarer's converter doesn't work with Lynk keyboard while version 1.03 works.(Due to fix for Leading Edge probably?)
-
-https://geekhack.org/index.php?topic=62168.msg1469995#msg1469995
 
 ## Another IBM XT
 https://geekhack.org/index.php?topic=17458.msg350637#msg350637
@@ -520,16 +517,12 @@ Note: In XT protocol data line should be read at falling edge of clock for legit
 - On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://imgur.com/DPI423Eh.jpg
 
 
-### IBM XT
+### IBM XT(Two start bits)
 Soarer's converter have been known to work well with IBM XT keyboards.
 
 The converter sees start bit(1), 8 data bits and pseudo stop bit(always 0) when reading data line in the that way.
 
 The converter can assembly and process one-byete data after first 9 bits are received, and then the stop bit is ignored. The stop bit will be ignored as invalid start bit on next receiving frame, perhaps.
-
-### Clones 
-The converter sees start bit(1), 8 data bits simply and will work with straight clones except for keyboards below.
-
 
 #### Lynk 122-key Terminal
 This keyboard doesn't work with (v1.10-)v1.12 and does with v1.03. 
@@ -541,6 +534,12 @@ The fix at v1.10 for Leading Edge DC-2014 causes this probably. Lynk low part pe
 My guess is that v1.10 fix shortened waiting time for rising edge and the converter doesn't wait enough for Lynx slow clock since then. In the result the converter misses rising edge of (the last) clock of Lynk.
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
+
+
+### Clones(One start bit)
+The converter sees start bit(1), 8 data bits simply and will work with straight clones except for keyboards below.
+
+
 
 #### Microtech Brazilian XT
 This keyboard signaling is unique and very different from other clones but this is still compatible to XT. Reading this at rising edge doesn't work at all clearly and we have to read at falling edge legitimately.
