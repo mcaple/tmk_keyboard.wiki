@@ -203,9 +203,9 @@ Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
 
 |keyboard|F0 00|F0 01|F0 02|F0 03|
 |-|-|-|-|-|
-|IBM 122-key 6110345|FE|FE|FE|FE|
-|Cherry G80-3600|02|FE|FA|FA|
-|SKIDATA2-DE|02|FA|FA|FA|
+|IBM 122-key 6110345|FE FE|FE FE|FE FE|FE FE|
+|Cherry G80-3600|FA FA 02|FA FE|FA FA|FA FA|
+|SKIDATA2-DE|FA FA 02|FA FA|FA FA|FA FA|
 
 
 # Commands from the System
