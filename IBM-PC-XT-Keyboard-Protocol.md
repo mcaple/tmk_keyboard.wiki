@@ -513,6 +513,7 @@ Soarer's converter reads data line at rising edge of clock.
 The converter will have to use ISR at falling edge of clock line to support both AT and XT protocol. For AT signal it reads data line just after the interrupt, while it may wait for rising edge of clock and then read for XT signal.
 
 > Since my software attempts to track both the rising and falling edges of the clock signal,
+
 https://geekhack.org/index.php?topic=17458.msg362823#msg362823
 
 Note: In XT protocol data line should be read at falling edge of clock for legitimate implementation.
