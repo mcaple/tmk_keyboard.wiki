@@ -323,7 +323,7 @@ http://www.seasip.info/VintagePC/ibm_1390876.html
 http://www.seasip.info/VintagePC/ibm_6110344.html
 
 ## BFB0
-### IBM RT Keyboard
+### IBM RT Keyboard(Code Set 3)
 https://deskthority.net/viewtopic.php?p=105422#p105422
 
 It takes long to response commands and its num lock and caps lock LEDs are swapped.
