@@ -197,7 +197,7 @@ second byte is the same as the make scan code for that key.
 Seen on G80-3600 and SKIDATA2-DE in Code Set 3
 
 
-## Select Code Set
+## Select Code Set F0
 Tested F0 command with some keyboards. IBM 122-key doesn't support F0 commad at all.
 Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
 
