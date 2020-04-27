@@ -159,7 +159,8 @@ Note that you have to read this signaling at falling edge legitimately while oth
 
 Soarer's converter doesn't work with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
 
-
+### Monterey
+https://geekhack.org/index.php?topic=17458.msg362823#msg362823
 
 
 
@@ -510,6 +511,9 @@ https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter
 Soarer's converter reads data line at rising edge of clock.
 
 The converter will have to use ISR at falling edge of clock line to support both AT and XT protocol. For AT signal it reads data line just after the interrupt, while it may wait for rising edge of clock and then read for XT signal.
+
+> Since my software attempts to track both the rising and falling edges of the clock signal,
+https://geekhack.org/index.php?topic=17458.msg362823#msg362823
 
 Note: In XT protocol data line should be read at falling edge of clock for legitimate implementation.
 
