@@ -307,10 +307,18 @@ It speaks in Code Set 3.
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-7.html#NCD97
 
 ## AB86
-### Cherry G80-2551 terminal keyboard
+### Cherry G80-2551 126-key terminal keyboard
 It sends in Code Set 2 by default.
+
 https://deskthority.net/wiki/Cherry_G80-2551
+
 https://geekhack.org/index.php?topic=103648.msg2893404#msg2893404
+
+### Other 122-key keyboards
+> Several 122-key keyboards are reported to send ab 86. Here translated and untranslated values coincide. (Reports mention "122-Key Enhanced Keyboard", "standard 122-key keyboard", "122 Key Mainframe Interactive (MFI) Keyboard", "122-Key Host Connected Keyboard".)
+
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#keyboardid
+
 
 ## AB90
 ### IBM 5576 KEYBOARD-2, part number 94X1110
