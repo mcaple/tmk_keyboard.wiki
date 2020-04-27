@@ -207,6 +207,7 @@ Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
 |Cherry G80-3600|FA FA 02|FA FE|FA FA|FA FA|
 |SKIDATA2-DE|FA FA 02|FA FA|FA FA|FA FA|
 
+It seems SKIDATA stores 'Code Set' setting in nonvoliatile memory beyond power cycles until 'FF' reset command is received. Reset command restores to default Code Set 2.
 
 # Commands from the System
 The commands may be sent to the keyboard at any time. The keyboard will respond within 20 milliseconds, except when performing the basic assurance test (BAT), or executing a Reset
