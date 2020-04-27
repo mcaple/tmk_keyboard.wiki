@@ -334,15 +334,19 @@ There is Technical Reference on bitsavers.org.
 http://bitsavers.org/pdf/ibm/pc/rt/75X0232_RT_PC_Technical_Reference_Volume_1_Jun87.pdf
 
 Command F2 and ED(p.9-5):
-```
-F2 Read ID: Respond with X'BFBO'. 
-ED Set LED indicator: The LED indicators are set according to bits 5, 6, 7 of the
-subsequent byte.
-Bit LED
-5 Num lock
-6 Caps lock
-7 Scroll lock 
-```
+
+|Command|Description|
+|-|-|
+|F2 | Read ID: Respond with X'BFBO'. |
+
+|ED |Set LED indicator: The LED indicators are set according to bits 5, 6, 7 of the subsequent byte.|
+
+|Bit|LED|
+|-|-|
+|5 |Num lock|
+|6 |Caps lock|
+|7 |Scroll lock |
+
 
 
 # Weirdness
