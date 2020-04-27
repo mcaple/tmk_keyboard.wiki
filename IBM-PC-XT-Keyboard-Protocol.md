@@ -517,7 +517,7 @@ Note: In XT protocol data line should be read at falling edge of clock for legit
 
 - Since version 1.10 of his firmware Soarer has supported the 'reset pin', which is mapped to PB7. Sorarer's converter outputs 500ms low pulse on PB7 on AVR for hard reset.
 
-- On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://i.imgur.com/DPI423Eh.jpg
+- On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://imgur.com/DPI423Eh.jpg
 
 
 ### IBM XT
