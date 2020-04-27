@@ -135,9 +135,22 @@ error, the system will resend both the command and the value
 byte. 
 
 ## Waveform
+### IBM 1394100 Terminal
+0x15(Q make):
+
+![](https://i.imgur.com/GIvEm57.png)
+
+0xF0:
+
+![](https://i.imgur.com/EIwMDUP.png)
+
+https://geekhack.org/index.php?topic=62168.msg1469247#msg1469247
+
+### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_ps2.png)
 http://www.kbdbabel.org/
 
+### TechRef
 ![](https://i.imgur.com/qXJTNjH.png)
 ![](https://i.imgur.com/Ef8EpIy.png)
 http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
