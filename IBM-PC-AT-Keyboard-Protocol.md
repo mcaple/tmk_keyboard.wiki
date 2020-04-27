@@ -338,7 +338,6 @@ Command F2 and ED(p.9-5):
 |Command|Description|
 |-|-|
 |F2 | Read ID: Respond with X'BFBO'. |
-
 |ED |Set LED indicator: The LED indicators are set according to bits 5, 6, 7 of the subsequent byte.|
 
 |Bit|LED|
