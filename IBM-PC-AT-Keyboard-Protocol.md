@@ -331,7 +331,7 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-7.html#NCD97
 
 ## AB86
 ### Cherry G80-2551 126-key terminal keyboard
-It sends in Code Set 2 by default.
+It sends scan codes in Set 2 by default and can be switched to Set 3.
 
 https://deskthority.net/wiki/Cherry_G80-2551
 
