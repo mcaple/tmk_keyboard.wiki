@@ -101,7 +101,11 @@ v0.99  First public release
 ```
 
 # MEMO
-## force
+## force command
+The force command disables the auto-detection of keyboard type. It is only very rarely needed!
+
+`force {set1|set2|set3|set2ext}`
+
 > Actually, the 'force' command only forces the converter to listen for set 3, it doesn't try to put the keyboard into a set 3 mode. That might be a feature I'll add at some point,
 
 as of August 28, 2012
