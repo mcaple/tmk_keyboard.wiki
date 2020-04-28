@@ -325,9 +325,11 @@ Most of PS/2 Keyboards has this ID.
 Many short keyboards, like IBM ThinkPads, and Spacesaver keyboards
 
 ## AB85
-## NCD N-97
+### NCD N-97
 It speaks in Code Set 3.
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-7.html#NCD97
+### IBM 122-key Model M 1393656
+https://deskthority.net/viewtopic.php?p=308583#p308583
 
 ## AB86
 ### Cherry G80-2551 126-key terminal keyboard
@@ -336,6 +338,11 @@ It sends scan codes in Set 2 by default and can be switched to Set 3.
 https://deskthority.net/wiki/Cherry_G80-2551
 
 https://geekhack.org/index.php?topic=103648.msg2893404#msg2893404
+
+### IBM 1397000 Keyboard
+http://www.seasip.info/VintagePC/ibm_1397000.html
+### The Affirmative 1227T Keyboard
+http://www.seasip.info/Misc/1227T.html
 
 ### Other 122-key keyboards
 > Several 122-key keyboards are reported to send ab 86. Here translated and untranslated values coincide. (Reports mention "122-Key Enhanced Keyboard", "standard 122-key keyboard", "122 Key Mainframe Interactive (MFI) Keyboard", "122-Key Host Connected Keyboard".)
