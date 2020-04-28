@@ -215,6 +215,21 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
 https://geekhack.org/index.php?topic=103648.msg2894921#msg2894921
 
+## Other Scan Codes Set
+### IBM 5576 Keyboard
+The 5576 keyboard supports special code sets.
+
+|Code Set|Description|
+|-|-|
+|1| without Japanese specific key support|
+|2| without Japanese specific key support|
+|3| All keys can be used|
+|81h| Code Set 1 with Japanese specific key support|
+|82h| Code Set 1 with Japanese specific key support|
+|8Ah| IBM 5550 compatible |
+
+
+https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
 
 
 # Commands from the System
