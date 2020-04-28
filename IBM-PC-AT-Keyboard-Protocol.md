@@ -184,7 +184,7 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
 
-### Special Codes of Set 3
+### G80-3600 and SKIDATA2-DE in Code Set 3
 |Key|Code|
 |-|-|
 |無変換(Japanese Muhenkan)|85|
@@ -194,9 +194,7 @@ second byte is the same as the make scan code for that key.
 |RGUI|8C|
 |Application|8D|
 
-Seen on G80-3600 and SKIDATA2-DE in Code Set 3
-
-#### G80-2551
+### G80-2551 in Code Set 3
 Four extra keys around cursors.
 ```
 ,-----------. ,-----------.
@@ -216,17 +214,6 @@ Four extra keys around cursors.
 https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
 
-## Select Code Set F0
-Tested F0 command with some keyboards. IBM 122-key doesn't support F0 commad at all.
-Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
-
-|keyboard|F0 00|F0 01|F0 02|F0 03|
-|-|-|-|-|-|
-|IBM 122-key 6110345|FE FE|FE FE|FE FE|FE FE|
-|Cherry G80-3600|FA FA 02|FA FE|FA FA|FA FA|
-|SKIDATA2-DE|FA FA 02|FA FA|FA FA|FA FA|
-
-It seems SKIDATA stores 'Code Set' setting in nonvoliatile memory beyond power cycles until 'FF' reset command is received. Reset command restores to default Code Set 2.
 
 # Commands from the System
 The commands may be sent to the keyboard at any time. The keyboard will respond within 20 milliseconds, except when performing the basic assurance test (BAT), or executing a Reset
@@ -255,6 +242,18 @@ p158(4-7), p.191(4-40) of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Techn
 |Reset*|FF|
 
 *: 84-key supports only these commands
+
+## Select Alternate Scan Codes(F0)
+Tested F0 command with some keyboards. IBM 122-key doesn't support F0 commad at all.
+Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
+
+|keyboard|F0 00|F0 01|F0 02|F0 03|
+|-|-|-|-|-|
+|IBM 122-key 6110345|FE FE|FE FE|FE FE|FE FE|
+|Cherry G80-3600|FA FA 02|FA FE|FA FA|FA FA|
+|SKIDATA2-DE|FA FA 02|FA FA|FA FA|FA FA|
+
+It seems SKIDATA stores 'Code Set' setting in nonvoliatile memory beyond power cycles until 'FF' reset command is received. Reset command restores to default Code Set 2.
 
 
 
