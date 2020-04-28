@@ -373,9 +373,19 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#keyboardid
 
 
 ## AB90
-### IBM 5576 KEYBOARD-2, part number 94X1110
+### IBM 5576-002 KEYBOARD-2, part number 94X1110
 This Japanese keyboard can be switched to Code Set 3.
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-8.html#bradford
+
+http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
+
+## AB91
+### IBM 5576-003
+http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
+
+## AB92
+### IBM 5576-001
+http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ## BFBF
 ### IBM Terminal Keyboards(Code Set 3)
