@@ -260,6 +260,13 @@ p158(4-7), p.191(4-40) of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Techn
 
 *: 84-key supports only these commands
 
+## Set/Reset Status Indicators(ED)
+|Bit|Indicator|
+|-|-|
+|0|Scroll Lock|
+|1|Num Lock|
+|2|Caps Lock|
+
 ## Select Alternate Scan Codes(F0)
 Tested F0 command with some keyboards. IBM 122-key doesn't support F0 commad at all.
 Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
