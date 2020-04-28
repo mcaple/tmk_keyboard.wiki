@@ -213,6 +213,8 @@ Four extra keys around cursors.
 
 https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
+https://geekhack.org/index.php?topic=103648.msg2894921#msg2894921
+
 
 
 # Commands from the System
