@@ -184,7 +184,7 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
 
-### Specific Codes
+### Special Codes of Set 3
 |Key|Code|
 |-|-|
 |無変換(Japanese Muhenkan)|85|
@@ -195,6 +195,25 @@ second byte is the same as the make scan code for that key.
 |Application|8D|
 
 Seen on G80-3600 and SKIDATA2-DE in Code Set 3
+
+#### G80-2551
+Four extra keys around cursors.
+```
+,-----------. ,-----------.
+|  /|PgU|PgD| | 67| 6E| 6F|
+|-----------| |-----------|
+|End|Ins|Del| | 64| 65| 6D|
+|-----------| |-----------|
+| * |Up | * | |-26| 63|-25|
+|-----------| |-----------|
+|Lef|Hom|Rig| | 61| 62| 6A|
+|-----------| |-----------| 
+| * |Dow| * | |-16| 60|-1E|
+`-----------' `-----------'
+-: 0x80 prefixed(G80-2551 specific)
+```
+
+https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
 
 ## Select Code Set F0
