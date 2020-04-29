@@ -155,6 +155,13 @@ http://www.kbdbabel.org/
 ![](https://i.imgur.com/Ef8EpIy.png)
 http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 
+### Zenith Z-150 beige
+0xAA(BAT OK):
+![](https://i.imgur.com/wjYVM0V.png)
+Note that stop bit is low and this is clearly violation of IBM AT protocol.
+
+https://geekhack.org/index.php?topic=103648.msg2895701#msg2895701
+
 
 # Keyboard Scan Codes
 0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 2 and 3 while 0xFF does in scan code set 1. (P.199/4-48)
@@ -421,12 +428,15 @@ Command F2 and ED(p.9-5):
 
 # Weirdness
 ## White/Beige label Zenith Z-150
-### F7, BlueCube
-I have a beige-label, which is the AT model. It works fine with the linked PS/2 -> USB converter, after a DIN -> PS/2 converter as well of course. I can try to find the DIN -> PS/2 converter online if that matters, it looks very generic.
-The only issue I've run into is that the F7 key only works over PS/2, the USB converter seems to prevent that specific key from being sent (the internal buzzer still beeps when it is pressed, the PC just never recieves the code).
-I have tried a BlueCube and it doesn't work at all, strangely enough.
+This works with Monoprice PS/2 Converter while not with other converts and PC port.
+See wafeform above. Its stop bit is obvious violation of IBM AT protocol.
 
+### Monoprice PS/2 Converter, BlueCube
 http://www.newegg.com/Product/Product.aspx?Item=9SIA8SV3807929
+
+>I have a beige-label, which is the AT model. It works fine with the linked PS/2 -> USB converter, after a DIN -> PS/2 converter as well of course. I can try to find the DIN -> PS/2 converter online if that matters, it looks very generic.
+>The only issue I've run into is that the F7 key only works over PS/2, the USB converter seems to prevent that specific key from being sent (the internal buzzer still beeps when it is pressed, the PC just never recieves the code).
+I have tried a BlueCube and it doesn't work at all, strangely enough.
 
 https://deskthority.net/viewtopic.php?p=293309#p293309
 
