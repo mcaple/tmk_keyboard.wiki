@@ -1,3 +1,6 @@
+# Specification
+https://www.usb.org/documents
+
 # STALL
 > The STALL packet indicates that the endpoint has halted, or a control pipe does not support a certain request.
 
