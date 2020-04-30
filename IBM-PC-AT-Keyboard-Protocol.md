@@ -170,7 +170,7 @@ The system defaults to scan set 2, but can be switched to set 1 or set 3. (p.200
 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
 ## Translation to Set 1 of i8042
-https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#keyboardid
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
 
 ## Translation to HID usages of Microsoft
 Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
