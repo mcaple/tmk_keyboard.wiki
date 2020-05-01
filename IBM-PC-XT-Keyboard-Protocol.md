@@ -319,7 +319,7 @@ print, and so on, and then resuming the operation. The "unpause"
 key is thrown away. Pause is handled internal to the keyboard
 routine.
 ### Print Screen
-The combination of **the Shift and PrtSc (key 55 *) keys** will result
+The combination of **the Shift and PrtSc (key 55 * ) keys** will result
 in an interrupt invoking the print screen routine. This routine
 works in the alphanumeric or graphics mode, with unrecognizable
 characters printing as blanks.
