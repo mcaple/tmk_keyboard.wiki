@@ -300,8 +300,28 @@ This is misslabeled PB3 on schematic of TechRef '84. It seems that PB2 signal is
 In p.45(1-26) of this reference PB2 is called as 'Spare'.
 http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
-
-
+## Scan Code Special Handling
+### System Reset
+The combination of the **Alt, Ctrl, and Del** keys will result in the
+keyboard routine initiating the equivalent of a "system reset" or
+"reboot." System reset is handled internal to the keyboard. 
+### Break
+The combination of the **Ctrl and Break keys** will result in the
+keyboard routine signaling interrupt hex lA. Also, the extended
+characters CAL = hex 00, AH = hex 00) will be returned. 
+### Pause
+The combination of **the Ctrl and Num Lock keys** will cause the
+keyboard interrupt routine to loop, waiting for any key except the
+Num Lock key to be pressed. This provides a system- or
+application-transparent method of temporarily suspending list,
+print, and so on, and then resuming the operation. The "unpause"
+key is thrown away. Pause is handled internal to the keyboard
+routine.
+### Print Screen
+The combination of **the Shift and PrtSc (key 55) keys** will result
+in an interrupt invoking the print screen routine. This routine
+works in the alphanumeric or graphics mode, with unrecognizable
+characters printing as blanks.
 
 
 
