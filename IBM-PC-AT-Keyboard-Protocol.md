@@ -168,7 +168,7 @@ https://geekhack.org/index.php?topic=103648.msg2895701#msg2895701
 
 https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf
 
-https://web.archive.org/web/20090204033444/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
+http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
 
 0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 2 and 3 while 0xFF does in scan code set 1. (P.199/4-48)
 The system defaults to scan set 2, but can be switched to set 1 or set 3. (p.200)
