@@ -176,7 +176,7 @@ The system defaults to scan set 2, but can be switched to set 1 or set 3. (p.200
 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
 ## Translation to Set 1 of i8042
-
+```
 |SC|00|01|02|03|04|05|06|07|08|09|0a|0b|0c|0d|0e|0f|
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |00|ff|43|41|3f|3d|3b|3c|58|64|44|42|40|3e|0f|29|59|
@@ -195,7 +195,7 @@ http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 |d0|d0|d1|d2|d3|d4|d5|d6|d7|d8|d9|da|db|dc|dd|de|df|
 |e0|e0|e1|e2|e3|e4|e5|e6|e7|e8|e9|ea|eb|ec|ed|ee|ef|
 |f0|--|f1|f2|f3|f4|f5|f6|f7|f8|f9|fa|fb|fc|fd|fe|ff|
-
+```
 
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
 
