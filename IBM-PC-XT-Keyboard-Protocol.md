@@ -301,6 +301,7 @@ In p.45(1-26) of this reference PB2 is called as 'Spare'.
 http://bitsavers.org/pdf/ibm/pc/xt/6361459_PC_XT_Technical_Reference_Apr84.pdf
 
 ## Scan Code Special Handling
+P.2-16 of TechRef'83
 ### System Reset
 The combination of the **Alt, Ctrl, and Del** keys will result in the
 keyboard routine initiating the equivalent of a "system reset" or
