@@ -474,12 +474,28 @@ https://deskthority.net/viewtopic.php?p=293309#p293309
 https://deskthority.net/viewtopic.php?p=297627#p297627
 
 ### Doesn't work even with PS/2 port on PC
-I tried using a very generic at to ps2 adapter then a blue cube and didn't have any luck. The keyboard lights up the first time you plug it in.
-
+> I tried using a very generic at to ps2 adapter then a blue cube and didn't have any luck. The keyboard lights up the first time you plug it in.
 Edit: I was messing with the adapters and if I go from at to ps2 into my ps2 port the keyboard works during post.
 Edit 2: It only works for a few moments during post. Eventually it stops beeping.
 
 https://deskthority.net/viewtopic.php?p=353558#p353558
+
+### Some computers work but others not
+> It had perfect function on my:
+> HP 8200/8300
+> Compaq SR1920nx (yeah, that's an oldie, my first desktop computer)
+It had partial function by mashing the caps lock key many times on an old Dell XPS 630, in Linux Mint ... maybe 17 or so. The same trick didn't work in Windows 10.
+It didn't work at all on any other computer I tried.
+
+https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
+
+### Set Indicator command
+It seems to accept 'ED' command from computer, LEDs are not controlled internally by the keyboard. But TMK converter fails to send commands.
+
+> The lock keys of a separate keyboard do indeed turn on the corresponding indicator LED of the Zenith when connected to the HP.
+
+https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
+
 
 
 # Resources
