@@ -307,7 +307,7 @@ The combination of the **Alt, Ctrl, and Del** keys will result in the
 keyboard routine initiating the equivalent of a "system reset" or
 "reboot." System reset is handled internal to the keyboard. 
 ### Break
-The combination of the **Ctrl and Break keys** will result in the
+The combination of the **Ctrl and Break(Scroll Lock) keys** will result in the
 keyboard routine signaling interrupt hex lA. Also, the extended
 characters CAL = hex 00, AH = hex 00) will be returned. 
 ### Pause
@@ -319,7 +319,7 @@ print, and so on, and then resuming the operation. The "unpause"
 key is thrown away. Pause is handled internal to the keyboard
 routine.
 ### Print Screen
-The combination of **the Shift and PrtSc (key 55) keys** will result
+The combination of **the Shift and PrtSc (key 55 *) keys** will result
 in an interrupt invoking the print screen routine. This routine
 works in the alphanumeric or graphics mode, with unrecognizable
 characters printing as blanks.
