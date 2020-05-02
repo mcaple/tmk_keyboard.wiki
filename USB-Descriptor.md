@@ -96,3 +96,7 @@ https://gist.github.com/tmk/61232069866950aee280623f4901ff84
 ## NuType F1
 https://pastebin.com/fTWMypTS
 https://geekhack.org/index.php?topic=69169.msg2893824#msg2893824
+
+## Rosewill RK-9200BR
+https://geekhack.org/index.php?topic=69169.msg2897536#msg2897536
+https://gist.github.com/tmk/8ee0644a352d8eea3e0f0d584867ddaf
