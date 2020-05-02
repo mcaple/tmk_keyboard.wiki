@@ -226,6 +226,8 @@ http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
 https://www.seasip.info/VintagePC/ibm_6110344.html
 
 ### G80-3600 and SKIDATA2-DE in Code Set 3
+Japanese specific keys and extra keys of modern PC keyboard
+
 |Key|Code|
 |-|-|
 |無変換(Japanese Muhenkan)|85|
