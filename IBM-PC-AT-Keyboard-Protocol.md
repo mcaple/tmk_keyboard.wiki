@@ -221,6 +221,10 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
 
+http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
+
+https://www.seasip.info/VintagePC/ibm_6110344.html
+
 ### G80-3600 and SKIDATA2-DE in Code Set 3
 |Key|Code|
 |-|-|
