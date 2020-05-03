@@ -197,6 +197,8 @@ http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 |f0|--|f1|f2|f3|f4|f5|f6|f7|f8|f9|fa|fb|fc|fd|fe|ff|
 ```
 
+Note that 0x7F and 0x84 are translated into 0x54(F7), 0x02 and 0x83 into 0x41(Print Screen) as well. All other codes are mapped one to one.
+
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
 
 ## Translation to HID usages of Microsoft
