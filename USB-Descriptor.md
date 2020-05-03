@@ -100,3 +100,6 @@ https://geekhack.org/index.php?topic=69169.msg2893824#msg2893824
 ## Rosewill RK-9200BR
 https://geekhack.org/index.php?topic=69169.msg2897536#msg2897536
 https://gist.github.com/tmk/8ee0644a352d8eea3e0f0d584867ddaf
+
+## EzKEY Corp. USB to PS2 Adaptor v1.09
+https://gist.github.com/tmk/54342906216b07097582965fa653324f
