@@ -590,3 +590,8 @@ Its clock pulse is fast like Leading Edge DC-2014 but it doesn't seem to matter 
 On the first clock data line changes earlier after rising edge as compared to other keyboards. This causes the converter to miss start bit, perhaps.
 
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#zenith-z-150-xtblack-label
+
+##### There are users who reported Soarer's converter worked with the keyboard.
+https://deskthority.net/viewtopic.php?p=458709#p458709
+
+https://deskthority.net/viewtopic.php?p=458218#p458218
