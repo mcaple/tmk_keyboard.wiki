@@ -13,14 +13,13 @@ https://www.sparkfun.com/products/12640
 
 
 
-
-
 # CAVEAT
-I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve its problems yourself.
+I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve problems yourself.
 
 You will have various troubles on power line, reset to bootloader and flashing when you are careless or sloppy.
 
 That being said, I know that people go with cheaper one and dare to walk into trouble. Go on!
+
 
 
 # Altenatives
