@@ -20,15 +20,13 @@ You will have various troubles on power line, reset to bootloader and flashing w
 
 That being said, I know that people go with cheaper one and dare to walk into trouble. Go on!
 
-
-
-# Altenatives
-## TMK Converters
+## Alternatives to Pro Micro
+### TMK Converters
 You can support this project with getting prebuilt converter from here.
 
 https://geekhack.org/index.php?topic=72052.0
 
-## Teensy2.0
+### Teensy2.0
 This makes your life a lot easier than getting Pro Miro.
 
 https://www.pjrc.com/store/teensy.html
@@ -125,34 +123,6 @@ Change hex file and device file part depeding on your environment.
 
 
 
-Fuse/Lock Bits
-==============
-| Bit | Pro Micro 5V | Pro Micro 3.3V | Leonardo |
-|-----|--------------|----------------|----------|
-|Ext Fuse | CB | FE| CB |
-|Low Fuse | FF | FF| FF |
-|High Fuse| D8 | D8| D8 |
-|Lock | 2F | 2F | 2F |
-|UnLock| 3F | 3F | 3F |
-
-https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/boards.txt#L74
-
-https://github.com/arduino/ArduinoCore-avr/blob/master/boards.txt#L282
-
-## A0-3(PF4-7)
-OCD, JTAG debug is disabled(1) in Fuse High byte. A0-3(PF4-7) pins can be used without care of JTD bit in MCUCSR.
-
-## Bootloader always after reset
-BOOTRST is enabled(0) in Fuse High byte. Note that bootloader always takes control after every reset and power cycle. This configuration is different from Teensy and many of other custom devices.
-
-## Bootloader section is locked
-Bootloader section is protected with Lock bits setting and you cannot wipe or overwrite bootloader unintentionally with normal flash programming using bootloader.
-
-In other words, you can't brick it and you should be able to access bootloader somehow.
-
-To rewrite bootloader section you need extra hardware.
-
-https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader
 
 
 
@@ -209,3 +179,37 @@ With the keyboards [the conveter doesn't work on Pro Micro](https://geekhack.org
 ## Bootloader vanish shortly On Linux
 **ModemManger** may cause if bootloader goes away very shortly and difficult to communicate with.
 Check [udev rules](https://github.com/tmk/tmk_keyboard/wiki/Pro-Micro#udev-rules--on-linux).
+
+
+
+
+
+Technical resources
+===================
+## Fuse/Lock Bits setting
+| Bit | Pro Micro 5V | Pro Micro 3.3V | Leonardo |
+|-----|--------------|----------------|----------|
+|Ext Fuse | CB | FE| CB |
+|Low Fuse | FF | FF| FF |
+|High Fuse| D8 | D8| D8 |
+|Lock | 2F | 2F | 2F |
+|UnLock| 3F | 3F | 3F |
+
+https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/boards.txt#L74
+
+https://github.com/arduino/ArduinoCore-avr/blob/master/boards.txt#L282
+
+### A0-3(PF4-7)
+OCD, JTAG debug is disabled(1) in Fuse High byte. A0-3(PF4-7) pins can be used without care of JTD bit in MCUCSR.
+
+### Bootloader always runs after reset
+BOOTRST is enabled(0) in Fuse High byte. Note that bootloader always takes control after every reset and power cycle. This configuration is different from Teensy and many of other custom devices.
+
+### Bootloader section is locked
+Bootloader section is protected with Lock bits setting and you cannot wipe or overwrite bootloader unintentionally with normal flash programming using bootloader.
+
+In other words, you can't brick it and you should be able to access bootloader somehow.
+
+To rewrite bootloader section you need extra hardware.
+
+https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader
