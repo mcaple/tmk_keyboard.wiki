@@ -40,15 +40,12 @@ Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't
 Voltage regulator
 =================
 Pro Micro has unknown LDO voltage regulator on its PCB.
-As for 5V version the regulator is used for external power input(6V-12V) from RAW pin, not for USB power line(bus power application).
 
-As shown in its schematic the regulator is given power from USB line through protection diode D2(and resttable fuse F1) and gets only around 4.6V due to it forward voltage drop. The 4.6V is obviously not enough to get 5V from the regulator.
+**As for 5V version** the regulator is used for external power input(6V-12V) from RAW pin, not for USB power line(bus power application) by design. As shown in its schematic the regulator is given power from USB line through protection diode D2(and resttable fuse F1) and gets only around 4.6V due to it forward voltage drop. The 4.6V is obviously not enough to get 5V from the regulator.
 
-You have to make solder bridge on J1 and get power from VCC(not RAW) unless you have external power supply.
+The 4.6V is still enough for ATmega32u4 itself but some of keyboards that require proper voltage may not work with random problems. You have to make solder bridge on J1 and get power from VCC(not RAW) unless you have external power supply. You have to leave J1 open when you use external power, perhaps? (not confirmed)
 
-Without J1 solder bridge you will get only 4.6V on both RAW and VCC pin, the voltage is still enough for ATmega32u4 itself but some of keyboards that need proper voltage may not work with random problems.
-
-You have to leave J1 open when you need to use external power, perhaps? (not confirmed)
+**As for 3.3V version** keep J1 open on the other hand.
 
 
 Schematic
