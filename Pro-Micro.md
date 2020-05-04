@@ -17,7 +17,7 @@ https://www.pjrc.com/store/teensy.html
 
 5V vs 3.3V
 ==========
-Get Pro Micro 5V for keyboard converter. There is no reason for you to select 3.3V one in most cases.
+Get Pro Micro 5V for keyboard converter in particular. There is no reason for you to select 3.3V one in most cases.
 
 
 J1 Solder bridge
