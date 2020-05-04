@@ -41,3 +41,15 @@ feature, which can be set or cleared by the host. Chapter 9 details how to treat
 feature on a control pipe. A well-designed device will associate all of its functions and Halt features with
 non-control endpoints. The control pipes should be reserved for servicing USB requests.
 
+
+
+# Device Qualifier Descriptor
+> A high-speed capable device that has different device information for full-speed and high-speed must have a Device Qualifier Descriptor (USB_DEVICE_QUALIFIER_DESCRIPTOR). For example, if the device is currently operating at full-speed, the Device Qualifier returns information about how it would operate at high-speed and vice-versa.
+
+https://www.keil.com/pack/doc/mw/USB/html/_u_s_b__device__qualifier__descriptor.html
+
+> "If the device is attached to a USB 1.1 hub, is operating at Full-Speed, and its USB
+Device Descriptor bcdUSB field is greater than or equal to 0x200, the hub driver will issue a GET_DESCRIPTOR for descriptor type DEVICE_QUALIFIER (6). 
+The successful completion of the request indicates the device can support USB 2.0 high-speed operation."
+
+https://www.microchip.com/forums/m688392.aspx
