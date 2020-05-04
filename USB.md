@@ -4,6 +4,13 @@ https://www.usb.org/documents
 # Wireshark USB capture
 https://wiki.wireshark.org/CaptureSetup/USB
 
+    sudo modprobe usbmon
+    sudo setfacl -m u:$USER:r /dev/usbmon*
+
+## usbmon
+https://www.kernel.org/doc/Documentation/usb/usbmon.txt
+
+
 # STALL
 > The STALL packet indicates that the endpoint has halted, or a control pipe does not support a certain request.
 
