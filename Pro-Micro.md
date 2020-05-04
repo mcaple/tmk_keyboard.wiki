@@ -103,6 +103,7 @@ Reset to start bootloader and then run command like below **within 8 seconds**.
 
 Change hex file and device file part depeding on your environment.
 
+https://www.nongnu.org/avrdude/
 
 
 
