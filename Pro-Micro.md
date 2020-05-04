@@ -79,36 +79,21 @@ The 4.6V is still enough for ATmega32u4 itself but some of keyboards that requir
 
 
 
-Bootloader
-==========
-It seems that some have SparkFun bootloader and others have Arduino one.
-
-## SparkFun Pro Micro Caterina
-Press reset button **twice** in quick successsion to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
-
-https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/32U4Note.pdf
-
-### Source Code
-https://github.com/sparkfun/Arduino_Boards/tree/master/sparkfun/avr/bootloaders/caterina
-
-## Arduino Leonardo Caterina
-Press reset button to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
-
-### Source Code
-https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
 
 
 How to program
 ==============
 ## Start bootloader
-Press reset button twice in quick successsion to enter bootloader mode.
-
-![](https://cdn.sparkfun.com/assets/6/d/3/4/a/523c8e23757b7fbe5f8b4584.png)
+Press reset button **twice** in quick successsion to enter bootloader mode.
 
 I'd recommend **soldering push button between RST and GND pin**.
 Bridging between the pins with tweezers will work but this doesn't give reliable result, in particular when you are in trouble.
 
-Arduino Leonardo Caterina Bootloader requires pressing once, though, press twice anyway if you don't know you Pro Micro has which one.
+
+![](https://cdn.sparkfun.com/assets/6/d/3/4/a/523c8e23757b7fbe5f8b4584.png)
+https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/32U4Note.pdf
+
+Some Pro Micros require pressing only once, though, press twice anyway if you don't know you Pro Micro has which one.
 
 
 ## Avrdude
@@ -117,8 +102,6 @@ Reset to start bootloader and then run command like below **within 8 seconds**.
 `avrdude -patmega32u4 -cavr109 -b57600 -Uflash:w:blahblah.hex -P/dev/ttyACM1`
 
 Change hex file and device file part depeding on your environment.
-
-
 
 
 
@@ -183,6 +166,21 @@ Check [udev rules](https://github.com/tmk/tmk_keyboard/wiki/Pro-Micro#udev-rules
 
 Technical resources
 ===================
+## Bootloader
+It seems that some have SparkFun bootloader and others have Arduino one.
+
+### SparkFun Pro Micro Caterina
+Press reset button **twice** in quick successsion to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
+#### Source Code
+https://github.com/sparkfun/Arduino_Boards/tree/master/sparkfun/avr/bootloaders/caterina
+
+### Arduino Leonardo Caterina
+Press reset button to enter bootloader mode which remains for only 8 seconds. Then you have to start flash tool **within 8 seconds** to program firmware into Pro Micro.
+#### Source Code
+https://github.com/arduino/ArduinoCore-avr/tree/master/bootloaders/caterina
+
+
+
 ## Fuse/Lock Bits setting
 | Bit | Pro Micro 5V | Pro Micro 3.3V | Leonardo |
 |-----|--------------|----------------|----------|
