@@ -1,19 +1,35 @@
-I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve its problems yourself.
+# Sparkfun Pro Micro
+I believe that Pro Micro was designed originally by Sparkfun to be used with Arduino sketches and Arduino IDE, and it have been copied the design and manufactured cheapy clones by small unknown verdors.
 
-I believe that Pro Micro was designed originally by Sparkfun to be used with Arduino sketches and Arduino IDE and have been copied the design and manufactured cheapy clones by small unknown verdors.
+Sparkfun is really reliable and have made great contribution to hobby electroincs community. Kudos to them!
+
+They have good documentation for troubleshooting.
+
+https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/all#troubleshooting-and-faq
+
+You can support by getting Pro Micro from Sparkfun instead of clone manufacturers.
+
+https://www.sparkfun.com/products/12640
+
+
+
+
+
+# CAVEAT
+I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve its problems yourself.
 
 You will have various troubles on power line, reset to bootloader and flashing when you are careless or sloppy.
 
 That being said, I know that people go with cheaper one and dare to walk into trouble. Go on!
 
 
-### Altenatives
-#### TMK Converters
+# Altenatives
+## TMK Converters
 You can support this project with getting prebuilt converter from here.
 
 https://geekhack.org/index.php?topic=72052.0
 
-#### Teensy2.0
+## Teensy2.0
 This makes your life a lot easier than getting Pro Miro.
 
 https://www.pjrc.com/store/teensy.html
