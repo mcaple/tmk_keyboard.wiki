@@ -188,4 +188,4 @@ With the keyboards [the conveter doesn't work on Pro Micro](https://geekhack.org
 
 ## Bootloader vanish shortly On Linux
 **ModemManger** may cause if bootloader goes away very shortly and difficult to communicate with.
-Check [udev rules](https://github.com/tmk/tmk_keyboard/wiki/Pro-Micro/_edit#udev-rules--on-linux).
+Check [udev rules](https://github.com/tmk/tmk_keyboard/wiki/Pro-Micro#udev-rules--on-linux).
