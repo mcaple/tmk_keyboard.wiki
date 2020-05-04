@@ -1,5 +1,9 @@
 I'm **never** willing to recommend you to use Pro Micro unless you are already familiar to it and have skill to solve its problems yourself.
 
+I believe that Pro Micro was designed originally by Sparkfun to be used with Arduino sketches and Arduino IDE and have been copied the design and manufactured cheapy clones by small unknown verdors.
+
+You will have various troubles on power line, reset to bootloader and flashing when you are careless or sloppy.
+
 That being said, I know that people go with cheaper one and dare to walk into trouble. Go on!
 
 
@@ -32,7 +36,7 @@ Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at bo
 
 **Use VCC pin to power 5V onto keyboard**, do not use RAW pin. RAW pin still gives the low voltage even with the solder bridge.
 
-Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. It is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
+Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. This is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
 
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
 
