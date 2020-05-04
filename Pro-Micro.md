@@ -17,7 +17,9 @@ https://www.pjrc.com/store/teensy.html
 
 5V vs 3.3V
 ==========
-Get Pro Micro 5V for keyboard converter in particular. There is no reason for you to select 3.3V one in most cases.
+**Get Pro Micro 5V.**
+
+There is no reason for you to select 3.3V one in most cases, for keyboard converter in particular.
 
 
 J1 Solder bridge
@@ -33,6 +35,20 @@ Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at bo
 Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. It is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
 
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
+
+
+Voltage regulator
+=================
+Pro Micro has unknown LDO voltage regulator on its PCB.
+As for 5V version the regulator is used for external power input(6V-12V) from RAW pin, not for USB power line(bus power application).
+
+As shown in its schematic the regulator is given power from USB line through protection diode D2(and resttable fuse F1) and gets only around 4.6V due to it forward voltage drop. The 4.6V is obviously not enough to get 5V from the regulator.
+
+You have to make solder bridge on J1 and get power from VCC(not RAW) unless you have external power supply.
+
+Without J1 solder bridge you will get only 4.6V on both RAW and VCC pin, the voltage is still enough for ATmega32u4 itself but some of keyboards that need proper voltage may not work with random problems.
+
+You have to leave J1 open when you need to use external power, perhaps? (not confirmed)
 
 
 Schematic
