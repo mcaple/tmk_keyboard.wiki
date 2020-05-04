@@ -54,8 +54,21 @@ Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
 
 
-Voltage regulator
-=================
+
+Pinout
+======
+![](https://i.imgur.com/QtLjX01.png)
+
+Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as **3, 2 and 10** respectively.
+
+
+
+Schematic
+=========
+![](https://i.imgur.com/hXHxz8X.png)
+
+
+## Voltage regulator
 Pro Micro has unknown LDO voltage regulator on its PCB.
 
 **As for 5V version** the regulator is used for external power input(6V-12V) from RAW pin, not for USB power line(bus power application) by design. As shown in its schematic the regulator is given power from USB line through protection diode D2(and resttable fuse F1) and gets only around 4.6V due to it forward voltage drop. The 4.6V is obviously not enough to get 5V from the regulator.
@@ -64,22 +77,6 @@ The 4.6V is still enough for ATmega32u4 itself but some of keyboards that requir
 
 **As for 3.3V version** keep J1 open on the other hand.
 
-
-Schematic
-=========
-![](https://i.imgur.com/hXHxz8X.png)
-
-Note that you can't get direct 5V from USB on RAW pin.
-
-RAW pin is used when you need to give external power. You don't need that for keyboards anyway.
-
-
-
-Pinout
-======
-![](https://i.imgur.com/QtLjX01.png)
-
-Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as **3, 2 and 10** respectively.
 
 
 Bootloader
