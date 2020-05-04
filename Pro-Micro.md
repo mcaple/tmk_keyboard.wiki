@@ -59,7 +59,7 @@ Pinout
 ======
 ![](https://i.imgur.com/QtLjX01.png)
 
-Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as **3, 2 and 10** respectively.
+Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as **3, 2 and 10** respectively. Use **VCC** pin to power 5V onto keyboard, **do not use RAW pin**.
 
 
 
