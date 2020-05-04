@@ -522,3 +522,12 @@ other PS/2 models compatible computers and code set 3 is
 used for workstations and terminal emulations on the PC.
 
 http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
+
+
+# Soarer's Converter
+## Zenith Z-150 AT(beige label)
+It fails to receive with R08(stop bit error).
+https://geekhack.org/index.php?topic=103648.msg2898418#msg2898418
+
+The keybaord is not compliant to AT protocol due to its stop bit(0).
+https://geekhack.org/index.php?topic=103648.msg2895781#msg2895781
