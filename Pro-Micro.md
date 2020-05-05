@@ -38,6 +38,8 @@ https://www.pjrc.com/store/teensy.html
 
 There is no reason for you to select 3.3V one in most cases, for keyboard converter in particular.
 
+Note that 5V version has 16MHz cyrstal while 3.3V has 8MHz.
+
 
 J1 Solder bridge
 ================
