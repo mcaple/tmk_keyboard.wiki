@@ -31,6 +31,12 @@ This makes your life a lot easier than getting Pro Miro.
 
 https://www.pjrc.com/store/teensy.html
 
+### Arduino Leonardo
+If you have a plan to play with any Arduino project this is a better choice.
+Pro Micro is software compatible with this genuine Arduino board.
+
+https://www.arduino.cc/en/Main/Arduino_BoardLeonardo
+
 
 5V vs 3.3V
 ==========
