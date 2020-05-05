@@ -43,11 +43,11 @@ J1 Solder bridge
 ================
 **It should be bridged for 5V Pro Micro.**
 
-Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at both VCC and RAW pin in my test. This is due to forward voltage drop of protection diode D2 in schematic below. The low voltage may cause something wrong with old power hog keyboard.
+Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at both VCC and RAW pin. This is due to forward voltage drop of protection diode D2 in schematic below. The low voltage may cause something wrong with old power hog keyboard.
 
 **Cheap Pro Micro clones come without the bridge** unfortunately, I believe it is just laziness or ignorance of its manufacturers or vendors. **Make solder bridge on J1 immediately withoug asking questions** if you don't want to check schematics or voltage with mulitimeter yourself.
 
-**Use VCC pin to power 5V onto keyboard**, do not use RAW pin. RAW pin still gives the low voltage even with the solder bridge.
+**Use VCC pin to power 5V onto keyboard**, instead of RAW pin. (RAW pin may give the low voltage even with the solder bridge, but it depends on regulator spec perhaps. Various unknown regulators are used on Pro Micro.)
 
 Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. This is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
 
@@ -59,7 +59,7 @@ Pinout
 ======
 ![](https://i.imgur.com/QtLjX01.png)
 
-Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as **3, 2 and 10** respectively. Use **VCC** pin to power 5V onto keyboard, **do not use RAW pin**.
+Note that ATmega32u4 pinout **PD0, PD1 and PB6** are maked on Pro Micro PCB as **3, 2 and 10** respectively. Use **VCC** pin to power 5V onto keyboard, **instead of RAW pin**.
 
 
 
@@ -73,7 +73,7 @@ Pro Micro has unknown LDO voltage regulator on its PCB.
 
 **As for 5V version** the regulator is used for external power input(6V-12V) from RAW pin, not for USB power line(bus power application) by design. As shown in its schematic the regulator is given power from USB line through protection diode D2(and resttable fuse F1) and gets only around 4.6V due to it forward voltage drop. The 4.6V is obviously not enough to get 5V from the regulator.
 
-The 4.6V is still enough for ATmega32u4 itself but some of keyboards that require proper voltage may not work with random problems. You have to make solder bridge on J1 and get power from VCC(not RAW) unless you have external power supply. You have to leave J1 open when you use external power, perhaps? (not confirmed)
+The 4.6V is still enough for ATmega32u4 itself but some of keyboards that require proper voltage may not work with random problems. You have to make solder bridge on J1 and get power from VCC(instead of RAW) pin unless you have external power supply. You have to leave J1 open when you use external power, perhaps? (not confirmed)
 
 **As for 3.3V version** keep J1 open on the other hand.
 
