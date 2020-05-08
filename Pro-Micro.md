@@ -62,6 +62,25 @@ Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't
 ![](https://cdn.sparkfun.com//assets/parts/9/3/2/6/12640-02a.jpg)
 
 
+## Voltage measurement in my setup
+
+Without J1 solder bridge
+|Keyboard|VCC|RAW|
+|-|-|-|
+|No|4.64|4.67|
+|Cherry G80-3600|4.58|4.62|
+|IBM 122-key Model F|4.15|4.29|
+
+
+With J1 solder bridge
+|Keyboard|VCC|RAW|
+|-|-|-|
+|No|5.01|5.01|
+|Cherry G80-3600|4.97|4.96|
+|IBM 122-key Model F|4.73|4.60|
+
+
+
 
 Pinout
 ======
