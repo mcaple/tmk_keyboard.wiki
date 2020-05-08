@@ -469,13 +469,26 @@ Command F2 and ED(p.9-5):
 This works with Monoprice PS/2 Converter while not with other converts and PC port.
 See wafeform above. Its stop bit is obvious violation of IBM AT protocol.
 
-### Monoprice PS/2 Converter, BlueCube
+### Monoprice PS/2 Converter
 http://www.newegg.com/Product/Product.aspx?Item=9SIA8SV3807929
 
 >I have a beige-label, which is the AT model. It works fine with the linked PS/2 -> USB converter, after a DIN -> PS/2 converter as well of course. I can try to find the DIN -> PS/2 converter online if that matters, it looks very generic.
 >The only issue I've run into is that the F7 key only works over PS/2, the USB converter seems to prevent that specific key from being sent (the internal buzzer still beeps when it is pressed, the PC just never recieves the code).
 I have tried a BlueCube and it doesn't work at all, strangely enough.
 
+https://deskthority.net/viewtopic.php?p=293309#p293309
+
+Another witness:
+Monprice converter works with the Z-150 but it doesn't control lock indicators and doesn't handle F7 key but others.
+
+https://geekhack.org/index.php?topic=103648.msg2900928#msg2900928
+
+### Soarer's doesn't work
+Due to 'stop bit error'
+.
+https://geekhack.org/index.php?topic=103648.msg2898418#msg2898418
+
+### BlueCube doesn't work
 https://deskthority.net/viewtopic.php?p=293309#p293309
 
 ### TMK PS/2 INT doesn't work
