@@ -46,7 +46,7 @@ During the BAT, the keyboard allows the 'clock' and 'data' lines
 to go to an active level. 
 
 ### Data Stream
-Data transmissions to and from the keyboard consist of an II-bit
+Data transmissions to and from the keyboard consist of an 11-bit
 data stream (Mode 2) sent serially over the 'data' line. A logical
 1 is sent at an active (high) level. The following table shows the
 functions of the bits. 
