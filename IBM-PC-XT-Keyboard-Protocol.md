@@ -351,7 +351,7 @@ http://bitsavers.org/pdf/ibm/pc/at/
 
 
 ### Scan Code Set 1
-**0xFF** indicates error in scan code set 1.
+**0xFF** indicates 'Key Detection Error' in scan code set 1.
 
 http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
 
