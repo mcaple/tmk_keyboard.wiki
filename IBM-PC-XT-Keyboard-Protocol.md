@@ -283,7 +283,7 @@ PORT_C: Input
 ```
 
 ### 8088 IRQ1(interrupt 09h)
-`KB_INT` routine is called on each IRQ1 and it clears IRQ1 and shift register by hi(1) pulse of PB7 on 8255A. Scan code 0xFF means overrun.
+`KB_INT` routine is called on each IRQ1 and it clears IRQ1 and shift register by hi(1) pulse of PB7 on 8255A. Scan code 0xFF indicates overrun error and the routine just makes beep for that.(p5-50)
 
 ### Keyboard soft reset
 `KBD_RESET` resets keyboard with **pulling clock line low for 20ms**(p5-98), keyboard is expected to return 0xAA(p5-32).
@@ -351,7 +351,8 @@ http://bitsavers.org/pdf/ibm/pc/at/
 
 
 ### Scan Code Set 1
-**0xFF** indicates 'Key Detection Error' in scan code set 1.
+**0xFF** indicates Overrun Error in scan code set 1.
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#8088-irq1interrupt-09h
 
 http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
 
