@@ -10,6 +10,10 @@ http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20R
 
 
 # Protocol
+Reading at falling edges:
+
+    start(0), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7, parity(odd), stop(1)
+
 p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
 ### Clock and Data Signals 
