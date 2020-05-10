@@ -351,6 +351,8 @@ http://bitsavers.org/pdf/ibm/pc/at/
 
 
 ### Scan Code Set 1
+**0xFF** indicates error in scan code set 1.
+
 http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
 
 https://web.archive.org/web/20090204033444/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
