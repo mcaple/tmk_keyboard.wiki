@@ -466,6 +466,35 @@ Command F2 and ED(p.9-5):
 |6 |Caps lock|
 |7 |Scroll lock |
 
+## Keyboard ID configuration
+### IBM 1389160 122 Key Terminal Keyboard
+DIP Switch: 0100 0000(~0xBF) [pic](https://cdn11.bigcommerce.com/s-a1x7hg2jgk/images/stencil/1280x1280/products/32942/174351/ibm-1389160-122-key-terminal-keyboard-5-pin-din-model-m-25.20__11563.1490253022.jpg?c=2?imbypass=on)
+
+https://www.recycledgoods.com/ibm-1389160-122-key-terminal-keyboard-5-pin-din-model-m/
+
+## IBM 1389162
+https://imgur.com/a/tIonH
+
+DIP Switch: 0111 1110(~0x81?): https://i.imgur.com/hRaltjN.jpg
+
+How DIP Switch wired to controller: https://i.imgur.com/15r5gav.jpg?1
+
+## IBM 1390413
+https://deskthority.net/viewtopic.php?f=62&t=14734
+
+DIP Switch: 1001 0000(~0x6F?): https://deskthority.net/download/file.php?id=33588
+
+## IBM 6110668 - Terminal Model F
+DIP Switch: 0000 0000
+
+https://www.flickr.com/photos/triplehaata/sets/72157662296508556/
+
+## IBM 1390876
+> When sent an identify command (0xF2), the keyboard returns the byte sequence 0xBF 0xBF. However, this can be changed. On the keyboard PCB is a 12-pin header, marked as 6 pairs of pins (B2-B7). These correspond to bits 5-0 of the second byte of the keyboard ID. Shorting a pair of pins sets that bit to zero. So placing a jumper on the B2 pair will change the keyboard ID to 0xBF 0x9F.
+>
+> Adjacent to this header is a space on the circuit board for an identical header, marked as pins A2-A7. Presumably these would have the same effect on the first byte of the keyboard ID.
+
+http://www.seasip.info/VintagePC/ibm_1390876.html#Identity
 
 
 # Weirdness
