@@ -496,6 +496,15 @@ https://www.flickr.com/photos/triplehaata/sets/72157662296508556/
 
 http://www.seasip.info/VintagePC/ibm_1390876.html#Identity
 
+## IBM 6110344
+DIP Switch: 0000 0000
+
+> The keyboard has eight DIP switches. According to the guide to operations, they should be ignored. If you do change them, they change bits in the keyboard ID (returned by command 0xF2). If all switches are left open (or disconnected) the ID returned is 0xBF 0xBF. Closing a switch sets the corresponding bit to 0.
+>
+> Switches 1-6 correspond to bits 5-0 of the first ID byte. Switches 7-8 correspond to bits 5-4 of the second ID byte. The header on the controller PCB, to which the DIP switches are connected, has 12 pairs of pins and is silkscreened "KBDID A" (on the first 6 pairs) and "KBDID B" (on the second six). The other four pairs of pins correspond to bits 3-0 of the second ID byte; these would need to be set with jumpers.
+
+http://www.seasip.info/VintagePC/ibm_6110344.html
+
 
 # Weirdness
 ## White/Beige label Zenith Z-150
