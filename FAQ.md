@@ -95,7 +95,10 @@ In C `1` means one of **int** type which is **16bit** in case of AVR so you can'
 
 
 ## Pull-up Resistor
-In some case converters needed to have pull-up resistors to work correctly. Place the resistor between VCC and signal line in parallel.
+Keyboard converter should have pull up resistor on signal line. Without the resistors it may not work correctly. Place the resistor between VCC and signal like diagram below.
+
+Proper resistor value depends on your keyboard and controller.
+1K-4.7K Ohm is recommended but 10K also works in many cases.
 
 For example:
 ```
@@ -113,6 +116,9 @@ R: 1K Ohm resistor
 ```
 
 https://github.com/tmk/tmk_keyboard/issues/71
+
+### Low value resistor like 100 Ohm doesn't work.
+https://geekhack.org/index.php?topic=14290.msg2903590#msg2903590
 
 
 ## Arduino Micro's pin naming is confusing
