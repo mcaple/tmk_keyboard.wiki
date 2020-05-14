@@ -513,9 +513,10 @@ See wafeform above. Its stop bit is obvious violation of IBM AT protocol.
 
 ### TMK IBMPC Converter
 The converter can read scan code from the keyboard without problem but it fails to send commands.
-Sending commands like 'F2'(read ID) and 'ED'(Set Indicator) makes the keyboard stopped working after that.
+Sending commands 'F2'(read ID) makes the keyboard stopped working after that, while 'ED' doesn't prevent.
 
-https://geekhack.org/index.php?topic=103648.msg2896196#msg2896196
+- https://geekhack.org/index.php?topic=103648.msg2896146#msg2896146
+- https://geekhack.org/index.php?topic=103648.msg2896196#msg2896196
 
 
 ### Lock Indicators
