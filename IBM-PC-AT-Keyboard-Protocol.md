@@ -511,6 +511,17 @@ http://www.seasip.info/VintagePC/ibm_6110344.html
 This works with Monoprice PS/2 Converter while not with other converts and PC port.
 See wafeform above. Its stop bit is obvious violation of IBM AT protocol.
 
+### TMK IBMPC Converter
+The converter can read scan code from the keyboard without problem but it fails to send commands.
+Sending commands like 'F2'(read ID) and 'ED'(Set Indicator) makes the keyboard stopped working after that.
+
+### Lock Indicators
+It seems to accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter fails to send 'Set Indicator' commands.
+
+> The lock keys of a separate keyboard do indeed turn on the corresponding indicator LED of the Zenith when connected to the HP.
+
+https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
+
 ### Monoprice PS/2 Converter
 http://www.newegg.com/Product/Product.aspx?Item=9SIA8SV3807929
 
@@ -552,12 +563,6 @@ It didn't work at all on any other computer I tried.
 
 https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
 
-### Set Indicator command
-It seems to accept 'ED' command from computer, LEDs are not controlled internally by the keyboard. But TMK converter fails to send commands.
-
-> The lock keys of a separate keyboard do indeed turn on the corresponding indicator LED of the Zenith when connected to the HP.
-
-https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
 
 
 
