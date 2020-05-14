@@ -507,13 +507,16 @@ http://www.seasip.info/VintagePC/ibm_6110344.html
 
 
 # Weirdness
-## White/Beige label Zenith Z-150
+## Zenith Z-150 AT
 This works with Monoprice PS/2 Converter while not with other converts and PC port.
 See wafeform above. Its stop bit is obvious violation of IBM AT protocol.
 
 ### TMK IBMPC Converter
 The converter can read scan code from the keyboard without problem but it fails to send commands.
 Sending commands like 'F2'(read ID) and 'ED'(Set Indicator) makes the keyboard stopped working after that.
+
+https://geekhack.org/index.php?topic=103648.msg2896196#msg2896196
+
 
 ### Lock Indicators
 It seems to accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter fails to send 'Set Indicator' commands.
