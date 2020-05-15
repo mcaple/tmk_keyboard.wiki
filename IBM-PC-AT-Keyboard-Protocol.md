@@ -574,6 +574,8 @@ https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
 ## TrackPoint Engineering Specifications for version 3E
 https://web.archive.org/web/20100613123840/http://wwwcssrv.almaden.ibm.com/trackpoint/files/ykt3eext.pdf
 
+https://web.archive.org/web/20100526161812/http://wwwcssrv.almaden.ibm.com/trackpoint/download.html
+
 ## MF2 Keyboard
 The expression MF2 keyboard stands for multi-functional
 keyboard version 2. This type of keyboard was first developed and defined by IBM for use with all types of PC (XT,
