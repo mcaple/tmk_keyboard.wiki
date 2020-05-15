@@ -572,7 +572,7 @@ https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
 
 # Resources
 ## TrackPoint Engineering Specifications for version 3E
-https://web.archive.org/web/20100526161812/http://wwwcssrv.almaden.ibm.com/trackpoint/download.html
+https://web.archive.org/web/20100613123840/http://wwwcssrv.almaden.ibm.com/trackpoint/files/ykt3eext.pdf
 
 ## MF2 Keyboard
 The expression MF2 keyboard stands for multi-functional
