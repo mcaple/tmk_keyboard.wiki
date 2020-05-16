@@ -12,3 +12,6 @@ https://github.com/jnewing/KeyboardTester
 
 ## xev
 `xev -event keyboard -event button`
+
+## showkey
+`showkey -s`
