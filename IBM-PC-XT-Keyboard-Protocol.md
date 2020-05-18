@@ -180,7 +180,7 @@ Holding clock line for 20ms means soft [keyboard soft reset](https://github.com/
 
 ![](https://i.imgur.com/QAxVIsD.png)
 
-PCLK of 8284A(14.3181/6=2.386MHz or 420ns per cycle) is given to CLK pin of LS175, so it takes 840ns(2 cycles) to sample data line after falling edge of keyboard clock line??
+PCLK of 8284A(14.3181/6=2.386MHz or 420ns per cycle) is given to CLK pin of LS175, so it takes 840ns(2 cycles) to sample data line after falling edge of keyboard clock line?? Processor clock is 4.77MHz(14.3181/3).
 
 ![](https://i.imgur.com/LmVJ8H4.png)
 
@@ -335,7 +335,7 @@ characters printing as blanks.
 
 
 # Resource
-### PC/XT Technical Reference:
+## PC/XT Technical Reference:
 http://www.reenigne.org/crtc/PC-XT.pdf
 
 - pp.146  keyboard interface on system board schematic
@@ -356,12 +356,16 @@ http://bitsavers.org/pdf/ibm/pc/xt/
 
 http://bitsavers.org/pdf/ibm/pc/at/
 
+
+## XT Clone boards
+http://minuszerodegrees.net/xt_clone_bios/xt_clone_bios.htm
+
 ### Micro 8088
 IBM XT Compatible Processor Board based on Faraday FE2010/FE2010A chipset
 
 https://github.com/skiselev/micro_8088
 
-### Scan Code Set 1
+## Scan Code Set 1
 **0xFF** indicates Overrun Error in scan code set 1.
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#8088-irq1interrupt-09h
 
@@ -375,19 +379,18 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-2.html
 
 https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
-### PC/XT wave form:
+## XT keybaords
+### IBM PC XT
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 
 ### Zenith Z-150 XT(black label):
 - discussion: https://deskthority.net/keyboards-f2/xt-zenith-z-150-converter-t12972-30.html
 - namato's Z-150 converter repo: https://github.com/namato/tmk_z150 ([my thought](https://github.com/tmk/tmk_keyboard/pull/437))
 
-
 ### Leading edge DC-2014:
 - waveform: https://geekhack.org/index.php?topic=17458.msg701240#msg701240
 - pcb pics:https://geekhack.org/index.php?topic=17458.msg670757#msg670757
 - hard reset is needed?: https://geekhack.org/index.php?topic=17458.msg672060#msg672060
-
 
 ### IBM Model F XT keyboard
 https://www.seasip.info/VintagePC/ibm_1501105.html
@@ -397,31 +400,32 @@ https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 https://geekhack.org/index.php?topic=87633.msg2367619#msg2367619
 
-
-### AT2XT keyboard converter for PIC
-allows users to attach AT keyboards to XT class computers. This converter seems not to translate Pause, Windows Application keys.
-
-#### Version 0.94 of 2011
-http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
-
-https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
-
-#### Extended version RT 0.1d of 2015
-http://www.vcfed.org/forum/showthread.php?15907-AT-to-XT-Keyboard-Converter&p=370330#post370330
-
-
-
-### AT2XT written in Rust for MSP430
-This is still maintained actively as of 2020.
-
-https://github.com/cr1901/AT2XT
-
-
 ### Pravetz 16
 Pravetz 16 is Bulgarian IBM PC/XT clone computer. Its keyboard has two specific keys for Cyrillic support. The keys marked as 'C/L Lock' and 'C/L' spits out 0x55 and 0x54 rescpectively.
 
 https://i.imgur.com/zqpAMm2.jpg
 https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
+
+
+## AT2XT keyboard converter for PIC
+allows users to attach AT keyboards to XT class computers. This converter seems not to translate Pause, Windows Application keys.
+
+### Version 0.94 of 2011
+http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
+
+https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
+
+### Extended version RT 0.1d of 2015
+http://www.vcfed.org/forum/showthread.php?15907-AT-to-XT-Keyboard-Converter&p=370330#post370330
+
+
+## AT2XT written in Rust for MSP430
+This is still maintained actively as of 2020.
+
+https://github.com/cr1901/AT2XT
+
+
+
 
 
 # TMK Implementation
