@@ -174,14 +174,21 @@ XT keyboard interface is defined just with 8-bit shift register and flip-flops T
 
 With the two flip-flops of LS175 clock line pulse from keyboard gets synchronized and inversed, the synchronized clock pulse is given to CLK pin of shift register(74LS322), in the result **data is read at falling edge of clock line**.
 
-PCLK of 8255A(2.385MHz or 420ns per cycle) is given to CLK pin of LS175, so it takes 840ns to sample data line after falling edge of keyboard clock line??
-
 IRQ1 is trrigered by shifted-out start(1) bit on QH' pin once bit0 to bit7 are stored in shift register. Data line is kept low until BIOS gets data from the shift register and IRQ1 is cleared.
 
 Holding clock line for 20ms means soft [keyboard soft reset](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#keyboard-soft-reset).
 
 ![](https://i.imgur.com/QAxVIsD.png)
-D-10: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
+
+PCLK of 8284A(14.3181/6=2.386MHz or 420ns per cycle) is given to CLK pin of LS175, so it takes 840ns(2 cycles) to sample data line after falling edge of keyboard clock line??
+
+![](https://i.imgur.com/LmVJ8H4.png)
+
+https://en.wikipedia.org/wiki/Intel_8284
+
+![](https://i.imgur.com/kvKrNaK.png?1)
+
+D-10, D-2: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
 ## Keyboard side schemaitcs
 ![](https://i.imgur.com/6Q4xU62.png?1)
