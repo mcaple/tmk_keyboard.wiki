@@ -349,6 +349,10 @@ http://bitsavers.org/pdf/ibm/pc/xt/
 
 http://bitsavers.org/pdf/ibm/pc/at/
 
+### Micro 8088
+IBM XT Compatible Processor Board based on Faraday FE2010/FE2010A chipset
+
+https://github.com/skiselev/micro_8088
 
 ### Scan Code Set 1
 **0xFF** indicates Overrun Error in scan code set 1.
