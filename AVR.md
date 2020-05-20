@@ -33,7 +33,10 @@ q: Displacement for direct addressing (6-bit)
 
 Interrupt Latency
 =================
+the time that elapses from when an interrupt is generated to when the source of the interrupt is serviced.
+
 https://en.wikipedia.org/wiki/Interrupt_latency
+(A Beginner’s Guide on Interrupt Latency - ARM)[https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors]
 
 ## Minimizing Interrupt Response Time:
 http://web.engr.oregonstate.edu/~traylor/ece473/pdfs/minimize_interrupt_response_time.pdf
