@@ -30,6 +30,15 @@ A: I/O location address
 q: Displacement for direct addressing (6-bit)
 ```
 
+
+Interrupt Latency
+=================
+https://en.wikipedia.org/wiki/Interrupt_latency
+
+## Minimizing Interrupt Response Time:
+http://web.engr.oregonstate.edu/~traylor/ece473/pdfs/minimize_interrupt_response_time.pdf
+
+
 AVR GCC ABI
 ===========
 https://gcc.gnu.org/wiki/avr-gcc
