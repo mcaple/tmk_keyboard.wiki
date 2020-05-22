@@ -195,6 +195,10 @@ D-10, D-2: http://bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_
 ![](https://i.imgur.com/ftxuaTV.png)
 D-12, D-14: http://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Reference_Apr83.pdf
 
+Assuming oscillator frequency is around 6MHz, machine cycle will be 2.5us(15/F).
+p13: https://archive.org/details/grokking-the-mcs-48
+
+
 ## Connector
 DIN 5P 240-degree
 ![](https://i.imgur.com/NR5bzth.png)
