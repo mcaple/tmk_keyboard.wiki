@@ -41,6 +41,13 @@ https://en.wikipedia.org/wiki/Interrupt_latency
 ## Minimizing Interrupt Response Time:
 http://web.engr.oregonstate.edu/~traylor/ece473/pdfs/minimize_interrupt_response_time.pdf
 
+GCC Inline Assembly
+===================
+https://gcc.gnu.org/onlinedocs/gcc/Using-Assembly-Language-with-C.html#Using-Assembly-Language-with-C
+## Constaraints
+https://gcc.gnu.org/onlinedocs/gcc/Constraints.html#Constraints
+
+
 
 AVR GCC ABI
 ===========
