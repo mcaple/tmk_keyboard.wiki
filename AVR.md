@@ -43,6 +43,8 @@ http://web.engr.oregonstate.edu/~traylor/ece473/pdfs/minimize_interrupt_response
 
 GCC Inline Assembly
 ===================
+https://www.nongnu.org/avr-libc/user-manual/inline_asm.html
+
 https://gcc.gnu.org/onlinedocs/gcc/Using-Assembly-Language-with-C.html#Using-Assembly-Language-with-C
 ## Constaraints
 https://gcc.gnu.org/onlinedocs/gcc/Constraints.html#Constraints
