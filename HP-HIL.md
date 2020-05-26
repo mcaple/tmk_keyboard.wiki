@@ -108,6 +108,12 @@ microseconds per frame to transmit their response after receiving a command.
 |50 .. 7Fh||RESERVED FOR FUTURE USE|
 |80 .. EFh||Device-Specific Commands|
 |F0 .. F9h||RESERVED FOR FUTURE USE|
+|FAh| RIO| Register I/O Error|
+|FBh| SHR| System Hard Reset|
+|FCh| TER| Transmission Error|
+|FDh| CAE| Configuration Address Error|
+|FEh| DHR| Device Hard Reset|
+|FFh||RESERVED - Prohibited Opcode|
  
 
 # HP-HIL Input Devices
