@@ -325,3 +325,43 @@ reads UPC/EAN/JAN, interleaved 2-out-o{-5, Codabar (MHI and USD-1), 3-of-9, and 
 My HIL Keyboard
 
 https://imgur.com/a/m9ZL4
+
+```
+/* HP 98203C Keyboard Scan codes                                                                                       
+ *   https://i.imgur.com/QKqVuQu.jpg                                                                                   
+ *                                                                                                                     
+ *   Device ID: E0                                                                                                     
+ *   Describe Record: 0A(Extended, 2 axes?), 61(X Max?), 0F(Y Max?)                                                    
+ *   Extended Describe Record: 40(Read Register), 00(0 register?)                                                      
+ *   Poll Record Header: 0x60(Keycode Set 2)                                                                           
+ *                                                                                                                     
+ *   Keycode Set 2 is device dependent and user  definable. Use the LSB to indicate                                    
+ *   the key transition (0 = Down, 1 = Up). 128 keys maximum. (p.E-3):                                                 
+ *                                                                                                                     
+ *         ,___.___.___.___.___.   ,___.___.   ,___.___.___.         ,___.___.___.___.                                 
+ *         `---'---'---'---'---'   `---'---'   `---'---'---'         `---'---'---'---'                                 
+ *         ,___.___.___.___.___.   ,___.___.   ,___.___.___.         ,___.___.___.___.                                 
+ *         `---'---'---'---'---'   `---'---'   `---'---'---'         `---'---'---'---'                                 
+ * ,-------------------------------------------------------. ,-----. ,---------------.                                 
+ * |Ctl|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|Bsp| |PUASE| | E | ( | ) | ^-|                                 
+ * |-------------------------------------------------------| |-----| |---------------|                                 
+ * |Tab  |  Q|  W|  E|  R|  T|  Y|  U|  I|  O|  P|  [|  ]| | | RUN | |  7|  8|  9| / |                                 
+ * |-----------------------------------------------------' | |-----| |---------------|                                 
+ * |CapsL |  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '| Ent| |CONTI| |  4|  5|  6| * |                                 
+ * |-------------------------------------------------------| `-----' |---------------|                                 
+ * |Shift   |  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /|Shift |         |  1|  2|  3| - |                                 
+ * |-------------------------------------------------------' ,-----. |---------------|                                 
+ *              |           Space               |            |EXECU| |  0| . | , | + |                                 
+ *              `-------------------------------'            `-----' `---------------'                                 
+ *                                                                                                                     
+ *       34 36 38 40 42    44 46    50 52 54      60 62 64 66                                                          
+ *       3A 3C 3E 48 4A    4C 4E    56 58 5A      68 6A 6C 6E                                                          
+ *                                                                                                                     
+ * 0C A0 A2 A4 A6 A8 AA AC AE B0 B2 B4 B6 5C  70  98 9A 9C 9E                                                          
+ * 32 D0 D2 D4 D6 D8 DA DC DE C8 CA B8 BA     5E  90 92 94 96                                                          
+ * 30 E0 E2 E4 E6 E8 EA EC CC CE BC BE 72     74  88 8A 8C 8E                                                          
+ * 0A F0 F2 F4 F6 F8 FA EE C0 C2 C4 0A            80 82 84 86                                                          
+ *                C6                          76  78 7A 7C 7E                                                          
+ *                                                                                                                     
+ */
+```
