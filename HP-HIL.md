@@ -126,7 +126,7 @@ their condition at power-up.
 Timeouts: 200 ms (devices must perform self-test).  
 
 
-## AFC(AUTO CONFIGURE) 08h
+## ACF(AUTO CONFIGURE) 08h
 Auto Configure is used to assign unique addresses to each
 device configured onto the Link, up to the maximum of seven
 devices. 
