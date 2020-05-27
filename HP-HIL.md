@@ -373,7 +373,7 @@ https://github.com/MMcM/qmk_firmware/tree/mmcm/keyboards/converter/hp_hil
 
 # NOTES
 ## Pull-up resistor
-Converter with 1K Ohm pull-up resistor didn't work.
+Microcontroller which has external 1K Ohm pull-up resistor didn't work with HP 98203C.
 
 HP HIL device has 1K Ohm registers on signal lines in series and can't drive the line through the resistor if Converter has strong pull-up resistor. ATmega32u4's internal pull-up works.
 
