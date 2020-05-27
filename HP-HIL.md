@@ -370,3 +370,11 @@ https://imgur.com/a/m9ZL4
 https://deskthority.net/viewtopic.php?p=465428#p465428
 
 https://github.com/MMcM/qmk_firmware/tree/mmcm/keyboards/converter/hp_hil
+
+# NOTES
+## Pull-up resistor
+Converter with 1K Ohm pull-up resistor didn't work.
+
+HP HIL device has 1K Ohm registers on signal lines in series and can't drive the line through the resistor if Converter has strong pull-up resistor. ATmega32u4's internal pull-up works.
+
+![](https://i.imgur.com/Tr3vWNg.png)
