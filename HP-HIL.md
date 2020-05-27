@@ -204,6 +204,41 @@ bit3: Set if the device has Proximity detection
 bit2-0: Number of Button
 ```
 
+## EXD(EXTENDED DESCRIBE) 32h
+Extended Describe provides additional information concerning
+more advanced device features which may not be required for
+basic operation.
+
+Timeouts: 10ms(device may respond with data). 
+
+Response:
+|addr|cmd|data|
+|----|---|----|
+|AAA| 0 | Extended Describe Record (1-6 bytes) |
+|AAA| 1 | 32h |
+
+Extended Describe Record:
+```
+Extended Describe Record Header
+Maximum Read Register Supported
+Maximum Write Register Supported
+Maximum Write Buffer Length Low Byte
+Maximum Write Buffer Length Hight Byte
+Localization Code
+```
+
+Extended Describe Record Header:
+```
+bit7: Reserved
+bit6: Set if Localization Code is supported
+bit5: Set if Report Status is suspported
+bit4: Set if Report Name is supported
+bit3: Reserved
+bit2: Set if Read Register is supported
+bit1,0: Set if Write Register Type2/1 is supported respectively
+```
+
+
 ## POL(POLL) 10h
 The Poll command is the fundamental means for extracting
 information from the input devices attached to the Link. 
