@@ -145,6 +145,8 @@ Response:
 
 In 'Incremented addr': 1 means there is no device, 0 means there are seven devices.
 
+CAE(FDh) is received when there are too many devices on the Link?
+
 
 ## IFC(INTERFACE CLEAR) 00h
 The primary function of the command is to clear Power-Up
