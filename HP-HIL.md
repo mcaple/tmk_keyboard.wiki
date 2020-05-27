@@ -157,6 +157,51 @@ Mode, and retransmit the command as received.
 
 Timeouts: 10 ms (Multiple devices may respond). 
 
+## IDD(IDENTIFIY AND DESCRIBE) 03h
+Identify and Describe is used by the System to determine the type of the
+attached devices, as well as some general characteristics of these devices
+required to understand the data they report.
+
+Timeouts: 10 ms (device may respond with data). 
+
+Response:
+|addr|cmd|data|
+|----|---|----|
+|AAA| 0 | Device ID |
+|AAA| 0 | Describe Record (1-10 bytes) |
+|AAA| 1 | 03h |
+
+Describe Records:
+```
+Describe Record Header
+# Counts / cm(m) Low Byte
+# Counts / cm(m) High Byte
+Maximum Count X-axis Low Byte
+Maximum Count X-axis High Byte
+Maximum Count Y-axis Low Byte
+Maximum Count Y-axis High Byte
+Maximum Count Z-axis Low Byte
+Maximum Count Z-axis High Byte
+I/O Descriptor Byte
+```
+
+Describe Record Header:
+```
+bit7: Set if two independ sets of coordinate axes(two joysticks for example)
+bit6: Set if data is absolute position
+bit5: Set if data is 16-bits/axis
+bit4: Set if I/O Descriptor Byte follows(button, proximity detection, prompt/acknowledge)
+bit3: Set if 'Extended Describe' is supported
+bit2: Sef if 'Report Security Code' is supported
+bit1,0: Number of axes
+```
+
+I/O Descriptor Byte:
+```
+bit7: Set if the device has Prompt and Acknowlege function
+bit6-4: Number of Prompt and Acknowlege function
+bit3: Set if the device has Proximity detection
+bit2-0: Number of Button
 
 ## POL(POLL) 10h
 The Poll command is the fundamental means for extracting
