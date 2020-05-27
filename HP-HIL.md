@@ -132,7 +132,24 @@ their condition at power-up.
 
 Timeouts: 200 ms (devices must perform self-test).  
 
+## POL(POLL) 10h
+The Poll command is the fundamental means for extracting
+information from the input devices attached to the Link. 
 
+Timeouts: 16 ms (multiple devices may respond). 
+
+Command:
+|addr | cmd | data |
+|-|-|-|
+| 000 | 1 | 10h |
+
+Response:
+|addr | cmd | data |
+|-|-|-|
+|000 |0 | xxxx xxxx |
+| : | : | : |
+|000 |0 | xxxx xxxx |
+|000 |1 |10h + <bytes of data[0-15]>|
 
 # HP-HIL Input Devices
 ## HP-HlL Touch Accessory, HP 35723A. A 12-inch user-installable touchscreen bezel which provides touch interaction with
