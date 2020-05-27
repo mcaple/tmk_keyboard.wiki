@@ -146,10 +146,10 @@ Command:
 Response:
 |addr | cmd | data |
 |-|-|-|
-|000 |0 | xxxx xxxx |
+|000 |0 | xxxx xxxx(data) |
 | : | : | : |
-|000 |0 | xxxx xxxx |
-|000 |1 |10h + <bytes of data[0-15]>|
+|000 |0 | xxxx xxxx(data) |
+|000 |1 |10h + <num of data[0-15]>|
 
 # HP-HIL Input Devices
 ## HP-HlL Touch Accessory, HP 35723A. A 12-inch user-installable touchscreen bezel which provides touch interaction with
