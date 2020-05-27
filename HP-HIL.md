@@ -115,6 +115,37 @@ microseconds per frame to transmit their response after receiving a command.
 |FEh| DHR| Device Hard Reset|
 |FFh||RESERVED - Prohibited Opcode|
 
+
+
+## DHR(DEVICE HARD RESET) FEh
+This command provides a full reset to attached devices,
+destroying the Link configuration along with any pending
+device data. Device Hard Reset is used to return devices to
+their condition at power-up. 
+
+Timeouts: 200 ms (devices must perform self-test).  
+
+
+## AFC(AUTO CONFIGURE) 08h
+Auto Configure is used to assign unique addresses to each
+device configured onto the Link, up to the maximum of seven
+devices. 
+
+Timeouts: 10 ms (multiple devices may respond). 
+
+Command:
+|addr|cmd|data|
+|----|---|----|
+| 000 | 1 | 08h + 1(first addr) |
+
+Response:
+|addr|cmd|data|
+|----|---|----|
+|000 | 0 | 08h + <incremented addr[0-7]> |
+
+In 'Incremented addr': 1 means there is no device, 0 means there are seven devices.
+
+
 ## IFC(INTERFACE CLEAR) 00h
 The primary function of the command is to clear Power-Up
 Mode in devices and to verify the Link integrity.
@@ -124,13 +155,6 @@ Mode, and retransmit the command as received.
 
 Timeouts: 10 ms (Multiple devices may respond). 
 
-## DHR(DEVICE HARD RESET) FEh
-This command provides a full reset to attached devices,
-destroying the Link configuration along with any pending
-device data. Device Hard Reset is used to return devices to
-their condition at power-up. 
-
-Timeouts: 200 ms (devices must perform self-test).  
 
 ## POL(POLL) 10h
 The Poll command is the fundamental means for extracting
