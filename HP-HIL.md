@@ -365,3 +365,8 @@ https://imgur.com/a/m9ZL4
  *                                                                                                                     
  */
 ```
+
+# MMcM's HP-HIL Converter
+https://deskthority.net/viewtopic.php?p=465428#p465428
+
+https://github.com/MMcM/qmk_firmware/tree/mmcm/keyboards/converter/hp_hil
