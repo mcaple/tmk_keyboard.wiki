@@ -202,6 +202,7 @@ bit7: Set if the device has Prompt and Acknowlege function
 bit6-4: Number of Prompt and Acknowlege function
 bit3: Set if the device has Proximity detection
 bit2-0: Number of Button
+```
 
 ## POL(POLL) 10h
 The Poll command is the fundamental means for extracting
