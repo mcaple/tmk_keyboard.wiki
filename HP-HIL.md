@@ -378,3 +378,9 @@ Microcontroller which has external 1K Ohm pull-up resistor didn't work with HP 9
 HP HIL device has 1K Ohm registers on signal lines in series and can't drive the line through the resistor if Converter has strong pull-up resistor. ATmega32u4's internal pull-up works.
 
 ![](https://i.imgur.com/Tr3vWNg.png)
+
+## Power supply
+HP 98203C seems to require 4.8V at least. External power supply 7.5V+ is preferable.
+
+With bypassing 5V linear regulator it works with USB power 5V.
+USB 5V power doesn't supply .
