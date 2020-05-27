@@ -238,6 +238,25 @@ bit2: Set if Read Register is supported
 bit1,0: Set if Write Register Type2/1 is supported respectively
 ```
 
+## EPT(ENTER PASS-THRU MODE) 01h
+This allows system to sequentially open up the Link to additional device until the last device on the Link is determined. When the EPT command is not returned, a timeout occurs transferring control to the ELB (Enter Loop-Back Mode) oval.
+
+Once in Pass-Thru Mode, the device retransmits the command to next device downstream on the Link.
+No response(timeout) cocurs if the last device is already in Pass-Thru mode.
+
+Timeouts: 5ms(Only one deivce will respond).
+
+
+## ELB(ENTER LOOP-BACK MODE) 02h
+This is used to "close the end" of the Link, returning the last device on the Link to Loop-Back
+Mode so that frames may be returned to the System. At the end of the
+configuration process, the last device should be in Loop-Back Mode, while all
+others are in Pass-Thru Mode. 
+
+In Loop-Back Mode, the device retransmits the command back to the System. 
+
+Timeouts: 5ms(Only one deivce will respond).
+
 
 ## POL(POLL) 10h
 The Poll command is the fundamental means for extracting
