@@ -114,7 +114,25 @@ microseconds per frame to transmit their response after receiving a command.
 |FDh| CAE| Configuration Address Error|
 |FEh| DHR| Device Hard Reset|
 |FFh||RESERVED - Prohibited Opcode|
- 
+
+## IFC(INTERFACE CLEAR) 00h
+The primary function of the command is to clear Power-Up
+Mode in devices and to verify the Link integrity.
+Configuration information is not affected by IFC. Upon
+rece1v1ng the command, each device will clear Power-Up
+Mode, and retransmit the command as received. 
+
+Timeouts: 10 ms (Multiple devices may respond). 
+
+## DHR(DEVICE HARD RESET) FEh
+This command provides a full reset to attached devices,
+destroying the Link configuration along with any pending
+device data. Device Hard Reset is used to return devices to
+their condition at power-up. 
+
+Timeouts: 200 ms (devices must perform self-test).  
+
+
 
 # HP-HIL Input Devices
 ## HP-HlL Touch Accessory, HP 35723A. A 12-inch user-installable touchscreen bezel which provides touch interaction with
