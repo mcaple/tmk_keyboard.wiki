@@ -115,7 +115,7 @@ microseconds per frame to transmit their response after receiving a command.
 |FEh| DHR| Device Hard Reset|
 |FFh||RESERVED - Prohibited Opcode|
 
-
+![](https://i.imgur.com/VPH5fiK.png)
 
 ## DHR(DEVICE HARD RESET) FEh
 This command provides a full reset to attached devices,
