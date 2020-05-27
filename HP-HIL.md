@@ -159,3 +159,8 @@ signals to HP-HlL. Three keyswitches are supported.
 ## HP-HlL Bar-Code Reader, HP 929164
 This module provides an alternatlve to the keyboard for data entry applications. lt
 reads UPC/EAN/JAN, interleaved 2-out-o{-5, Codabar (MHI and USD-1), 3-of-9, and extended 3-of-9 codes.
+
+## HP 98203c
+My HIL Keyboard
+
+https://imgur.com/a/m9ZL4
