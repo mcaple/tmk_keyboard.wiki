@@ -23,6 +23,10 @@ The HP part numbers for the SOL receptacles are as follows:
     "E" Keying, Black, Female SDL: AMP PIN 5-520791-1 
 
 
+# SDL Plug
+https://www.te.com/global-en/product-1-1761184-1.html
+
+
 # Interconnection Cable
 The pinouts and connections of HP-HIL cables are shown in Figure 2-4. As with
 the receptacles, the plugs are molded in colors to denote keying. Clear plugs
