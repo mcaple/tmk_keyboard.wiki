@@ -94,6 +94,7 @@ Schematic
 =========
 ![](https://i.imgur.com/hXHxz8X.png)
 
+cf. [Teensy 2.0 schematic](https://github.com/tmk/tmk_keyboard/wiki/PJRC-Teensy-2.0#teensy-20)
 
 ## Voltage regulator
 Pro Micro has unknown LDO voltage regulator on its PCB.
