@@ -38,6 +38,24 @@ the time that elapses from when an interrupt is generated to when the source of 
 https://en.wikipedia.org/wiki/Interrupt_latency
 (A Beginner’s Guide on Interrupt Latency - ARM)[https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors]
 
+
+## AVR Interrupts
+https://microchipdeveloper.com/8avr:int
+
+http://ww1.microchip.com/downloads/en/Appnotes/Atmel-8468-Using-External-Interrupts-for-megaAVR-Devices_ApplicationNote_AVR1200.pdf
+
+### Interrupt Response Time
+The interrupt execution response for all the enabled AVR interrupts is five clock cycles minimum.
+After five clock cycles the program vector address for the actual interrupt handling routine is exe-cuted. During these five clock cycle period, the Program Counter is pushed onto the Stack. The vector is normally a jump to the interrupt routine, and this jump takes three clock cycles. If an interrupt occurs during execution of a multi-cycle instruction, this instruction is completed before the interrupt is served. If an interrupt occurs when the MCU is in sleep mode, the interrupt exe-cution response time is increased by five clock cycles. This increase comes in addition to the start-up time from the selected sleep mode.
+
+These five clock cycles include:
+• Three cycles for pushing the Program Counter (PC) value into the stack
+• One cycle for updating the stack pointer
+• One cycle for clearing the Global interrupt enable (I) bit
+
+A return from an interrupt handling routine takes five clock cycles. During these five clock cycles, the Program Counter (three bytes) is popped back from the Stack, the Stack Pointer is incre-mented by three, and the I-bit in SREG is set.
+
+
 ## Minimizing Interrupt Response Time:
 http://web.engr.oregonstate.edu/~traylor/ece473/pdfs/minimize_interrupt_response_time.pdf
 
