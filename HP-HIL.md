@@ -383,3 +383,47 @@ HP HIL device has 1K Ohm registers on signal lines in series and can't drive the
 HP 98203C seems to require 4.8V at least. External power supply 7.5V+ is preferable.
 
 With bypassing 5V linear regulator it works with decent USB power 5V.
+
+
+# TERMINOLOGY
+
+## Loop-Back Mode:
+A mode in the SLC which causes the device to transmit all frames back toward the
+previous device and System.
+
+## Pass-Thru Mode:
+A mode in the SLC which causes the device to transmit all frames to the next
+device on the Link, if there is one. If no additional device is connected, the
+transmitted informtion is lost.
+
+## Power-Up Mode:
+A condition in an HP-HIL device during which all HP-HIL commands except for
+Interface Clear, Device Hard Reset, and Device Soft Reset are ignored. This
+mode is cleared upon reception of the Interface Clear command, and set when an
+error is detected or the device is reset. 
+
+## Master Link Controller (MLC):
+An HP standard IC developed by Hewlett-Packard that interfaces the System to the
+BP-HIL input devices. The MLC accepts commands from the System processor and
+transmits and receives information via HP-HIL. It also polls the input devices,
+collects data entered by the user, and relays it to the System. 
+
+## Slave Link Controller (SLC):
+An HP standard IC developed by Hewlett-Packard that provides the communication
+interface between MLC, the HP-HIL communications master, and the microprocessor
+which controls the input device's hardware. 
+
+## Match Address:
+The address given to devices during the configuration process. The match
+address corre~ponds to the order of devices connected on the Link. The device
+connected directly to the Host will have a match address of 1. The next device
+connected to the device with address 1 will have match address 2, etc. The
+maximum match address is 7. Address 0 is a universal address . 
+
+## Universal Address:
+This is an address of 0 (zero) which causes all devices on the Link to respond. 
+
+## Upstream:
+Meaning toward the System. A reference made to indicate direction from an input
+device on the Link. Moving toward the System from a given device is moving
+"upstream.
