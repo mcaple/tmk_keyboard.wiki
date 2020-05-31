@@ -326,8 +326,13 @@ My HIL Keyboard
 
 https://imgur.com/a/m9ZL4
 
+### Axis
+Dial sends X axis value while Y axis value with pressing down Shift key.
+
+
+### Keycode
 ```
-/* HP 98203C Keyboard Scan codes                                                                                       
+/* HP 98203C Keyboard Keycodes                                                                                       
  *   https://i.imgur.com/QKqVuQu.jpg                                                                                   
  *                                                                                                                     
  *   Device ID: E0                                                                                                     
