@@ -10,11 +10,11 @@ http://bitsavers.informatik.uni-stuttgart.de/pdf/hp/hp-hil/45918A-90001_HP-HIL_T
 
 # SDL Receptacle
 two types of SDL receptacles are used in the HP-HIL
-system: II A" and liE" keying configurations.
+system: "A" and "E" keying configurations.
 To identify the keying of a receptacle, two methods are used. First, the
-receptacles usually will have an "A" or liE" visible on the outside back or
+receptacles usually will have an "A" or "E" visible on the outside back or
 on the inside back (difficult to see when present). Second, the "A"
-keyed receptacles are now molded in white plastic, while the liE" keyed
+keyed receptacles are now molded in white plastic, while the "E" keyed
 receptacles are black. 
 
 The HP part numbers for the SOL receptacles are as follows:
@@ -26,7 +26,7 @@ The HP part numbers for the SOL receptacles are as follows:
 # Interconnection Cable
 The pinouts and connections of HP-HIL cables are shown in Figure 2-4. As with
 the receptacles, the plugs are molded in colors to denote keying. Clear plugs
-are "All keyed, and correspond to white receptacles. Smoke colored plugs are IIE"
+are "All keyed, and correspond to white receptacles. Smoke colored plugs are "E"
 keyed and correspond to black receptacles. 
 
 ![](https://i.imgur.com/lL8td6A.png)
