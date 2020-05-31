@@ -380,9 +380,10 @@ HP HIL device has 1K Ohm registers on signal lines in series and can't drive the
 ![](https://i.imgur.com/Tr3vWNg.png)
 
 ## Power supply
-HP 98203C seems to require 4.8V at least. External power supply 7.5V+ is preferable.
+External power supply with 7.5V-12V is preferable anyway.
 
-With bypassing 5V linear regulator it works with decent USB power 5V.
+With bypassing 5V linear regulator it will work with decent USB power 5V.
+HP 98203C requires really good 5V power supply particularly when start up, it doesn't work even with 4.9V.
 
 
 # TERMINOLOGY
