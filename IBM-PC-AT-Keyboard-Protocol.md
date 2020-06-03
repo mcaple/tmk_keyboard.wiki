@@ -412,8 +412,12 @@ https://geekhack.org/index.php?topic=103648.msg2893404#msg2893404
 
 ### IBM 1397000 Keyboard
 http://www.seasip.info/VintagePC/ibm_1397000.html
+
 ### The Affirmative 1227T Keyboard
 http://www.seasip.info/Misc/1227T.html
+
+### Unicomp UB40856
+https://geekhack.org/index.php?topic=17458.msg648235#msg648235
 
 ### Other 122-key keyboards
 > Several 122-key keyboards are reported to send ab 86. Here translated and untranslated values coincide. (Reports mention "122-Key Enhanced Keyboard", "standard 122-key keyboard", "122 Key Mainframe Interactive (MFI) Keyboard", "122-Key Host Connected Keyboard".)
