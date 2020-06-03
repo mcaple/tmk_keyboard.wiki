@@ -512,8 +512,8 @@ http://www.seasip.info/VintagePC/ibm_6110344.html
 
 # Weirdness
 ## Zenith Z-150 AT
-This works with Monoprice PS/2 Converter while not with other converts and PC port.
-See wafeform above. Its stop bit is obvious violation of IBM AT protocol.
+This works with Monoprice PS/2 Converter while not with other converters and many of PC ports.
+See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-beige) above. Its stop bit is obvious violation of IBM AT protocol.
 
 ### TMK IBMPC Converter
 The converter can read scan code from the keyboard without problem but it fails to send commands.
