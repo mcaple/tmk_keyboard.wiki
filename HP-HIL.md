@@ -396,7 +396,7 @@ HP HIL device has 1K Ohm registers on signal lines in series and can't drive the
 
 ![](https://i.imgur.com/Tr3vWNg.png)
 
-TechRef refers to 1 megohm pull-up resistor for SI.
+TechRef refers to 1 megohm pull-up resistor for SI. (I-21)
 
 >The SI input does not have an internal pullup. This means that unless an HP-HIL
 device is connected to MLC, the line will float and probably cause an error.
