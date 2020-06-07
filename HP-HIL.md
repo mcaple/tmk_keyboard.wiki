@@ -278,30 +278,37 @@ Response:
 |000 |1 |10h + <num of data[0-15]>|
 
 # HP-HIL Input Devices
-## HP-HlL Touch Accessory, HP 35723A. A 12-inch user-installable touchscreen bezel which provides touch interaction with
+## HP-HlL Touch Accessory, HP 35723A.
+A 12-inch user-installable touchscreen bezel which provides touch interaction with
 the host computer. The HP 35723A features a resolution of
 43x57 points maximum.
 
-##  HP-HlL Graphics Tablet, HP4591 1A. An 1 1 x1 1-inch graphics
+##  HP-HIL Graphics Tablet, HP4591 1A.
+An 1 1 x1 1-inch graphics
 tablet with 1200-lines-per-inch resolution.
 
-## HP-HIL Keyboards, HP 46021A and HP 460304. The HP-HtL
+## HP-HIL Keyboards, HP 46021A and HP 460304.
+The HP-HIL
 keyboards are generally supplied with the computer for which
 they were designed (e.9., HP TouchScreen ll, Vectra, and HP
 9000 Series 300), These keyboards are available in a wide
 variety of languages.
 
-## HP-HlL Mouse, HP 460604. This mouse simolifies the task of
+## HP-HlL Mouse, HP 460604.
+This mouse simolifies the task of
 positioning the cursor on the screen. lt has 200-counts-perinch resolution and two buttons.
 
-## HP-HIL Rotary Control Knob, HP 460834. This module provides two-axis relative cursor positioning via a rotary knob and
+## HP-HIL Rotary Control Knob, HP 460834.
+This module provides two-axis relative cursor positioning via a rotary knob and
 a toggle key. lt has a resolution of 480 counts per revolution.
 
-## HP-HIL Security lD Module, HP 46084A. The lD Module allows
+## HP-HIL Security lD Module, HP 46084A.
+The lD Module allows
 users to run secured application software. lt returns an identification number for identifying the computer user and is used
 in application programs to control access to program lunctions, data bases, and networks,
 
-## HP-HlL Control Dial Module, HP 460854. This module has nine
+## HP-HlL Control Dial Module, HP 460854.
+This module has nine
 graphics positioning dials. lt is used in graphics display applications to provide three-axis rotate, translate, scale, and other
 attribute functions. Each dial has a resolution of 480 counts
 oer revolution.
@@ -412,6 +419,14 @@ External power supply with 7.5V-12V is preferable anyway.
 
 With bypassing 5V linear regulator it will work with decent USB power 5V.
 HP 98203C requires really good 5V power supply particularly when start up, it doesn't work even with 4.9V.
+
+## Not Hot-swappable
+>Connecting and disconnecting HP-HIL devices while some
+language/ operating systems or application programs are
+running may lead to unpredictable results. When possible,
+connect all needed HP -HIL devices to your com pu ter before
+booting a language/operating system or running an application
+program. 
 
 
 # TERMINOLOGY
