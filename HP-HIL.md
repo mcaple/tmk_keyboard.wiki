@@ -319,6 +319,8 @@ commonly used in graphics display applications to provide 3-axis attitude,
 3-axis translation, scaling and other attribute functions. It connects to your
 computer via the HP-HIL interface and occupies 3 addresses. 
 
+http://bitsavers.trailing-edge.com/pdf/hp/9000_hpux/7.x/97005-90002_HP-UX_7.0_Installing_Peripherals_Sep89.pdf
+
 ## HP-HlL 32-Button Box, HP 460864
 This box provides 32 userdelinable buttons for menu selection and one user-programmable LED. lt is used in CAD/CAE applications.
 
