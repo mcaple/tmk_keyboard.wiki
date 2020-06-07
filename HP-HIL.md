@@ -298,7 +298,7 @@ variety of languages.
 This mouse simolifies the task of
 positioning the cursor on the screen. lt has 200-counts-perinch resolution and two buttons.
 
-## HP-HIL Rotary Control Knob, HP 460834.
+## HP-HIL Rotary Control Knob, HP 46083A
 This module provides two-axis relative cursor positioning via a rotary knob and
 a toggle key. lt has a resolution of 480 counts per revolution.
 
@@ -307,11 +307,17 @@ The lD Module allows
 users to run secured application software. lt returns an identification number for identifying the computer user and is used
 in application programs to control access to program lunctions, data bases, and networks,
 
-## HP-HlL Control Dial Module, HP 460854.
+## HP-HlL Control Dial Module, HP 46085A
 This module has nine
 graphics positioning dials. lt is used in graphics display applications to provide three-axis rotate, translate, scale, and other
 attribute functions. Each dial has a resolution of 480 counts
 oer revolution.
+
+The HP 46085A Control Dials Module provides nine graphics positioning
+devices, implemented as three 3-axis devices. The control dials module is
+commonly used in graphics display applications to provide 3-axis attitude,
+3-axis translation, scaling and other attribute functions. It connects to your
+computer via the HP-HIL interface and occupies 3 addresses. 
 
 ## HP-HlL 32-Button Box, HP 460864
 This box provides 32 userdelinable buttons for menu selection and one user-programmable LED. lt is used in CAD/CAE applications.
