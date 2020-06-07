@@ -428,13 +428,21 @@ External power supply with 7.5V-12V is preferable anyway.
 With bypassing 5V linear regulator it will work with decent USB power 5V.
 HP 98203C requires really good 5V power supply particularly when start up, it doesn't work even with 4.9V.
 
-## Not Hot-swappable
+## Hot Swap
 >Connecting and disconnecting HP-HIL devices while some
 language/ operating systems or application programs are
 running may lead to unpredictable results. When possible,
 connect all needed HP -HIL devices to your com pu ter before
 booting a language/operating system or running an application
 program. 
+
+>**HP-HIL devices can be added to or removed from the HP-HIL**
+**interface without affecting the HP-UX operating system.**
+However, if your application requires the use of a particular
+device and you remove the device from the link, open the
+link to the device, or open the link to add a new device, your
+application might not recognize the change and may not work
+as expected. 
 
 
 # TERMINOLOGY
