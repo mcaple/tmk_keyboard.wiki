@@ -338,7 +338,10 @@ Dial sends X axis value while Y axis value with pressing down Shift key.
  *   Device ID: E0
  *   Describe Record: 0A(Extended, 2 axes?), 61, 0F(Resolution; 3937cpm=100cpi)
  *   Extended Describe Record: 40(Localization), 00(Reserved. No nationality?)
- *   Poll Record Header: 0x60(Keycode Set 2)
+ *   Poll Record:
+ *      Keys:               0x60(Keycode Set 2), keycode
+ *      Dial:               0x01, XX
+ *      Dial with Shift:    0x02, 00(XX), YY
  *
  *   Keycode Set 2 is device dependent and user  definable. Use the LSB to indicate
  *   the key transition (0 = Down, 1 = Up). 128 keys maximum. (p.E-3):
