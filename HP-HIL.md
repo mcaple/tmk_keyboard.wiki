@@ -401,10 +401,20 @@ Dial sends X axis value while Y axis value with pressing down Shift key.
 
 ```
 
-# MMcM's HP-HIL Converter
+# HP-HIL Converters
+## MMcM's HP-HIL Converter
 https://deskthority.net/viewtopic.php?p=465428#p465428
 
 https://github.com/MMcM/qmk_firmware/tree/mmcm/keyboards/converter/hp_hil
+
+## TMK HP-HIL to USB
+https://github.com/tmk/tmk_keyboard/tree/hphil/converter/hphil_usb
+
+## PS/2 to HP-HIL
+https://github.com/svenschnelle/hilps2
+
+## USB to HP-HIL
+https://groups.io/g/VintHPcom/topic/hp_hil_and_usb/68643874?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,0,0,68643874
 
 # NOTES
 ## Pull-up resistor
