@@ -1,0 +1,15 @@
+## Apple M0116
+![](https://i.imgur.com/hU0fODk.png)
+http://www.keyboard-layout-editor.com/##@@=ESC&=!%0A1&=%2F@%0A2&=%23%0A3&=$%0A4&=%25%0A5&=%5E%0A6&=%2F&%0A7&=*%0A8&=(%0A9&=)%0A0&=%2F_%0A-&=+%0A%2F=&_w:1.5%3B&=delete%3B&@_w:1.5%3B&=Tab&=Q&=W&=E&=R&=T&=Y&=U&=I&=O&=P&=%7B%0A%5B&=%7D%0A%5D%3B&@_w:1.75%3B&=Control&=A&=S&=D&=F&=G&=H&=J&=K&=L&=%2F:%0A%2F%3B&=%22%0A'&_w:1.75&w2:1&h2:2&x2:0.75&y2:-1%3B&=return%3B&@_w:2.25%3B&=Shift&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:2.25%3B&=Shift%3B&@=Caps&=opt&_w:1.75%3B&=Cmd&=%60&_w:4.75%3B&=M0116&=%5C&=%E2%86%90&=%E2%86%92&=%E2%86%93&=%E2%86%91
+
+## Apple M0118
+![](https://i.imgur.com/qL26vm8.png)
+http://www.keyboard-layout-editor.com/##@@=ESC&=!%0A1&=%2F@%0A2&=%23%0A3&=$%0A4&=%25%0A5&=%5E%0A6&=%2F&%0A7&=*%0A8&=(%0A9&=)%0A0&=%2F_%0A-&=+%0A%2F=&_w:1.5%3B&=delete%3B&@_w:1.5%3B&=Tab&=Q&=W&=E&=R&=T&=Y&=U&=I&=O&=P&=%7B%0A%5B&=%7D%0A%5D&_w2:0.75&h2:2&x2:0.25%3B&=return%3B&@_w:1.75%3B&=Control&=A&=S&=D&=F&=G&=H&=J&=K&=L&=%2F:%0A%2F%3B&=%22%0A'&=~%0A%60%3B&@_w:1.25%3B&=Shift&=%7C%0A%5C&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:1.25%3B&=Shift&=%E2%86%91%3B&@_w:1.25%3B&=Ctrl&_w:1.5%3B&=Opt&_w:1.75%3B&=Cmd&_w:5.25%3B&=M0118&_w:1.75%3B&=Cmd&=%E2%86%90&=%E2%86%92&=%E2%86%93
+
+## Shift Row
+![](https://i.imgur.com/eGUqOwY.png)
+http://www.keyboard-layout-editor.com/##@@_w:2.25%3B&=Shift&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:2.75%3B&=Shift%3B&@_w:1.25%3B&=Shift&=%7C%0A%5C&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:2.75%3B&=Shift%3B&@_w:2.25%3B&=Shift&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:1.75%3B&=Shift&=%0AHHKB%3B&@_w:2.25%3B&=Shift&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_a:7%3B&=&_a:4&w:1.75%3B&=Shift%0AJIS%3B&@_w:1.25%3B&=Shift&=%7C%0A%5C&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:1.25%3B&=Shift&=%0AM0118%3B&@_w:2.25%3B&=Shift&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:2.25%3B&=Shift%0AM0116
+
+## Bottom Row
+![](https://i.imgur.com/wLXHIfw.png)
+http://www.keyboard-layout-editor.com/##@@_w:15&h:0.75%3B&=Bottom%20Row%20Layouts%3B&@_y:-0.25&w:1.5%3B&=Ctrl&_w:1.25%3B&=Opt&_w:1.5%3B&=Cmd&_w:6.5%3B&=AEK(Apple%20Extended%20Keyboard)&_w:1.5%3B&=Cmd&_w:1.25%3B&=Opt&_w:1.5%3B&=Ctrl%3B&@_w:1.25%3B&=Ctrl&_w:1.25%3B&=Win&_w:1.25%3B&=Alt&_w:6.25%3B&=PC104&_w:1.25%3B&=Alt&_w:1.25%3B&=Win&_w:1.25%3B&=Menu&_w:1.25%3B&=Ctrl%3B&@_w:1.5%3B&=Ctrl&=Win&_w:1.5%3B&=Alt&_w:7%3B&=PC103&_w:1.5%3B&=Alt&=Win&_w:1.5%3B&=Ctrl%3B&@_w:1.5%3B&=Ctrl&=Win&_w:1.5%3B&=Alt&_w:6%3B&=Infinity%2F%2FHHKB&_w:1.5%3B&=Alt&=Menu&=Win&_w:1.5%3B&=Ctrl%3B&@=Caps&=opt&_w:1.75%3B&=Cmd&=%60&_w:4.75%3B&=M0116&=%5C&=%E2%86%90&=%E2%86%92&=%E2%86%93&=%E2%86%91%3B&@_w:1.25%3B&=Ctrl&_w:1.5%3B&=Opt&_w:1.75%3B&=Cmd&_w:5.25%3B&=M0118&_w:1.75%3B&=Cmd&=%E2%86%90&=%E2%86%92&=%E2%86%93
