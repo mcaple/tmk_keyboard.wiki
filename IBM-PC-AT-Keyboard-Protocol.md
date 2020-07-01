@@ -325,7 +325,7 @@ Cherry supports Set 2 and 3 while SKIDATA supports all 3 sets.
 |IBM 122-key 6110345|FE FE|FE FE|FE FE|FE FE|
 |Cherry G80-3600|FA FA 02|FA FE|FA FA|FA FA|
 |SKIDATA2-DE|FA FA 02|FA FA|FA FA|FA FA|
-|Cherry G80-2551||||FA FA|
+|Cherry G80-2551|?|?|?|FA FA|
 
 It seems SKIDATA stores 'Code Set' setting in nonvoliatile memory beyond power cycles until 'FF' reset command is received. Reset command restores to default Code Set 2.
 
