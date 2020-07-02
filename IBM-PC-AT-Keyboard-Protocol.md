@@ -210,6 +210,7 @@ Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://w
 
 ## Scan Code Set 1
 ### IBM XT 83-key
+![](https://www.seasip.info/VintagePC/Images/1501105_keytops.svg)
 ![](https://www.seasip.info/VintagePC/Images/1501105_xlated.svg)
 https://www.seasip.info/VintagePC/ibm_1501105.html
 
@@ -220,10 +221,12 @@ The break code consists of
 second byte is the same as the make scan code for that key.
 
 ### IBM AT 84-key
+![](https://www.seasip.info/VintagePC/Images/6450225.svg)
 ![](https://www.seasip.info/VintagePC/Images/6450225_raw.svg)
 https://www.seasip.info/VintagePC/ibm_6450225.html
 
 ### IBM 102-key
+![](https://www.seasip.info/VintagePC/Images/1391406_keytops.svg)
 ![](https://www.seasip.info/VintagePC/Images/1391406_raw2.svg)
 https://www.seasip.info/VintagePC/ibm_1391406.html
 
@@ -241,6 +244,7 @@ second byte is the same as the make scan code for that key.
 http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
 
 ### IBM Terminal 122-key
+![](https://www.seasip.info/VintagePC/Images/6110344_keytops.svg)
 ![](https://www.seasip.info/VintagePC/Images/6110344_raw.svg)
 https://www.seasip.info/VintagePC/ibm_6110344.html
 https://www.seasip.info/VintagePC/ibm_1390876.html
