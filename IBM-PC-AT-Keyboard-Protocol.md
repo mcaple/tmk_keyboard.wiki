@@ -221,6 +221,7 @@ The break code consists of
 second byte is the same as the make scan code for that key.
 
 ### IBM AT 84-key
+As the page below refers, this is completely subset of Code Set 3 in terms of key positions including hidden keys. It is correspond to Code Set 2 in terms of key ledgends. It may be straight to handle this as Code Set 3.
 ![](https://www.seasip.info/VintagePC/Images/6450225.svg)
 ![](https://www.seasip.info/VintagePC/Images/6450225_raw.svg)
 https://www.seasip.info/VintagePC/ibm_6450225.html
