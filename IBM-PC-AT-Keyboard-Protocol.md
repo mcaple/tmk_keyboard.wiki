@@ -209,12 +209,23 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
 Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
 
 ## Scan Code Set 1
+### IBM XT 83-key
+![](https://www.seasip.info/VintagePC/Images/1501105_xlated.svg)
+https://www.seasip.info/VintagePC/ibm_1501105.html
 
 
 ## Scan Code Set 2
 The break code consists of
 2 bytes, the first of which is the break code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
+
+### IBM AT 84-key
+![](https://www.seasip.info/VintagePC/Images/6450225_raw.svg)
+https://www.seasip.info/VintagePC/ibm_6450225.html
+
+### IBM 102-key
+![](https://www.seasip.info/VintagePC/Images/1391406_raw2.svg)
+https://www.seasip.info/VintagePC/ibm_1391406.html
 
 ### SKIDATA2-DE(KCX50BK02-DE) by TIPRO
 https://gist.github.com/tmk/22b381c13f9a87b2e314d4caf578ac8d
@@ -229,7 +240,10 @@ second byte is the same as the make scan code for that key.
 
 http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
 
+### IBM Terminal 122-key
+![](https://www.seasip.info/VintagePC/Images/6110344_raw.svg)
 https://www.seasip.info/VintagePC/ibm_6110344.html
+https://www.seasip.info/VintagePC/ibm_1390876.html
 
 ### G80-3600 and SKIDATA2-DE in Code Set 3
 Japanese specific keys and extra keys of modern PC keyboard
