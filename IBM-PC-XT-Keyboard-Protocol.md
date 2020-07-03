@@ -119,19 +119,20 @@ This shows "Q"(0x10).
 
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
-
-## Another IBM PC XT
+### Another IBM PC XT
 ![](https://i.imgur.com/CPrbphG.png)
 https://geekhack.org/index.php?topic=17458.msg350637#msg350637
 
-
-### kbdbabel.org
+### IBM PC XT - kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png)
-
-
 This diagram in kbdbabel.org refers to stop bit but XT protocol doesn't use stop bit as explained above.
 
-
+### Unknown XT keyboard
+Key 'B'(0x30)
+![](https://i.imgur.com/5V3S70m.jpg)
+Key 'K'(0x25)
+![](https://i.imgur.com/XUlkU3c.jpg)
+https://deskthority.net/viewtopic.php?p=467589#p467589
 
 ## One start bit
 ### Leading Edge DC-2014
