@@ -531,16 +531,6 @@ ISR(XT_INT_VECT)
 ```
 
 
-### TODO
-#### Reset pin for ProMicro
-ProMicro has no pinout for PB7.
-https://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448-30.html
-
-IBMPC converter controls both PB7 and PB6 for reset, you can use PB6 on Pro Micro.
-XT converter still requires to be fixed.
-
-
-
 
 
 
