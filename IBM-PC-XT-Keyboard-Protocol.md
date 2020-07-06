@@ -65,7 +65,7 @@ This may be useful in case that it is hard to read start(0) correctly.
 
 
 ## References
-### 101/102-Key
+### IBM XT Technical Referenc March 1986
 This is protocol description for Enhanced 101/102-key keyboard.
 
 ```
