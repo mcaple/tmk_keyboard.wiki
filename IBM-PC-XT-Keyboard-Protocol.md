@@ -362,8 +362,6 @@ http://bitsavers.org/pdf/ibm/pc/xt/
 http://bitsavers.org/pdf/ibm/pc/at/
 
 
-## XT Clone boards
-http://minuszerodegrees.net/xt_clone_bios/xt_clone_bios.htm
 
 ### Micro 8088
 IBM XT Compatible Processor Board based on Faraday FE2010/FE2010A chipset
@@ -385,6 +383,16 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-2.html
 https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
 ## XT keybaords
+### XT Clone boards BIOS
+http://minuszerodegrees.net/xt_clone_bios/xt_clone_bios.htm
+
+### AT/XT Auto siwtching
+There are some keyboards compatible to both AT and XT protocol.
+
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390131
+- http://www.vcfed.org/forum/archive/index.php/t-14757.html
+
 ### IBM PC XT
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 
