@@ -341,6 +341,15 @@ My HIL Keyboard
 
 https://imgur.com/a/m9ZL4
 
+```
+Describe Record: 0xE0, 0x0A, 0x61, 0x0F
+    Device ID is 0xE0, it has two 8-bits axes and resolution is 3937(0x0F61)counts/meter which means exactly 100 cpi.
+
+Extended Describe Record: 0x40 0x00
+    localization is supported and its code 0x00(Reserved).
+```
+
+
 ### Axis
 Dial sends X axis value while Y axis value with pressing down Shift key.
 
