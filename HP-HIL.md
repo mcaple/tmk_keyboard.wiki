@@ -278,6 +278,25 @@ Response:
 |000 |1 |10h + <num of data[0-15]>|
 
 # HP-HIL Input Devices
+## Device ID
+```
+00..1Fh Keyboard, Vectra 46030A
+2Ch     Audio Interface Unit 45262A
+30h     Function Box 46086A
+34h     HP-HIL ID 46084A
+5Ch     Bar-Code Reader 92916A
+60h     Rotary Control Knob 46083A
+61h     HP-HIL Quadrature Port 46094A
+61h     Control Dials 46085A
+68h     HP Mouse 46060A
+8Ch     HP-HIL/Touch Bezel 35123A
+93h     A-Size Digitizer 46081A
+94h     B-Size Digitizer 46088A
+C0..DFh Keyboard, ITF 46020A, 46021A
+A0..BFh Keyboard, Integral
+E0h     Keyboard with Dial 98203C
+```
+
 ## HP-HlL Touch Accessory, HP 35723A.
 A 12-inch user-installable touchscreen bezel which provides touch interaction with
 the host computer. The HP 35723A features a resolution of
@@ -409,6 +428,12 @@ Dial sends X axis value while Y axis value with pressing down Shift key.
  */
 
 ```
+
+### Replace Encoder
+During careless investigation I broke original HP encoder(QEDS-8831) on the keyboard with wrong power connection.
+And replaced it with COPAL optical encoder RESW20D50, the new encoder requires decoupling capacitor(22uF), without it the keyboard doesn't read signal correctly.
+
+
 
 # HP-HIL Converters
 ## MMcM's HP-HIL Converter
