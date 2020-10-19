@@ -50,7 +50,7 @@ To flash firmware there are several tools you can use with keyboard or converter
 ## Atmel FLIP for Windows
 
 ### FLIP install
-Download from: http://www.microchip.com/developmenttools/productdetails.aspx?partno=flip
+Download from: https://www.microchip.com/developmenttools/ProductDetails/FLIP
 
 ### Driver install
 See [[Driver-install-on-Windows]].
