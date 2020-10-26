@@ -162,7 +162,7 @@ http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 ### Zenith Z-150 beige
 0xAA(BAT OK):
 ![](https://i.imgur.com/wjYVM0V.png)
-Note that stop bit is low and this is clearly violation of IBM AT protocol.
+Note that **stop bit is low and this is clearly violation of IBM AT protocol**.
 
 https://geekhack.org/index.php?topic=103648.msg2895701#msg2895701
 
