@@ -685,6 +685,9 @@ On the first clock data line changes earlier after rising edge as compared to ot
 
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#zenith-z-150-xtblack-label
 
+```I've noticed that when these problems occur, they are accompanied by the LED on the Teensy being illuminated. When the keyboard is operating okay, the Teensy light is off.```
+https://deskthority.net/viewtopic.php?p=432280#p432280
+
 ##### There are users who reported Soarer's converter worked with the keyboard.
 ```I use a Zenith with a Soarer's at work on an imac and it works fine. The mac does occasionally "forget" that the keyboard is plugged in, so randomly about once a day I need to re-plug it, but it works.```
 https://deskthority.net/viewtopic.php?p=458218#p458218
