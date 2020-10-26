@@ -1,0 +1,25 @@
+= Resouces
+
+== NWS-15xx Service Manual
+http://bitsavers.trailing-edge.com/pdf/sony/news/1580/9-974-300-11_NWS-1510_1530_1580_EK_Model_Service_Manual_1989.pdf
+
+
+= Keyboard
+
+== NWP-411A
+https://deskthority.net/wiki/Sony_NEWS_NWP-411A
+
+image:https://deskthority.net/wiki/images/f/f7/Sony_NEWS_NWP-411A_Front.jpg
+
+== NWP-411?
+![](http://bitsavers.trailing-edge.com/pdf/sony/news/NWS-841/2.jpg)
+
+== NWP-5461
+https://deskthority.net/wiki/Sony_NEWS_NWP-5461
+![](https://deskthority.net/wiki/images/f/f6/Sony_NEWS_NWP-5461_Front.JPG)
+
+== NWP-410
+Thumb shift keyboard
+
+== Keyboard layout
+http://www.pfu.fujitsu.com/hhkeyboard/kb_collection/#sony
