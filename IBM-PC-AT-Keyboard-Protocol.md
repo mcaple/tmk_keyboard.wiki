@@ -200,10 +200,16 @@ http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 |e0|e0|e1|e2|e3|e4|e5|e6|e7|e8|e9|ea|eb|ec|ed|ee|ef|
 |f0|--|f1|f2|f3|f4|f5|f6|f7|f8|f9|fa|fb|fc|fd|fe|ff|
 ```
-
-Note that 0x7F(SysRq) and 0x84(Alt+PrtSc) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1, 0x02 and 0x83 into 0x41(Print Screen) as well. All other codes are mapped one to one.
-
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
+
+0x7F(SysRq on Zenith Z-150 AT) and 0x84(SysRq, Alt+PrtSc) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1.
+
+https://geekhack.org/index.php?topic=103648.msg2897404#msg2897404
+
+0x02(not used) and 0x83(F7) of CS2 are translated into 0x41(F7) of CS1.
+
+
+
 
 ## Translation to HID usages of Microsoft
 Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
