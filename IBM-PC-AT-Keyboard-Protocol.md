@@ -226,6 +226,15 @@ The break code consists of
 2 bytes, the first of which is the break code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
 
+### Exceptional Key Handling
+
+https://github.com/tmk/tmk_keyboard/blob/c6a6049bc85609b05a6502dbbed524d669b2b7a5/converter/ibmpc_usb/ibmpc_usb.c#L605-L668
+
+### System Request and Print Screen
+The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84.
+
+https://en.wikipedia.org/wiki/System_request
+
 ### IBM AT 84-key
 As the page below refers, this is completely subset of Code Set 3 in terms of key positions including hidden keys. It is correspond to Code Set 2 in terms of key ledgends. It may be straight to handle this as Code Set 3.
 ![](https://www.seasip.info/VintagePC/Images/6450225.svg)
