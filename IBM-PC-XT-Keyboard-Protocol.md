@@ -224,7 +224,7 @@ This shows "A"(0x1E) on left and "S"(0x1F) on right.
 
 Note that you have to read this signaling at falling edge legitimately while other clone keyboards can be read at rising edge also.
 
-Soarer's converter doesn't work with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
+Soarer's converter doesn't work well with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
 
 ### Monterey
 https://geekhack.org/index.php?topic=17458.msg362823#msg362823
@@ -669,12 +669,20 @@ Period between falling and rising edge on the keyboard is very short and the con
 https://geekhack.org/index.php?topic=17458.msg701240#msg701240
 
 #### Zenith Z-150 XT Black label
-Zenith black label Z-150 doesn't work even with v1.12 Soarer's converter.
+Zenith black label Z-150 doesn't work well even with v1.12 Soarer's converter.
 
+```It does work, but drops some keystrokes at a fast speed.```
 https://deskthority.net/viewtopic.php?p=351086#p351086
 
-Its clock pulse is fast like Leading Edge DC-2014 but it doesn't seem to matter after v1.10 fix.
-On the first clock data line changes earlier after rising edge as compared to other keyboards. This causes the converter to miss start bit, perhaps.
+```My black label Z-150 also has a problem with missing keystrokes```
+https://deskthority.net/viewtopic.php?p=354327#p354327
+
+```it reads keycodes but has lots of errors R05 and R06```
+https://deskthority.net/viewtopic.php?p=354189#p354189
+
+R05 and R06 indicate timeout error and start bit error.
+
+On the first clock data line changes earlier after rising edge as compared to other keyboards. This may cause the converter to miss start bit and lose sync to the clock, perhaps.
 
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#zenith-z-150-xtblack-label
 
