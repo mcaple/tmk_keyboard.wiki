@@ -1,4 +1,3 @@
-[[toc]]
 # Technical Reference
 
 - http://bitsavers.org/pdf/ibm/pc/at/
