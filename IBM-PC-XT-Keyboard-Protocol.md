@@ -224,7 +224,6 @@ This shows "A"(0x1E) on left and "S"(0x1F) on right.
 
 Note that you have to read this signaling at falling edge legitimately while other clone keyboards can be read at rising edge also.
 
-Soarer's converter doesn't work well with this keyboard, ~~it seems to read data line at rising edge of clock.~~ (Not sure how it reads XT signal actually.)
 
 ### Monterey
 https://geekhack.org/index.php?topic=17458.msg362823#msg362823
@@ -687,6 +686,5 @@ On the first clock data line changes earlier after rising edge as compared to ot
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#zenith-z-150-xtblack-label
 
 ##### There are users who reported Soarer's converter worked with the keyboard.
-https://deskthority.net/viewtopic.php?p=458709#p458709
-
+```I use a Zenith with a Soarer's at work on an imac and it works fine. The mac does occasionally "forget" that the keyboard is plugged in, so randomly about once a day I need to re-plug it, but it works.```
 https://deskthority.net/viewtopic.php?p=458218#p458218
