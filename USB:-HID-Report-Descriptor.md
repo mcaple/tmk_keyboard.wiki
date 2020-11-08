@@ -149,3 +149,7 @@ End Collection
 https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
 
 https://github.com/tmk/tmk_keyboard/issues/606
+
+
+## HHKB Classic
+https://gist.github.com/tmk/5e29450724fc30d06681212b0e9b5056
