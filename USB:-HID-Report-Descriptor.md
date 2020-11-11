@@ -153,3 +153,6 @@ https://github.com/tmk/tmk_keyboard/issues/606
 
 ## HHKB Classic
 https://gist.github.com/tmk/5e29450724fc30d06681212b0e9b5056
+
+## Adafruit nRF52 Arduino hid_keyboard example
+https://gist.github.com/tmk/8e8e6185af93e4e3ccd2660684f9cf7c
