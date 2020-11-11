@@ -23,7 +23,7 @@ Find device path from dmesg output(2-2.4:1.0)
     
 Unbind the device and it stops working
     
-    $ sudo sh -c "echo -n 2-2.4:1.0 > /sys/bus/usb/drivers/usbhid/unbind"
+    $ echo -n 2-2.4:1.0 | sudo tee /sys/bus/usb/drivers/usbhid/unbind
 
 Dump report descriptor with lsusb
      
