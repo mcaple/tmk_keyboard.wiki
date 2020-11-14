@@ -610,6 +610,20 @@ Sending commands 'F2'(read ID) makes the keyboard stopped working after that, wh
 - https://geekhack.org/index.php?topic=103648.msg2896146#msg2896146
 - https://geekhack.org/index.php?topic=103648.msg2896196#msg2896196
 
+#### Error at ibmpc_host_send()
+Debug output from the converter when plugin and capslock key is pressed, firmware is at commit 19853b4 probably. 2020-11-14
+
+Something wrong seems to happen on stop bit handling when sending command.
+
+```
+ERR:17 ISR:6A90 // ibmpc_host_send() failed at stop bit
+PRT:11 ISR:0000 X1370 rAA W1813 // receive 0xAA with protocol AT_Z150 successfully
+wF2 R2315 // send ID:0xF2 command
+ID:FFFF(1)  // PC_XT, reconized wrongly by read_keyboad_id()
+ERR:17 ISR:6A90  // ibmpc_host_send() failed at stop bit
+S2316 L2316 r58 rF0 r58 // capslock scan code: 0x58
+```
+https://i.imgur.com/F0If7Sn.png
 
 ### Lock Indicators
 It seems to accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter fails to send 'Set Indicator' commands.
