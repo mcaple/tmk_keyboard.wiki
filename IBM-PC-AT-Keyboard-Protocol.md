@@ -625,6 +625,8 @@ S2316 L2316 r58 rF0 r58 // capslock scan code: 0x58
 ```
 https://i.imgur.com/F0If7Sn.png
 
+https://github.com/tmk/tmk_keyboard/issues/661
+
 ### Lock Indicators
 It seems to accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter fails to send 'Set Indicator' commands.
 
