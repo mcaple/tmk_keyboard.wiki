@@ -473,9 +473,17 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 
 # Keyboard ID
+AT keyboard can accept 'read keyboard ID' F2 command and replies with ACK FA and 2-byte ID then.
+XT keyboard doesn't support the command at all.
+
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#keyboardid
 
-TODO: Confirm how IBM AT 84-key responds to F2 command, FA or FE?. It doesn't support the command and send Keyboard ID according to TechRef.
+
+## IBM AT 84-key
+> When sent an identify command (0xF2), the keyboard responds only with 0xFA (acknowledge).
+https://www.seasip.info/VintagePC/ibm_6450225.html
+
+But it doesn't response with ID atfter receiving the command.
 
 ## AB83
 Most of PS/2 Keyboards has this ID.
