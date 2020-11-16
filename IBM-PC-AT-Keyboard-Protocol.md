@@ -166,6 +166,25 @@ Note that **stop bit is low and this is clearly violation of IBM AT protocol**.
 
 https://geekhack.org/index.php?topic=103648.msg2895701#msg2895701
 
+```
+Receive Data(Normal AT):                                                                                               
+                                                                                                                       
+        ____ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A _ B _____                                                           
+    CLK     \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/                                                                
+        ___     ___ ___ ___ ___ ___ ___ ___ ___ ___ ________                                                           
+    DAT    \___/___X___X___X___X___X___X___X___X___/                                                                   
+             S   0   1   2   3   4   5   6   7   P   S                                                                 
+
+Receive Data(Z-150 AT):
+
+        ____ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A _ B _____                                                           
+    CLK     \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/                                                                
+        ___     ___ ___ ___ ___ ___ ___ ___ ___ ___     ___                                                            
+    DAT    \___/___X___X___X___X___X___X___X___X___\___/                                                               
+             S   0   1   2   3   4   5   6   7   P   S*                                                                
+                                                                                                                       
+    - Stop bit is Lo(0)
+```
 
 # Keyboard Scan Codes
 'Keyboard Scan Code Specification Appendix A' of Microsoft gives really details for Sanc Code Set 1 and 2.
