@@ -435,7 +435,7 @@ https://github.com/skiselev/micro_8088
 
 ## Scan Code Set 1
 **0xFF** indicates Overrun Error in scan code set 1.
-https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#8088-irq1interrupt-09h
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#8088-irq1interrupt-09h
 
 http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
 
