@@ -270,7 +270,8 @@ DIN 5P 180-degree
 
 ![](https://web.archive.org/web/20191117093845if_/http://www.kbdbabel.org/conn/kbd_connector_ibmpc.png)
 
-![](https://i.imgur.com/NR5bzth.png)
+- http://kbdbabel.org/conn/kbd_connector_ibmpc.png
+- https://allpinouts.org/pinouts/connectors/input_device/keyboard-xt-5-pin/
 
 Pin 3 is used to reset keyboard for IBM PC/XT Type-1 and some clones. See this for details.
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol/_edit#keyboard-hard-reset
