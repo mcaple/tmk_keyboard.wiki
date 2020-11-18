@@ -620,7 +620,7 @@ ISR(XT_INT_VECT)
 https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter
 
 
-## Extended XT scan conde
+## Extended XT scan code
 It doesn't seem to support extended scan code(E0 xx).
 
 https://geekhack.org/index.php?topic=17458.msg2980542#msg2980542
