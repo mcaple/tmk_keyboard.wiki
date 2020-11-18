@@ -462,10 +462,12 @@ Pin3/F(NC/Reset) is not controlled by host and not used by keyboard.
 ## Connector
 ### AT - DIN 5P 180°, SDL
 ![](https://i.imgur.com/uByYgbv.png?1)
+
 p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
 ### PS/2 - Mini-DIN 6P
 ![](https://i.imgur.com/0vD4YIv.png)
+
 (Mini-DIN 6P Socket)
 http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 
