@@ -266,7 +266,7 @@ p13: https://archive.org/details/grokking-the-mcs-48
 
 
 ## Connector
-DIN 5P 240-degree
+DIN 5P 180-degree
 ![](https://i.imgur.com/NR5bzth.png)
 
 ## Pull up resistors
