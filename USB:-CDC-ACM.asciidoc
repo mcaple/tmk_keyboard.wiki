@@ -6,7 +6,7 @@ Using link:++http://www.fourwalledcubicle.com/files/LUFA/Doc/170418/html/group__
 
 
 
-== Blocking
+== Blocking Problem
 We have to check if host port is ready with **DTR** before using SendByte() and Flush().
 The functions can block if host port is not ready. This works well with `cutecom` on Linux at least.
 
