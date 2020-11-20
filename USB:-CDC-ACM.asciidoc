@@ -2,7 +2,7 @@
 - https://github.com/tmk/tmk_keyboard/tree/cdc_console
 - https://github.com/tmk/tmk_keyboard/issues/660
 
-Using http://www.fourwalledcubicle.com/files/LUFA/Doc/170418/html/[LUFA CDC Class driver]
+Using link:++http://www.fourwalledcubicle.com/files/LUFA/Doc/170418/html/group___group___u_s_b_class_c_d_c_device.html++[LUFA CDC Class driver]
 
 
 
@@ -19,7 +19,7 @@ The functions can block if host port is not ready. This works well with `cutecom
 
 > Another major oversight is that there is no mechanism for the host to notify the device that there is a data sink on the host side ready to accept data. This means that the device may try to send data while the host isn't listening, causing lengthy blocking timeouts in the transmission routines. It is thus highly recommended that the virtual serial line DTR (Data Terminal Ready) signal be used where possible to determine if a host application is ready for data.
 
-http://www.fourwalledcubicle.com/files/LUFA/Doc/170418/html/group___group___u_s_b_class_c_d_c_device.html
+
 
 
 == Widnows 10
