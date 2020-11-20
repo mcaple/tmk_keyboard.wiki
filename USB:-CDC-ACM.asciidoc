@@ -2,8 +2,7 @@
 - https://github.com/tmk/tmk_keyboard/tree/cdc_console
 - https://github.com/tmk/tmk_keyboard/issues/660
 
-Using LUFA CDC Class driver.
-http://www.fourwalledcubicle.com/files/LUFA/Doc/170418/html/group___group___u_s_b_class_c_d_c_device.html
+Using http://www.fourwalledcubicle.com/files/LUFA/Doc/170418/html/[LUFA CDC Class driver]
 
 
 
