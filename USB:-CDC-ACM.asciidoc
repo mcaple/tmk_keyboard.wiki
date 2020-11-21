@@ -4,15 +4,18 @@
 - https://github.com/tmk/tmk_keyboard/tree/cdc_console
 
 = Serial Terminal
+== TeraTerm
+== CuteCom
+
 == jerm
 https://web.archive.org/web/20160719034538/http://www.bsddiary.net/jerm/
 
     jerm -b 115200 -rxtrn /dev/ttyACM0
 
-=== Escape Characters
+```
+Escape Characters
 Typed characters are normally transmitted directly to the remote machine (which does the echoing as well). A tilde preceded by a Control-M or Enter (‘^M ~’) is an escape signal; the following are recognized:
 
-```
 ^M ~ .
 Drop the connection and exit (you may still be logged in on the remote machine). When jerm is invoked as a relaying server (with -D), Control-C (‘^C’) will terminate jerm. If in the pipe mode (-i is specified), jerm does not terminate. Send a hang up signal (typically kill -HUP) instead.
 ^M ~ ~
