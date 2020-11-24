@@ -6,6 +6,10 @@
 = Serial Terminal
 == TeraTerm
 == CuteCom
+== hterm
+http://www.der-hammer.info/pages/terminal.html
+
+Supports Windows and Linux
 
 == jerm
 https://web.archive.org/web/20160719034538/http://www.bsddiary.net/jerm/
