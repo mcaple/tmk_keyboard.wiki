@@ -1,6 +1,6 @@
 :toc:
 
-== Mapping
+== Default Mapping
 === Scan Code Set 1
 .Full-key:
             ,-----------------------------------------------.
