@@ -1,5 +1,3 @@
-= Default mapping for Scan Code Sets in Unimap
-
 :toc:
 
 
