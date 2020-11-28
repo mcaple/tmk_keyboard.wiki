@@ -1,5 +1,7 @@
 = Default mapping for Scan Code Sets in Unimap
-:TOC:
+
+:toc:
+
 
 == Scan Code Set 1
 === Full-key:
@@ -251,4 +253,5 @@
 
 - https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#g80-2551-in-code-set-3
 - https://www.seasip.info/VintagePC/ibm_6110344.html
+
 
