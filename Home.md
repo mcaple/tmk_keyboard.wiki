@@ -109,9 +109,18 @@ You can download from: https://github.com/qmk/qmk_toolbox/releases
 
 # Debug
 ## Debug Console
-To enable debug console use PJRC's [hid_listen tool](https://www.pjrc.com/teensy/hid_listen.html).
-
 Refer to [[FAQ#debug-console]] also.
+
+### hid_listen
+Use [hid_listen](https://github.com/tmk/hid_listen) command line tool to see debug outputs. Run `hid_listen` from command line interface such as [Terminal.app](https://en.wikipedia.org/wiki/Terminal_(macOS)) or [Command Prompt](https://en.wikipedia.org/wiki/Cmd.exe).
+
+Download:
+- Linux: [hid_listen.linux](https://github.com/tmk/hid_listen/raw/master/binaries/hid_listen.linux)
+- Mac: [hid_listen.mac64](https://github.com/tmk/hid_listen/raw/master/binaries/hid_listen.mac64)
+- Windwos: [hid_listen.exe](https://github.com/tmk/hid_listen/raw/master/binaries/hid_listen.exe)
+
+
+
 
 
 
