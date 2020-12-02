@@ -55,8 +55,7 @@ Dump report descriptor with lsusb
      
 Bind the deivce and it starts working again
      
-    # echo -n 2-2.4:1.0 > /sys/bus/usb/drivers/usbhid/bind
-    # exit
+    $ echo -n 2-2.4:1.0 | sudo tee /sys/bus/usb/drivers/usbhid/bind
 
     
 ## usbhid-dump on Linux
