@@ -59,14 +59,7 @@ Bind the deivce and it starts working again
 
     
 ## usbhid-dump on Linux
-https://github.com/DIGImend/usbhid-dump
-             
-To install on debian system
-             
-    $ sudo apt-get install usbutils
-    $ sudo apt-get install hidrd
-
-And dump descriptor and parse it
+Dump descriptor and parse it like this.
 
     $ sudo usbhid-dump -d046d -i255
     001:005:000:DESCRIPTOR         1468982571.405056
@@ -96,7 +89,20 @@ And dump descriptor and parse it
             Usage (40h),
             Report Count (2),
     ...
- 
+
+### How to build
+- https://github.com/DIGImend/usbhid-dump
+- https://github.com/DIGImend/hidrd
+
+```
+$ git clone https://github.com/DIGImend/hidrd.git
+$ git clone https://github.com/DIGImend/usbhid-dump.git
+$ cd hidrd # or usbhid-dump
+$ autoreconf --force --install
+$ ./configure
+$ make
+```
+
 
 # Descriptors Examples
 
