@@ -478,6 +478,8 @@ http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
 - hard reset is needed?: https://geekhack.org/index.php?topic=17458.msg672060#msg672060
 
 ### IBM Model F XT keyboard
+<a src="https://upload.wikimedia.org/wikipedia/commons/5/56/IBM_Model_F_XT.png"><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/IBM_Model_F_XT.png" width="400"></a>
+
 https://www.seasip.info/VintagePC/ibm_1501105.html
 
 #### waveform
