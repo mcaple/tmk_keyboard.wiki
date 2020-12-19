@@ -19,7 +19,27 @@ https://www.kernel.org/doc/Documentation/usb/usbmon.txt
 https://www.silabs.com/community/mcu/8-bit/knowledge-base.entry.html/2017/06/18/the_role_of_stallha-pQTe
 
 # Control Transfer
+https://www.beyondlogic.org/usbnutshell/usb4.shtml#Control
 p.225 of USB Rev 2.0
+
+Control transfer is comprised of two or three transaction stages.
+
+## Setup stage
+Device returns ACK or no response on error. STALL and NAK can be used.
+
+    SETUP[h] - DATA0[h] - ACK[d]
+
+## Data stage
+This is optional.
+
+    IN[h] - DATAx[d] - ACK[h]
+    OUT[h] - DATAx[h] - ACK[d]
+
+## Status stage
+
+    OUT[h] - DATA1(ZLP)[h] - ACK[d]
+    IN[h] - DATA1(ZLP)[d] - ACK[h]
+
 
 # STALL on Control Transfer
 
