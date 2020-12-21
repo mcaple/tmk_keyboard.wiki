@@ -563,6 +563,7 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ## AB92
 ### IBM 5576-001
+Code Set 2 is only supported.
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ## BFBF
