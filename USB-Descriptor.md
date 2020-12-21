@@ -1,3 +1,7 @@
+# USB Descriptor in 'USB in a NutShell'
+https://www.beyondlogic.org/usbnutshell/usb5.shtml
+
+
 # How to get descriptor
 
 ## On Windows
@@ -65,14 +69,10 @@ This gives you info perhaps?
 
     system_profiler SPUSBDataType
 
-
-
-# USB Descriptor in 'USB in a NutShell'
-https://www.beyondlogic.org/usbnutshell/usb5.shtml
-
-
-# HID Report Descriptor
+## HID Report Descriptor
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
+
+
 
 # Descriptor Example
 ## HHKB Professional 2 PD-KB400
