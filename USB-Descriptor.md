@@ -75,7 +75,10 @@ https://www.beyondlogic.org/usbnutshell/usb5.shtml
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
 # Descriptor Example
-## HHKB PD-KB401
+## HHKB Professional 2 PD-KB400
+https://gist.github.com/tmk/62ba55c7a26078552084bccbaf70a19d
+
+## HHKB Professional Classic PD-KB401
 https://gist.github.com/tmk/5f22878a7ddca01e9174e5d6224395d2
 
 ## Realforce RGB AEAX01
