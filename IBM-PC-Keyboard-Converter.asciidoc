@@ -17,7 +17,7 @@ https://geekhack.org/index.php?topic=103648.0
     |-----------------------------------------------------------| `-----------' |---------------|
     |CapsL |  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '|  #|Entr|               |  4|  5|  6|KP,|
     |-----------------------------------------------------------|     ,---.     |---------------|
-    |Shft|  <|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| RO|Shift |     |Up |     |  1|  2|  3|Ent|
+    |Shft| ^a|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| RO|Shift |     |Up |     |  1|  2|  3|Ent|
     |-----------------------------------------------------------| ,-----------. |---------------|
     |Ctl|Gui|Alt|MHEN|     Space      |HENK|KANA|Alt|Gui|App|Ctl| |Lef|Dow|Rig| |      0|  .|KP=|
     `-----------------------------------------------------------' `-----------' `---------------'
@@ -37,10 +37,11 @@ https://geekhack.org/index.php?topic=103648.0
     |-----------------------------------------------------------| ,-----------. |---------------|
     | 1D|*5B| 38| 7B |      39        | 79 | 70 |*38|*5C|*5D|*1D| |*4B|*50|*4D| |     52| 53| 59|
     `-----------------------------------------------------------' `-----------' `---------------'
-    *: E0-escaped codes
-    ^a: ISO backslash is identical to US backslash
-    PrintScreen: E0 37 or 54 when Alt is depressed
-    Pause: E1 1D 45 or E0 46 when Ctrl is depressed
+    *: E0-prefixed codes. See cs1_e0code() for remapping to unimap array.                                               
+    * PrintScreen: E0 37 or 54(with Alt) -> 54                                                                            
+    * Pause: E1 1D 45 or E0 46(with Ctrl) -> 55                                                                           
+    * ^a: ISO backslash and US backslash use identical code 2B. [3], [a]                                                  
+    * Unsupported codes or error -> 00. UNIMAP_NUBS is unused. 
 
 - https://www.seasip.info/VintagePC/ibm_1391406.html
 - http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
