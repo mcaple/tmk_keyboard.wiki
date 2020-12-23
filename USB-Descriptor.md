@@ -1,3 +1,14 @@
+# Device Descriptor
+## bMaxPacketSize0
+
+|Speed|Value|
+|-|-|
+|Low Speed | 8 |
+|Full Speed | 8/16/32/64 |
+|High Speed | 64 |
+
+https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
+
 # USB Descriptor in 'USB in a NutShell'
 https://www.beyondlogic.org/usbnutshell/usb5.shtml
 
