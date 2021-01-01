@@ -123,6 +123,9 @@ These two adapters are identical electrically.
 - Arvel AU02-PS
 - PS2USB2BK
 
+## Ducky DK2108
+https://gist.github.com/tmk/78dd3ff4507025bcd8b3d574095fe93f
+
 
 ## Arduino Uno
 https://gist.github.com/tmk/74bac1c8e59def302f9cfaf2f2e082a0
