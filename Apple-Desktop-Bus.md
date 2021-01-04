@@ -105,7 +105,7 @@ Scan codes from Appliance address 7 are translated onto Unimap:
     42: Mic         (00 before translation)
 ```
 
-## M0116:
+## Apple M0116:
 https://deskthority.net/wiki/images/7/75/Apple_M0116_full.jpg
 ```
                    ,--------.
@@ -139,8 +139,9 @@ https://deskthority.net/wiki/images/7/75/Apple_M0116_full.jpg
 `---------------------------------------------------------'  `---------------'
 ```
 
-## M0118:
+## Apple M0118:
 https://deskthority.net/wiki/images/e/e3/Apple_M0118_top.jpg
+
 https://i.imgur.com/pJ9WoLk.jpg
 ```
                    ,--------.
@@ -204,8 +205,9 @@ https://deskthority.net/wiki/images/8/87/NeXT_ADB_keyboard.jpg
                    |_________37__________|
 ```
 
-NeXT German:
+## NeXT German:
 https://i.imgur.com/N0Z8LgE.jpg
+
 https://geekhack.org/index.php?topic=14290.msg2998949#msg2998949
 ```
 ,-----------------------------------------------------------.   -   -   -   ,---------------.
