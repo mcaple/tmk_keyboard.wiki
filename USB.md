@@ -2,8 +2,17 @@
 https://www.usb.org/documents
 
 # HID Report Dump
+```
+usbhid-dump -eall -t10000 -d feed:caaa
+005:017:000:STREAM             1609920650.369302
+ 00 00 04 00 00 00 00 00
 
-    usbhid-dump -eall -t10000 -d feed:caaa
+005:017:000:STREAM             1609920650.489261
+ 00 00 00 00 00 00 00 00
+
+005:017:000:STREAM             1609920650.721188
+ 00 00 04 00 00 00 00 00
+```
 
 # Wireshark USB capture
 https://wiki.wireshark.org/CaptureSetup/USB
