@@ -1,6 +1,10 @@
 # Specification
 https://www.usb.org/documents
 
+# HID Report Dump
+
+    usbhid-dump -eall -t10000 -d feed:caaa
+
 # Wireshark USB capture
 https://wiki.wireshark.org/CaptureSetup/USB
 
