@@ -140,3 +140,6 @@ https://gist.github.com/tmk/e7d294052ac864b47c3f0cf1962b24c8
 
 ## Varmilo MA109C - EC Switch Keyboard
 https://gist.github.com/tmk/3e7af2b10b162b9eea853871918a0a2d
+
+## Varmilo VA87
+https://geekhack.org/index.php?topic=110250.0
