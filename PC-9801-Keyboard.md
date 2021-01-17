@@ -7,7 +7,7 @@
 
 # Inhibiting key repeating
 You can inhibit some keyboards to repeat key with two-byte command: 0x9C 0x70.
-- [PC-9801 to PS/2 Keyboard Adaptor 'GKA-98AT' Ver1.28](http://www.tsp.ne.jp/~sawada/mago/src/gka98at.asm)
+- [PC-9801 to PS/2 Keyboard Adaptor 'GKA-98AT' Ver1.28(asm code)](http://www.tsp.ne.jp/~sawada/mago/src/gka98at.asm)
 
 This inhibiting feature seems to be supported only by newer keyboards.
 - https://ixsvr.dyndns.org/usb2pc98#i-6
