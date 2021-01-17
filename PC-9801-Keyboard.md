@@ -14,7 +14,10 @@ This inhibiting feature seems to be supported only by newer keyboards.
 
 # Keyboards
 - [NEC PC-9801-98-S02 楽々キーボード - raku raku keyboard](https://deskthority.net/photos-f62/nec-pc-9801-98-s02-t5212.html)
+- [NEC FC-9801-KB6](https://github.com/tmk/tmk_keyboard/issues/666)
+- NEC PC-9801V Keyboard
+- Digital Wave Dboard sono1
 
-
-# Conveters
-- https://www.okqubit.net/kbd98usb/
+# Other Conveters
+- [PC-9801キーボード→USB 変換器](https://www.okqubit.net/kbd98usb/)
+- [GKA-98AT](http://www.tsp.ne.jp/~sawada/mago/c_gka98at.htm)
