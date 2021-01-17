@@ -2,7 +2,8 @@
 - [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
 - [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
 - [Keyboard Interface & Commands](http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt)
-
+- [Scan Codes](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n167)
+- [Scan Codes(Win, App)](https://ixsvr.dyndns.org/wp-content/uploads/2020/10/PC-9821W_CODE.png)
 
 # Inhibiting key repeating
 You can inhibit some keyboards to repeat key with two-byte command: 0x9C 0x70.
