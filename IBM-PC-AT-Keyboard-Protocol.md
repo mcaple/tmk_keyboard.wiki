@@ -638,12 +638,14 @@ http://www.seasip.info/VintagePC/ibm_6110344.html
 
 # Weirdness
 ## Zenith Z-150 AT
-This works with Monoprice PS/2 Converter while not with other converters and many of PC ports.
+This keyboard's compatibility to AT protocol seems to be very bad.
+It works somewhat with some converter or PS/2 port on PC while not at all with others. 
+
 See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-beige) above. Its stop bit is obvious violation of IBM AT protocol.
 
 ### TMK IBMPC Converter
-The converter can read scan code from the keyboard without problem but it fails to send commands.
-Sending commands 'F2'(read ID) makes the keyboard stopped working after that, while 'ED' doesn't prevent.
+The converter can read scan code from the keyboard without problem but it fails to send commands when lock indicator is updated.
+~~Sending commands 'F2'(read ID) makes the keyboard stopped working after that, while 'ED' doesn't prevent.~~
 
 - https://geekhack.org/index.php?topic=103648.msg2896146#msg2896146
 - https://geekhack.org/index.php?topic=103648.msg2896196#msg2896196
