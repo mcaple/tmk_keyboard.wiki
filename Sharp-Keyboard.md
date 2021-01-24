@@ -8,4 +8,5 @@ http://www.x1center.org/resource/x1kbd.pdf
 
 https://kyouichisato.blogspot.com/2014/07/sharp-x1-ps2.html
 
-# MZ
+# MZ-2500
+http://www.maroon.dti.ne.jp/youkan/mz2500/kbd.html
