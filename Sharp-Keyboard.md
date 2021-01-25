@@ -1,4 +1,6 @@
 # X68000
+https://archive.org/details/X68000_488/page/n169/mode/2up
+
 https://github.com/tmk/tmk_keyboard/tree/master/converter/x68k_usb
 
 https://kyoutan.jpn.org/uts/pc/pic/x68key2/
