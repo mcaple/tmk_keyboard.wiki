@@ -191,7 +191,7 @@ Receive Data(Z-150 AT):
 
 https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf
 
-http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
+https://web.archive.org/web/20201112031338/download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
 
 0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 2 and 3 while 0xFF does in scan code set 1. (P.199/4-48)
 The system defaults to scan set 2, but can be switched to set 1 or set 3. (p.200)
