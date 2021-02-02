@@ -167,23 +167,37 @@ Note that **stop bit is low and this is clearly violation of IBM AT protocol**.
 https://geekhack.org/index.php?topic=103648.msg2895701#msg2895701
 
 ```
-Receive Data(Normal AT):                                                                                               
-                                                                                                                       
+Receive Data
+    Normal:                                                                                                                                                                                                                 
         ____ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A _ B _____                                                           
     CLK     \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/                                                                
         ___     ___ ___ ___ ___ ___ ___ ___ ___ ___ ________                                                           
     DAT    \___/___X___X___X___X___X___X___X___X___/                                                                   
              S   0   1   2   3   4   5   6   7   P   S                                                                 
 
-Receive Data(Z-150 AT):
-
+    Z-150 AT:
         ____ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A _ B _____                                                           
     CLK     \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/                                                                
         ___     ___ ___ ___ ___ ___ ___ ___ ___ ___     ___                                                            
     DAT    \___/___X___X___X___X___X___X___X___X___\___/                                                               
-             S   0   1   2   3   4   5   6   7   P   S*                                                                
-                                                                                                                       
-    - Stop bit is Lo(0)
+             S   0   1   2   3   4   5   6   7   P   S*                                                                                                                                                                                 
+    * Stop bit is Lo(0)
+
+Sending Data
+    Normal:
+        __      _ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A _ B ____
+    CLK   \____/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/
+        ______     ___ ___ ___ ___ ___ ___ ___ ___ _______   ___
+    DAT       \___/___X___X___X___X___X___X___X___X___/   \_/
+                S   0   1   2   3   4   5   6   7   P   S  ACK
+
+    Z-150 AT:
+        __      _ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A ________
+    CLK   \____/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/
+        ______     ___ ___ ___ ___ ___ ___ ___ ___ _____________
+    DAT       \___/___X___X___X___X___X___X___X___X___/  
+                S   0   1   2   3   4   5   6   7   P   S  *
+    * No clock pulse for ACK by host.
 ```
 
 # Keyboard Scan Codes
