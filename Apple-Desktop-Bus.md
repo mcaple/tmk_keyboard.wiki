@@ -7,8 +7,8 @@ This converts Apple ADB keyboard/mouse protocol to USB, you can use it to plug o
 - Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
 
 
-Addressing
-==========
+Address Resolution
+==================
 - ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
 - TMK implementation: https://github.com/tmk/tmk_keyboard/blob/master/converter/adb_usb/matrix.c
 
