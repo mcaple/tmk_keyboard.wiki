@@ -63,6 +63,18 @@ millisecond reset pulse. Your application should never send the SendReset comman
 
 
 ### Address
+|Addr|Description|
+|----|-----------|
+|0|Reserved|
+|1|Dongle|
+|2|keyboard|
+|3|Mouse|
+|4|Tablet|
+|5|Reserved|
+|6|Reserved|
+|7|Appliance|
+|8-15|Soft Address|
+
 ### Handler ID
 |ID|Description|
 |--|-----------|
