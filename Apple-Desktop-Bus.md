@@ -59,6 +59,22 @@ http://ww1.microchip.com/downloads/en/AppNotes/00591b.pdf
 ```
 
 
+Pinouts
+------
+```
+ADB female socket from the front:
+
+ 4o  o3  
+2o    o1
+   ==    
+
+1: Data
+2: Power SW(low when press Power key)
+3: Vcc(5V)
+4: GND
+```
+
+
 Scan codes
 ==========
 
