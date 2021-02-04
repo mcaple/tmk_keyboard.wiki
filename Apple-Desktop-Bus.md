@@ -115,7 +115,7 @@ Communication
     ____            __              _____ __                 ____
         ____________  ||||||||||||__     _  |||||||||||||||__
 
-        |800us     |  |7 Command 0|  |   |  |15-64  Data  0|Stopbit(0)
+        |800us     |  |7 Command 0|  |   |  |15-63  Data  0|Stopbit(0)
         +Attention |              |  |   +Startbit(1)
                    +Startbit(1)   |  +Tlt(140-260us)
                                   +stopbit(0)
