@@ -1,3 +1,10 @@
+TMK ADB-USB Conveter
+====================
+This converts Apple ADB keyboard/mouse protocol to USB, you can use it to plug old ADB keyboard/mouse into modern computer.
+
+- Source code: https://github.com/tmk/tmk_keyboard/tree/master/converter/adb_usb
+- Discussion: http://geekhack.org/showwiki.php?title=Island:14290
+- Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
 
 
 Protocol
