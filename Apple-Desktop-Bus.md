@@ -311,6 +311,7 @@ Service request(5-17)
 - http://developer.apple.com/legacy/mac/library/documentation/mac/pdf/Devices/ADB_Manager.pdf
 ### Apple IIgs Hardware Reference
 #### 1989 Second Edition [Chapter 6 p.121]
+- https://archive.org/details/Apple_IIgs_Hardware_Reference_HiRes/page/n144/mode/2up
 - ftp://ftp.apple.asimov.net/pub/apple_II/documentation/hardware/machines/Apple%20IIgs%20Hardware%20Reference.pdf
 - http://www.novasar.com/files/GSHARDWAREREF.pdf
 #### 21 Nov, 1986 [Chapter 7 p.141]
