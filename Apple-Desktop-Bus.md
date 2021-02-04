@@ -219,6 +219,14 @@ Commands
      | +-----------------------------   Exceptional event(alwyas 1 if not used)
      +-------------------------------   0
 
+#### Keyboard Handle ID
+    Apple Standard Keyboard M0116:      0x01
+    Apple Extended Keyboard M0115:      0x02
+    Apple Extended Keyboard II M3501:   0x02
+    Apple Adjustable Keybaord:          0x10
+
+http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
+
 
 
 Scan codes
