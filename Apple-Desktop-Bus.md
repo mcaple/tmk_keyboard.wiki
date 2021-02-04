@@ -149,7 +149,7 @@ Communication
     Device can request to send at commad(Global only?) stop bit.
     Requesting device keeps low for 140-260us at stop bit of command.
 
-### Talk and Service Request
+### Service Request
 ```
 Command:
 ......._     ______________________    ___ ............_     -------
@@ -176,12 +176,15 @@ Command |  Service Request  |      |  |   | Data bytes  |   |
 Command |  Service Request  |
 ........|___________________|
         |stop0 |
+
+/*
 This can be happened?
 ......._     ______________________    ___ ............_                   -----
         |   |                      |  |   |             |    140-260      |
 Command |   |                      |  |   | Data bytes  | Service Request |
 ........|___|  |     140-260       |__|   |_............|_________________|
         |stop0 | Tlt Stop-to-Start |start1|             |stop0 |
+*/
     
 "Service requests are issued by the devices during a very specific time at the
 end of the reception of the command packet.
@@ -191,9 +194,8 @@ the 65 µs of the Stop Bit’s low time and maintain the line low for a total of
 "A device sends a Service Request signal by holding the bus low during the low
 portion of the stop bit of any command or data transaction. The device must lengthen
 the stop by a minimum of 140 uS beyond its normal duration, as shown in Figure 8-15."
-http://ww1.microchip.com/downloads/en/AppNotes/00591b.pdf
 ```
-
+http://ww1.microchip.com/downloads/en/AppNotes/00591b.pdf
 
 
 Commands
