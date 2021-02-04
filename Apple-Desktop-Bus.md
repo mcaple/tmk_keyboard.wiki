@@ -486,15 +486,11 @@ Pinouts
 -------
 ```
 ADB female socket from the front:
-
- 4o  o3  
-2o    o1
-   ==    
-
-1: Data
-2: Power SW(low when press Power key)
-3: Vcc(5V)
-4: GND
+  ,--_--.
+ / o4 3o \      1: DATA
+| o2   1o |     2: PSW(Power SW)
+ -  ===  -      3: VCC
+  `-___-'       4: GND
 ```
 
 
