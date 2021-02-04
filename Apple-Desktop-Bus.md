@@ -238,9 +238,12 @@ http://lxr.free-electrons.com/source/drivers/macintosh/adbhid.c?v=4.4#L802
 
 Scan codes
 ==========
+<details><summary>Click</summary>
 
 Unimap Default Mapping
 ----------------------
+<details><summary>Click</summary>
+
 ```
 ,---.   .---------------. ,---------------. ,---------------. ,-----------.             ,---.
 |Esc|   |F1 |F2 |F3 |F4 | |F5 |F6 |F7 |F8 | |F9 |F10|F11|F12| |PrS|ScL|Pau|             |F24|
@@ -274,8 +277,11 @@ Unimap Default Mapping
 Not used: F14, F15, F21, F22, KP_EQUAL
 Not mapped: 0x46, 0x4D, 0x6C, 0x70 
 ```
+</details>
 
 ## Apple Extended Keyboard M0115:
+<details><summary>Click</summary>
+
 https://deskthority.net/wiki/images/1/1a/Apple_M0115_top.jpg
 ```
 ,---.   .---------------. ,---------------. ,---------------. ,-----------.             ,---.
@@ -309,8 +315,11 @@ https://deskthority.net/wiki/images/1/1a/Apple_M0115_top.jpg
 `-----------------------------------------------------------' `-----------' `---------------'
 * Power key scan code 7F7F is translated into 7F by TMK converter
 ```
+</details>
 
 ## Apple Extended Keyboard II ISO specific keys:
+<details><summary>Click</summary>
+
 https://user-images.githubusercontent.com/6669125/32100612-b973cdb0-bb14-11e7-86de-0794e77eec66.png
 ```
 ,-----------------------------------------------------------.
@@ -332,8 +341,11 @@ https://user-images.githubusercontent.com/6669125/32100612-b973cdb0-bb14-11e7-86
     0A->32: GRAVE
     2A->70: NONUS_HASH
 ```
+</details>
 
 ## Apple Adjustable Keyboard Media keys:
+<details><summary>Click</summary>
+
 https://deskthority.net/wiki/images/6/64/Apple_Adjustable_front.JPG
 ```
 Scan codes from Appliance address 7 are translated onto Unimap:
@@ -342,8 +354,11 @@ Scan codes from Appliance address 7 are translated onto Unimap:
     4A: Mute        (01 before translation)
     42: Mic         (00 before translation)
 ```
+</details>
 
 ## Apple M0116:
+<details><summary>Click</summary>
+
 https://deskthority.net/wiki/images/7/75/Apple_M0116_full.jpg
 ```
                    ,--------.
@@ -376,8 +391,11 @@ https://deskthority.net/wiki/images/7/75/Apple_M0116_full.jpg
 | 39| 3A|  37  | 32|      31          | 2A| 3B| 3C| 3D| 3E|  |    52 | 41|   |
 `---------------------------------------------------------'  `---------------'
 ```
+</details>
 
 ## Apple M0118:
+<details><summary>Click</summary>
+
 https://deskthority.net/wiki/images/e/e3/Apple_M0118_top.jpg
 
 https://i.imgur.com/pJ9WoLk.jpg
@@ -415,8 +433,11 @@ https://i.imgur.com/pJ9WoLk.jpg
     32->0A: NONUS_BACKSLASH
     2A->70: NONUS_HASH
 ```
+</details>
 
 ## NeXT ANSI:
+<details><summary>Click</summary>
+
 https://deskthority.net/wiki/images/8/87/NeXT_ADB_keyboard.jpg
 ```
 ,-----------------------------------------------------------.   -   -   -   ,---------------.
@@ -445,8 +466,11 @@ https://deskthority.net/wiki/images/8/87/NeXT_ADB_keyboard.jpg
 `-----------------------------------------------------------' `-----------' `---------------'
                    |_________37__________|
 ```
+</details>
 
 ## NeXT German:
+<details><summary>Click</summary>
+
 https://i.imgur.com/N0Z8LgE.jpg
 
 https://geekhack.org/index.php?topic=14290.msg2998949#msg2998949
@@ -478,6 +502,10 @@ https://geekhack.org/index.php?topic=14290.msg2998949#msg2998949
                    |_________37__________|
 * No need to swap 0A and 32 for NeXT
 ```
+</details>
+
+</details>
+
 
 
 Hardware
