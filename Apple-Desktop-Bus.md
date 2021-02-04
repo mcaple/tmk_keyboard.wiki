@@ -7,8 +7,66 @@ This converts Apple ADB keyboard/mouse protocol to USB, you can use it to plug o
 - Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
 
 
+Addressing
+==========
+- ADB Manager: https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/ADB_Manager.pdf
+- TMK implementation: https://github.com/tmk/tmk_keyboard/blob/master/converter/adb_usb/matrix.c
+
+## Device Scan
+At startup read Register3 from all address of 0 to 15 with `device_scan()`.
+
+## Keyboard
+Check default address for keyboard 2 in `matrix_init()`.
+
+1. Get Handler ID and info from Register3 of Address2.
+2. Check the Handler ID 3 to support ISO layout.
+3. Try to set EXTENDED handler on Address2.
+4. Get and check Handler ID from Register7(Appliance) to support media key.
+
+## Mouse
+Check default address for mouse 3 with `mouse_init()` every 1 second.
+
+1. Get Handler ID and info from Register3 of Address3.
+2. Move device to temporary address 15 to setup device.
+3. Get Handler ID and info from Register3 of Address15.
+4. Setup device on the temporary address depending on Handler ID(CLASSIC1/CLASSIC2/EXTENDED/TURBO).
+5. Move device to poll address 10 to read data.
+
+
+Command
+-------
+### Talk
+The ADB Manager sends a Talk command to a device to fetch user input (or
+other data) from the device. The Talk command requests that a specified device send
+the contents of a specified device register across the bus. After the device sends the
+data from the specified register, the ADB Manager places the data into a buffer in
+RAM, which the ADB Manager makes available for use by device handlers or (in rare
+cases) applications. In the case of a Talk Register 0 command, the ADB device should
+respond to the ADB Manager only if it has new data to send. 
+### Listen
+The ADB Manager sends a Listen command to a device to instruct it to
+prepare to receive additional data. The Listen command indicates which data register
+is to receive the data. After sending a Listen command, the ADB Manager then
+transfers data from a buffer in RAM to the device. The device must overwrite the
+existing contents of the specified register with the new data.
+### Flush
+The ADB Manager sends a Flush command to a device to force it to flush any
+existing user-input data from a specified device register. The device should prepare
+itself to receive any further input from the user. 
+### SendReset
+The ADB Manager uses a SendReset command to force all devices on
+the bus to reset themselves to their startup states. Each device should clear any of its
+pending device actions and prepare to accept new ADB commands and user input
+data immediately. Note that the ADB device does not actually receive the SendReset
+command but recognizes that it should reset itself when the bus is driven low by the 3
+millisecond reset pulse. Your application should never send the SendReset command.
+
+
+
 Protocol
 ========
+- Code: https://github.com/tmk/tmk_keyboard/blob/master/tmk_core/protocol/adb.c
+
 Bit Cell
 --------
     bit cell time: 70-130us
