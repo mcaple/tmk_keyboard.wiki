@@ -1,5 +1,19 @@
+
+
 Protocol
 ========
+## Bit Cell
+```
+|<- bit_cell_max(130) ->|
+|        |<-   lo     ->| 
+|        |       |<-hi->|
+          _______    
+|        |       |  
+| 130-lo | lo-hi |
+|________|       |
+```
+
+## Talk and Service Request
 ```
 Command:
 ......._     ______________________    ___ ............_     -------
@@ -287,3 +301,30 @@ https://geekhack.org/index.php?topic=14290.msg2998949#msg2998949
                    |_________37__________|
 * No need to swap 0A and 32 for NeXT
 ```
+
+Resources
+=========
+### ADB - The Untold Story: Space Aliens Ate My Mouse
+- http://developer.apple.com/legacy/mac/library/#technotes/hw/hw_01.html
+### ADB Manager
+Service request(5-17)
+- http://developer.apple.com/legacy/mac/library/documentation/mac/pdf/Devices/ADB_Manager.pdf
+### Apple IIgs Hardware Reference
+#### 1989 Second Edition [Chapter 6 p.121]
+- ftp://ftp.apple.asimov.net/pub/apple_II/documentation/hardware/machines/Apple%20IIgs%20Hardware%20Reference.pdf
+- http://www.novasar.com/files/GSHARDWAREREF.pdf
+#### 21 Nov, 1986 [Chapter 7 p.141]
+- http://www.goldstarsoftware.com/applesite/Documentation/AppleIIgsHardwareReferenceManual.PDF
+### ADB Keycode
+- [Inside Macintosh volume V, pages 191-192]
+- http://72.0.193.250/Documentation/macppc/adbkeycodes/
+- http://m0115.web.fc2.com/m0115.jpg
+- http://www.opensource.apple.com/source/IOHIDFamily/IOHIDFamily-421.18.3/IOHIDFamily/Cosmo_USB2ADB.c
+### ADB Signaling
+- http://kbdbabel.sourceforge.net/doc/kbd_signaling_pcxt_ps2_adb.pdf
+### ADB Overview & History
+- http://en.wikipedia.org/wiki/Apple_Desktop_Bus
+### Microchip Application Note: ADB device(with code for PIC16C)
+- http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1824&appnote=en011062
+### AVR ATtiny2131 ADB to PS/2 converter(Japanese)
+- http://hp.vector.co.jp/authors/VA000177/html/KeyBoardA5DEA5CBA5A2II.html
