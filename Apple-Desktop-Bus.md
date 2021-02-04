@@ -62,6 +62,15 @@ command but recognizes that it should reset itself when the bus is driven low by
 millisecond reset pulse. Your application should never send the SendReset command.
 
 
+### Address
+### Handler ID
+|ID|Description|
+|--|-----------|
+|FF|Self Test|
+|FE|Change address if no collision|
+|FD|Change address if activated|
+|00|Change address and field|
+
 
 Protocol
 ========
