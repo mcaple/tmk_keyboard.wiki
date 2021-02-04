@@ -25,20 +25,24 @@ Bit Cell
 
     bit0:
        70us bit cell:
-         ____________~~~~~~
+                     ______
+         ____________
          42-49        21-28
 
        130us bit cell:
-         ____________~~~~~~
+                     ______
+         ____________
          78-91        39-52
 
     bit1:
        70us bit cell:
-         ______~~~~~~~~~~~~
+               ____________
+         ______
          21-28        42-49
 
        130us bit cell:
-         ______~~~~~~~~~~~~
+               ____________
+         ______
          39-52        78-91
 
 [from Apple IIgs Hardware Reference Second Edition p.136](https://archive.org/details/Apple_IIgs_Hardware_Reference_HiRes/page/n159/mode/2up)
@@ -50,8 +54,8 @@ Communication
     See "Resources" for detail.
 
     Signaling:
-
-    ~~~~____________~~||||||||||||__~~~~~_~~|||||||||||||||__~~~~
+    ____            __              _____ __                 ____
+        ____________  ||||||||||||__     _  |||||||||||||||__
 
         |800us     |  |7 Command 0|  |   |  |15-64  Data  0|Stopbit(0)
         +Attention |              |  |   +Startbit(1)
@@ -59,11 +63,11 @@ Communication
                                   +stopbit(0)
 
     Bit cells:
-
-    bit0: ______~~~
+                ___
+    bit0: ______
           65    :35us
-
-    bit1: ___~~~~~~
+             ______
+    bit1: ___
           35 :65us
 
     bit0 low time: 60-70% of bit cell(42-91us)
