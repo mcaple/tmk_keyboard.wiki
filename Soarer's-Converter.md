@@ -123,6 +123,8 @@ The keybaord is not compliant to AT protocol due to its weird stop bit(0).
 
 https://geekhack.org/index.php?topic=103648.msg2895781#msg2895781
 
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-at
+
 ## Focus FK-2001
 People have reported mixed results with this keyboard.
 
