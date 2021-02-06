@@ -2,9 +2,6 @@
 - http://bitsavers.org/pdf/ibm/pc/at/
 - http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
-## IBM 84-key Model F (AT) keyboard ROM
-- http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_AT_INTERN.TEXT
-- http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20ROM%20disassemblies.html
 
 
 # Protocol
@@ -138,7 +135,7 @@ Mode Indicators) have been sent and acknowledged, and the
 value byte has been sent but the response is invalid or has a parity
 error, the system will resend both the command and the value
 byte. 
-</p></details>
+
 
 
 ## Waveform
@@ -156,18 +153,22 @@ https://geekhack.org/index.php?topic=62168.msg1469247#msg1469247
 
 ### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_ps2.png)
+
 http://www.kbdbabel.org/
 
 
 ### TechRef
 ![](https://i.imgur.com/qXJTNjH.png)
 ![](https://i.imgur.com/Ef8EpIy.png)
+
 http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
 
 
 ### Zenith Z-150 beige
 0xAA(BAT OK):
+
 ![](https://i.imgur.com/wjYVM0V.png)
+
 Note that **stop bit is low and this is clearly violation of IBM AT protocol**.
 
 https://geekhack.org/index.php?topic=103648.msg2895701#msg2895701
@@ -207,256 +208,6 @@ Sending Data
 ```
 See this for error when sending command.
 https://github.com/tmk/tmk_keyboard/issues/661
-</p></details>
-
-
-
-# Keyobard Interface
-## Connector
-### AT - DIN 5P 180°, SDL
-![](https://i.imgur.com/uByYgbv.png?1)
-
-p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-### PS/2 - Mini-DIN 6P
-![](https://i.imgur.com/0vD4YIv.png)
-
-(Mini-DIN 6P Socket)
-http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
-
-### Terminal - DIN 5P 240°, RJ45 8P5C
-- http://www.seasip.info/VintagePC/ibm_1390876.html (DIN 5P Plug)
-- http://www.kbdbabel.org/conn/kbd_connector_ibm3179_318x_319x.png (DIN 5P Socket)
-- http://www.kbdbabel.org/conn/kbd_connector_ibmterm.png (RJ45 Socket)
-
-## Host side
-![](https://i.imgur.com/hX4YUTN.png)
-p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-![](https://i.imgur.com/xmvGaDz.png)
-
-p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-![](https://i.imgur.com/4XbSv3o.png)
-
-p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
-
-## Keyboard side
-### 101-key
-![](https://i.imgur.com/47KsLSL.png)
-p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-### 84-key
-![](https://i.imgur.com/xqBwyMd.png)
-http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
-
-
-
-
-
-# Keyboard Scan Codes
-'Keyboard Scan Code Specification Appendix A' of Microsoft gives really details for Sanc Code Set 1 and 2.
-
-https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf
-
-https://web.archive.org/web/20201112031338/download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
-
-0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 2 and 3 while 0xFF does in scan code set 1. (P.199/4-48)
-The system defaults to scan set 2, but can be switched to set 1 or set 3. (p.200)
-
-http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-## Translation to Set 1 of i8042
-```
-|SC|00|01|02|03|04|05|06|07|08|09|0a|0b|0c|0d|0e|0f|
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|00|ff|43|41|3f|3d|3b|3c|58|64|44|42|40|3e|0f|29|59|
-|10|65|38|2a|70|1d|10|02|5a|66|71|2c|1f|1e|11|03|5b|
-|20|67|2e|2d|20|12|05|04|5c|68|39|2f|21|14|13|06|5d|
-|30|69|31|30|23|22|15|07|5e|6a|72|32|24|16|08|09|5f|
-|40|6b|33|25|17|18|0b|0a|60|6c|34|35|26|27|19|0c|61|
-|50|6d|73|28|74|1a|0d|62|6e|3a|36|1c|1b|75|2b|63|76|
-|60|55|56|77|78|79|7a|0e|7b|7c|4f|7d|4b|47|7e|7f|6f|
-|70|52|53|50|4c|4d|48|01|45|57|4e|51|4a|37|49|46|54|
-|80|80|81|82|41|54|85|86|87|88|89|8a|8b|8c|8d|8e|8f|
-|90|90|91|92|93|94|95|96|97|98|99|9a|9b|9c|9d|9e|9f|
-|a0|a0|a1|a2|a3|a4|a5|a6|a7|a8|a9|aa|ab|ac|ad|ae|af|
-|b0|b0|b1|b2|b3|b4|b5|b6|b7|b8|b9|ba|bb|bc|bd|be|bf|
-|c0|c0|c1|c2|c3|c4|c5|c6|c7|c8|c9|ca|cb|cc|cd|ce|cf|
-|d0|d0|d1|d2|d3|d4|d5|d6|d7|d8|d9|da|db|dc|dd|de|df|
-|e0|e0|e1|e2|e3|e4|e5|e6|e7|e8|e9|ea|eb|ec|ed|ee|ef|
-|f0|--|f1|f2|f3|f4|f5|f6|f7|f8|f9|fa|fb|fc|fd|fe|ff|
-```
-https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
-
-0x7F(SysRq on Zenith Z-150 AT) and 0x84(SysRq, Alt+PrtSc) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1.
-
-https://geekhack.org/index.php?topic=103648.msg2897404#msg2897404
-
-0x02(not used) and 0x83(F7) of CS2 are translated into 0x41(F7) of CS1.
-
-
-
-
-## Translation to HID usages of Microsoft
-Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
-
-## Scan Code Set 1
-
-### IBM XT 83-key
-![](https://www.seasip.info/VintagePC/Images/1501105_keytops.svg)
-![](https://www.seasip.info/VintagePC/Images/1501105_xlated.svg)
-https://www.seasip.info/VintagePC/ibm_1501105.html
-</p></details>
-
-## Scan Code Set 2
-
-The break code consists of
-2 bytes, the first of which is the break code prefix, hex F0; the
-second byte is the same as the make scan code for that key.
-
-### Exceptional Key Handling
-
-https://github.com/tmk/tmk_keyboard/blob/c6a6049bc85609b05a6502dbbed524d669b2b7a5/converter/ibmpc_usb/ibmpc_usb.c#L605-L668
-
-### System Request and Print Screen
-The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84.
-
-https://en.wikipedia.org/wiki/System_request
-
-### IBM AT 84-key
-As the page below refers, this is completely subset of Code Set 3 in terms of key positions including hidden keys. It is correspond to Code Set 2 in terms of key ledgends. It may be straight to handle this as Code Set 3.
-![](https://www.seasip.info/VintagePC/Images/6450225.svg)
-![](https://www.seasip.info/VintagePC/Images/6450225_raw.svg)
-https://www.seasip.info/VintagePC/ibm_6450225.html
-
-### IBM 102-key
-![](https://www.seasip.info/VintagePC/Images/1391406_keytops.svg)
-![](https://www.seasip.info/VintagePC/Images/1391406_raw2.svg)
-https://www.seasip.info/VintagePC/ibm_1391406.html
-
-### Universal 128-key
-This is colleciton of common scan codes form variaous available resources.
-```
-Scan Code Set 2:
-        ,-----------------------------------------------.
-        |F13|F14|F15|F16|F17|F18|F19|F20|F21|F22|F23|F24|
-,---.   |-----------------------------------------------|     ,-----------.     ,-----------.
-|Esc|   |F1 |F2 |F3 |F4 |F5 |F6 |F7 |F8 |F9 |F10|F11|F12|     |PrS|ScL|Pau|     |VDn|VUp|Mut|
-`---'   `-----------------------------------------------'     `-----------'     `-----------'
-,-----------------------------------------------------------. ,-----------. ,---------------.
-|  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|JPY|Bsp| |Ins|Hom|PgU| |NmL|  /|  *|  -|
-|-----------------------------------------------------------| |-----------| |---------------|
-|Tab  |  Q|  W|  E|  R|  T|  Y|  U|  I|  O|  P|  [|  ]|  \  | |Del|End|PgD| |  7|  8|  9|  +|
-|-----------------------------------------------------------| `-----------' |---------------|
-|CapsL |  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '| ^a|Entr|               |  4|  5|  6|KP,|
-|-----------------------------------------------------------|     ,---.     |---------------|
-|Shft|  <|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| RO|Shift |     |Up |     |  1|  2|  3|Ent|
-|-----------------------------------------------------------| ,-----------. |---------------|
-|Ctl|Gui|Alt|MHEN|     Space      |HENK|KANA|Alt|Gui|App|Ctl| |Lef|Dow|Rig| |  #|  0|  .|KP=|
-`-----------------------------------------------------------' `-----------' `---------------'
-
-        ,-----------------------------------------------.
-        | 08| 10| 18| 20| 28| 30| 38| 40| 48| 50| 57| 5F|
-,---.   |-----------------------------------------------|     ,-----------.     ,-----------.
-| 76|   | 05| 06| 04| 0C| 03| 0B| 83| 0A| 01| 09| 78| 07|     |+7C| 7E|+77|     |*21|*32|*23|
-`---'   `-----------------------------------------------'     `-----------'     `-----------'
-,-----------------------------------------------------------. ,-----------. ,---------------.
-| 0E| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55| 6A| 66| |*70|*6C|*7D| | 77|*4A| 7C| 7B|
-|-----------------------------------------------------------| |-----------| |---------------|
-| 0D  | 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 54| 5B|  5D | |*71|*69|*7A| | 6C| 75| 7D| 79|
-|-----------------------------------------------------------| `-----------' |---------------|
-| 58   | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| ^a| 5A |               | 6B| 73| 74| 6D|
-|-----------------------------------------------------------|     ,---.     |---------------|
-| 12 | 61| 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A| 51|  59  |     |*75|     | 69| 72| 7A|*5A|
-|-----------------------------------------------------------| ,-----------. |---------------|
-| 14|*1F| 11| 67 |     29         | 64 | 13 |*11|*27|*2F|*14| |*6B|*72|*74| | 68| 70| 71| 63|
-`-----------------------------------------------------------' `-----------' `---------------'
-*: E0-prefixed codes
-+: Special codes sequence
-^a: ISO hash key uses identical scancode 5D to US backslash.
-51, 63, 68, 6A, 6D: Hidden keys in IBM model M [6]
-```
-
-### SKIDATA2-DE(KCX50BK02-DE) by TIPRO
-https://gist.github.com/tmk/22b381c13f9a87b2e314d4caf578ac8d
-
-### Cherry G80-2551 in Code Set 2
-The keyobard stars up with Code Set 2 and can be switched to Code Set 3.
-
-https://geekhack.org/index.php?topic=103648.msg2894275#msg2894275
-
-https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
-</p></details>
-
-## Scan Code Set 3
-
-The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
-second byte is the same as the make scan code for that key.
-
-http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
-
-### IBM Terminal 122-key
-![](https://www.seasip.info/VintagePC/Images/6110344_keytops.svg)
-![](https://www.seasip.info/VintagePC/Images/6110344_raw.svg)
-https://www.seasip.info/VintagePC/ibm_6110344.html
-https://www.seasip.info/VintagePC/ibm_1390876.html
-
-### G80-3600 and SKIDATA2-DE in Code Set 3
-Japanese specific keys and extra keys of modern PC keyboard
-
-|Key|Code|
-|-|-|
-|無変換(Japanese Muhenkan)|85|
-|変換(Japanese Henkan)|86|
-|ひらがな|87|
-|LGUI|8B|
-|RGUI|8C|
-|Application|8D|
-
-### G80-2551 in Code Set 3
-The keyboard can be switch to Scan Code Set 3 with 'Select Alternate Scan Codes'command (F0 03).
-```
-              ,-----------------------------------------------.
-              | 08| 10| 18| 20| 28| 30| 38| 40| 48| 50| 57| 5F|
-              |-----------------------------------------------|
-              | 07| 0F| 17| 1F| 27| 2F| 37| 3F| 47| 4F| 56| 5E|
-              `-----------------------------------------------'
-,-------. ,-----------------------------------------------------------. ,-----------. ,---------------.
-| 05| 06| | 0E| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55| 5D| 66| | 67| 6E| 6F| | 76| 77| 7E| 84|
-|-------| |-----------------------------------------------------------| |-----------| |---------------|
-| 04| 0C| | 0D  | 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 54| 5B|     | | 64| 65| 6D| | 6C| 75| 7D| 7C|
-|-------| |------------------------------------------------------`    | |-----------| |---------------|
-| 03| 0B| | 14   | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| 53| 5A | |-26| 63|-25| | 6B| 73| 74| 7B|
-|-------| |-----------------------------------------------------------| |-----------| |---------------|
-| 83| 0A| | 12 | 13| 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A| 51|  59  | | 61| 62| 6A| | 69| 72| 7A| 79|
-|-------| |-----------------------------------------------------------| |-----------| |-----------|   |
-| 01| 09| | 11  |   |19  |        29                   |39  |   | 58  | |-16| 60|-1E| | 68| 70| 71|   |
-`-------' `-----'   `---------------------------------------'   `-----' `-----------' `---------------'
--: 0x80 prefixed(G80-2551 specific)
-```
-Its scan codes are identical to IBM 122-key terminal keyboard except for four extra key around cursors.
-
-https://geekhack.org/index.php?topic=103648.msg2894921#msg2894921
-
-https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
-</p></details>
-
-## IBM 5576 Scan Codes Set
-The 5576 keyboard supports special code sets.
-
-|Code Set|Description|
-|-|-|
-|1| without Japanese specific key support|
-|2| without Japanese specific key support|
-|3| All keys can be used|
-|81h| Code Set 1 with Japanese specific key support|
-|82h| Code Set 1 with Japanese specific key support|
-|8Ah| IBM 5550 compatible |
-
-https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
-</p></details>
-
 
 # Commands from the System
 The commands may be sent to the keyboard at any time. The keyboard will respond within 20 milliseconds, except when performing the basic assurance test (BAT), or executing a Reset
@@ -663,6 +414,257 @@ DIP Switch: 0000 0000
 http://www.seasip.info/VintagePC/ibm_6110344.html
 
 
+
+
+
+# Scan Codes
+'Keyboard Scan Code Specification Appendix A' of Microsoft gives really details for Sanc Code Set 1 and 2.
+
+https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf
+
+https://web.archive.org/web/20201112031338/download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/scancode.doc
+
+0x00 and 0xFF should not be used as scan code. 0x00 indicates error in scan code set 2 and 3 while 0xFF does in scan code set 1. (P.199/4-48)
+The system defaults to scan set 2, but can be switched to set 1 or set 3. (p.200)
+
+http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+
+## Scan Code Set 1
+
+### IBM XT 83-key
+![](https://www.seasip.info/VintagePC/Images/1501105_keytops.svg)
+![](https://www.seasip.info/VintagePC/Images/1501105_xlated.svg)
+https://www.seasip.info/VintagePC/ibm_1501105.html
+
+
+## Scan Code Set 2
+
+The break code consists of
+2 bytes, the first of which is the break code prefix, hex F0; the
+second byte is the same as the make scan code for that key.
+
+### Exceptional Key Handling
+
+https://github.com/tmk/tmk_keyboard/blob/c6a6049bc85609b05a6502dbbed524d669b2b7a5/converter/ibmpc_usb/ibmpc_usb.c#L605-L668
+
+### System Request and Print Screen
+The 'System Request' key(0x84) was introduced on IBM PC/AT 84-key and integrated into 'Print Screen' key later on Enhanced 101-key. Alt + 'Print Screen' generates scan code 0x84.
+
+https://en.wikipedia.org/wiki/System_request
+
+### IBM AT 84-key
+As the page below refers, this is completely subset of Code Set 3 in terms of key positions including hidden keys. It is correspond to Code Set 2 in terms of key ledgends. It may be straight to handle this as Code Set 3.
+
+![](https://www.seasip.info/VintagePC/Images/6450225.svg)
+![](https://www.seasip.info/VintagePC/Images/6450225_raw.svg)
+https://www.seasip.info/VintagePC/ibm_6450225.html
+
+### IBM 102-key
+![](https://www.seasip.info/VintagePC/Images/1391406_keytops.svg)
+![](https://www.seasip.info/VintagePC/Images/1391406_raw2.svg)
+https://www.seasip.info/VintagePC/ibm_1391406.html
+
+### Universal 128-key
+This is colleciton of common scan codes form variaous available resources.
+```
+Scan Code Set 2:
+        ,-----------------------------------------------.
+        |F13|F14|F15|F16|F17|F18|F19|F20|F21|F22|F23|F24|
+,---.   |-----------------------------------------------|     ,-----------.     ,-----------.
+|Esc|   |F1 |F2 |F3 |F4 |F5 |F6 |F7 |F8 |F9 |F10|F11|F12|     |PrS|ScL|Pau|     |VDn|VUp|Mut|
+`---'   `-----------------------------------------------'     `-----------'     `-----------'
+,-----------------------------------------------------------. ,-----------. ,---------------.
+|  `|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|JPY|Bsp| |Ins|Hom|PgU| |NmL|  /|  *|  -|
+|-----------------------------------------------------------| |-----------| |---------------|
+|Tab  |  Q|  W|  E|  R|  T|  Y|  U|  I|  O|  P|  [|  ]|  \  | |Del|End|PgD| |  7|  8|  9|  +|
+|-----------------------------------------------------------| `-----------' |---------------|
+|CapsL |  A|  S|  D|  F|  G|  H|  J|  K|  L|  ;|  '| ^a|Entr|               |  4|  5|  6|KP,|
+|-----------------------------------------------------------|     ,---.     |---------------|
+|Shft|  <|  Z|  X|  C|  V|  B|  N|  M|  ,|  .|  /| RO|Shift |     |Up |     |  1|  2|  3|Ent|
+|-----------------------------------------------------------| ,-----------. |---------------|
+|Ctl|Gui|Alt|MHEN|     Space      |HENK|KANA|Alt|Gui|App|Ctl| |Lef|Dow|Rig| |  #|  0|  .|KP=|
+`-----------------------------------------------------------' `-----------' `---------------'
+
+        ,-----------------------------------------------.
+        | 08| 10| 18| 20| 28| 30| 38| 40| 48| 50| 57| 5F|
+,---.   |-----------------------------------------------|     ,-----------.     ,-----------.
+| 76|   | 05| 06| 04| 0C| 03| 0B| 83| 0A| 01| 09| 78| 07|     |+7C| 7E|+77|     |*21|*32|*23|
+`---'   `-----------------------------------------------'     `-----------'     `-----------'
+,-----------------------------------------------------------. ,-----------. ,---------------.
+| 0E| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55| 6A| 66| |*70|*6C|*7D| | 77|*4A| 7C| 7B|
+|-----------------------------------------------------------| |-----------| |---------------|
+| 0D  | 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 54| 5B|  5D | |*71|*69|*7A| | 6C| 75| 7D| 79|
+|-----------------------------------------------------------| `-----------' |---------------|
+| 58   | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| ^a| 5A |               | 6B| 73| 74| 6D|
+|-----------------------------------------------------------|     ,---.     |---------------|
+| 12 | 61| 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A| 51|  59  |     |*75|     | 69| 72| 7A|*5A|
+|-----------------------------------------------------------| ,-----------. |---------------|
+| 14|*1F| 11| 67 |     29         | 64 | 13 |*11|*27|*2F|*14| |*6B|*72|*74| | 68| 70| 71| 63|
+`-----------------------------------------------------------' `-----------' `---------------'
+*: E0-prefixed codes
++: Special codes sequence
+^a: ISO hash key uses identical scancode 5D to US backslash.
+51, 63, 68, 6A, 6D: Hidden keys in IBM model M [6]
+```
+
+### SKIDATA2-DE(KCX50BK02-DE) by TIPRO
+https://gist.github.com/tmk/22b381c13f9a87b2e314d4caf578ac8d
+
+### Cherry G80-2551 in Code Set 2
+The keyobard stars up with Code Set 2 and can be switched to Code Set 3.
+
+https://geekhack.org/index.php?topic=103648.msg2894275#msg2894275
+
+https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
+
+
+## Scan Code Set 3
+The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
+second byte is the same as the make scan code for that key.
+
+http://www.mcamafia.de/pdf/ibm_hitrc11.pdf
+
+### IBM Terminal 122-key
+![](https://www.seasip.info/VintagePC/Images/6110344_keytops.svg)
+![](https://www.seasip.info/VintagePC/Images/6110344_raw.svg)
+https://www.seasip.info/VintagePC/ibm_6110344.html
+https://www.seasip.info/VintagePC/ibm_1390876.html
+
+### G80-3600 and SKIDATA2-DE in Code Set 3
+Japanese specific keys and extra keys of modern PC keyboard
+
+|Key|Code|
+|-|-|
+|無変換(Japanese Muhenkan)|85|
+|変換(Japanese Henkan)|86|
+|ひらがな|87|
+|LGUI|8B|
+|RGUI|8C|
+|Application|8D|
+
+### G80-2551 in Code Set 3
+The keyboard can be switch to Scan Code Set 3 with 'Select Alternate Scan Codes'command (F0 03).
+```
+              ,-----------------------------------------------.
+              | 08| 10| 18| 20| 28| 30| 38| 40| 48| 50| 57| 5F|
+              |-----------------------------------------------|
+              | 07| 0F| 17| 1F| 27| 2F| 37| 3F| 47| 4F| 56| 5E|
+              `-----------------------------------------------'
+,-------. ,-----------------------------------------------------------. ,-----------. ,---------------.
+| 05| 06| | 0E| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55| 5D| 66| | 67| 6E| 6F| | 76| 77| 7E| 84|
+|-------| |-----------------------------------------------------------| |-----------| |---------------|
+| 04| 0C| | 0D  | 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 54| 5B|     | | 64| 65| 6D| | 6C| 75| 7D| 7C|
+|-------| |------------------------------------------------------`    | |-----------| |---------------|
+| 03| 0B| | 14   | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| 53| 5A | |-26| 63|-25| | 6B| 73| 74| 7B|
+|-------| |-----------------------------------------------------------| |-----------| |---------------|
+| 83| 0A| | 12 | 13| 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A| 51|  59  | | 61| 62| 6A| | 69| 72| 7A| 79|
+|-------| |-----------------------------------------------------------| |-----------| |-----------|   |
+| 01| 09| | 11  |   |19  |        29                   |39  |   | 58  | |-16| 60|-1E| | 68| 70| 71|   |
+`-------' `-----'   `---------------------------------------'   `-----' `-----------' `---------------'
+-: 0x80 prefixed(G80-2551 specific)
+```
+Its scan codes are identical to IBM 122-key terminal keyboard except for four extra key around cursors.
+
+https://geekhack.org/index.php?topic=103648.msg2894921#msg2894921
+
+https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
+
+
+## IBM 5576 Scan Codes Set
+The 5576 keyboard supports special code sets.
+
+|Code Set|Description|
+|-|-|
+|1| without Japanese specific key support|
+|2| without Japanese specific key support|
+|3| All keys can be used|
+|81h| Code Set 1 with Japanese specific key support|
+|82h| Code Set 1 with Japanese specific key support|
+|8Ah| IBM 5550 compatible |
+
+https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
+
+
+## Translation to Set 1 of i8042
+```
+|SC|00|01|02|03|04|05|06|07|08|09|0a|0b|0c|0d|0e|0f|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|00|ff|43|41|3f|3d|3b|3c|58|64|44|42|40|3e|0f|29|59|
+|10|65|38|2a|70|1d|10|02|5a|66|71|2c|1f|1e|11|03|5b|
+|20|67|2e|2d|20|12|05|04|5c|68|39|2f|21|14|13|06|5d|
+|30|69|31|30|23|22|15|07|5e|6a|72|32|24|16|08|09|5f|
+|40|6b|33|25|17|18|0b|0a|60|6c|34|35|26|27|19|0c|61|
+|50|6d|73|28|74|1a|0d|62|6e|3a|36|1c|1b|75|2b|63|76|
+|60|55|56|77|78|79|7a|0e|7b|7c|4f|7d|4b|47|7e|7f|6f|
+|70|52|53|50|4c|4d|48|01|45|57|4e|51|4a|37|49|46|54|
+|80|80|81|82|41|54|85|86|87|88|89|8a|8b|8c|8d|8e|8f|
+|90|90|91|92|93|94|95|96|97|98|99|9a|9b|9c|9d|9e|9f|
+|a0|a0|a1|a2|a3|a4|a5|a6|a7|a8|a9|aa|ab|ac|ad|ae|af|
+|b0|b0|b1|b2|b3|b4|b5|b6|b7|b8|b9|ba|bb|bc|bd|be|bf|
+|c0|c0|c1|c2|c3|c4|c5|c6|c7|c8|c9|ca|cb|cc|cd|ce|cf|
+|d0|d0|d1|d2|d3|d4|d5|d6|d7|d8|d9|da|db|dc|dd|de|df|
+|e0|e0|e1|e2|e3|e4|e5|e6|e7|e8|e9|ea|eb|ec|ed|ee|ef|
+|f0|--|f1|f2|f3|f4|f5|f6|f7|f8|f9|fa|fb|fc|fd|fe|ff|
+```
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-10.html#ss10.3
+
+0x7F(SysRq on Zenith Z-150 AT) and 0x84(SysRq, Alt+PrtSc) of CS2 are translated into 0x54(Alt+PrtSc*) of CS1.
+
+https://geekhack.org/index.php?topic=103648.msg2897404#msg2897404
+
+0x02(not used) and 0x83(F7) of CS2 are translated into 0x41(F7) of CS1.
+
+
+## Translation to HID usages of Microsoft
+Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
+
+
+
+
+# Interface
+## Connector
+### AT - DIN 5P 180°, SDL
+![](https://i.imgur.com/uByYgbv.png?1)
+
+p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+### PS/2 - Mini-DIN 6P
+![](https://i.imgur.com/0vD4YIv.png)
+
+(Mini-DIN 6P Socket)
+http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
+
+### Terminal - DIN 5P 240°, RJ45 8P5C
+- http://www.seasip.info/VintagePC/ibm_1390876.html (DIN 5P Plug)
+- http://www.kbdbabel.org/conn/kbd_connector_ibm3179_318x_319x.png (DIN 5P Socket)
+- http://www.kbdbabel.org/conn/kbd_connector_ibmterm.png (RJ45 Socket)
+
+## Host side schematics
+![](https://i.imgur.com/hX4YUTN.png)
+p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+![](https://i.imgur.com/xmvGaDz.png)
+
+p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+![](https://i.imgur.com/4XbSv3o.png)
+
+p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
+
+## Keyboard side schematics
+### 101-key
+![](https://i.imgur.com/47KsLSL.png)
+p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+### 84-key
+![](https://i.imgur.com/xqBwyMd.png)
+http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
+
+
+
+
+
 # Weirdness
 ## Zenith Z-150 AT
 This keyboard's compatibility to AT protocol seems to be very bad.
@@ -750,4 +752,8 @@ used for workstations and terminal emulations on the PC.
 
 http://bitsavers.trailing-edge.com/components/national/_appNotes/AN-0734.pdf
 
+
+## IBM 84-key Model F (AT) keyboard ROM
+- http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_AT_INTERN.TEXT
+- http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20ROM%20disassemblies.html
 
