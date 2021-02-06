@@ -15,7 +15,6 @@ Reading at falling edges:
 ## Clock and Data Signals 
 p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
-<details><summary>Details</summary><p>
 
 The keyboard and system communicate over the 'clock' and
 'data' lines. The source of each of these lines is an
@@ -143,8 +142,6 @@ byte.
 
 
 ## Waveform
-<details><summary>Details</summary><p>
-
 ### IBM 1394100 Terminal
 0x15(Q make):
 
@@ -262,7 +259,6 @@ https://geekhack.org/index.php?topic=103648.msg2897404#msg2897404
 Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
 
 ## Scan Code Set 1
-<details><summary>Details</summary><p>
 
 ### IBM XT 83-key
 ![](https://www.seasip.info/VintagePC/Images/1501105_keytops.svg)
@@ -271,7 +267,6 @@ https://www.seasip.info/VintagePC/ibm_1501105.html
 </p></details>
 
 ## Scan Code Set 2
-<details><summary>Details</summary><p>
 
 The break code consists of
 2 bytes, the first of which is the break code prefix, hex F0; the
@@ -352,7 +347,6 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 </p></details>
 
 ## Scan Code Set 3
-<details><summary>Details</summary><p>
 
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
@@ -406,7 +400,6 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 </p></details>
 
 ## IBM 5576 Scan Codes Set
-<details><summary>Details</summary><p>
 The 5576 keyboard supports special code sets.
 
 |Code Set|Description|
