@@ -8,7 +8,7 @@
 
 
 # Protocol
-Reading at falling edges:
+Host reads/sends data on falling edges of clock.
 
     start(0), bit0, ... bit7, parity(odd), stop(1)
 
@@ -208,6 +208,49 @@ Sending Data
 See this for error when sending command.
 https://github.com/tmk/tmk_keyboard/issues/661
 </p></details>
+
+
+
+# Keyobard Interface
+## Connector
+### AT - DIN 5P 180°, SDL
+![](https://i.imgur.com/uByYgbv.png?1)
+
+p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+### PS/2 - Mini-DIN 6P
+![](https://i.imgur.com/0vD4YIv.png)
+
+(Mini-DIN 6P Socket)
+http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
+
+### Terminal - DIN 5P 240°, RJ45 8P5C
+- http://www.seasip.info/VintagePC/ibm_1390876.html (DIN 5P Plug)
+- http://www.kbdbabel.org/conn/kbd_connector_ibm3179_318x_319x.png (DIN 5P Socket)
+- http://www.kbdbabel.org/conn/kbd_connector_ibmterm.png (RJ45 Socket)
+
+## Host side
+![](https://i.imgur.com/hX4YUTN.png)
+p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+![](https://i.imgur.com/xmvGaDz.png)
+
+p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+![](https://i.imgur.com/4XbSv3o.png)
+
+p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
+
+## Keyboard side
+### 101-key
+![](https://i.imgur.com/47KsLSL.png)
+p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
+
+### 84-key
+![](https://i.imgur.com/xqBwyMd.png)
+http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
+
+
 
 
 
@@ -483,49 +526,6 @@ p.163(4-12) of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Refere
 |Overrun|00(scan code set 2 and 3) FF(scan code set 1)|
 
 
-# Keyobard Interface
-Pin3/F(NC/Reset) is not controlled by host and not used by keyboard.
-
-## Connector
-### AT - DIN 5P 180°, SDL
-![](https://i.imgur.com/uByYgbv.png?1)
-
-p.188 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-### PS/2 - Mini-DIN 6P
-![](https://i.imgur.com/0vD4YIv.png)
-
-(Mini-DIN 6P Socket)
-http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
-
-### Terminal - DIN 5P 240°, RJ45 8P5C
-- http://www.seasip.info/VintagePC/ibm_1390876.html (DIN 5P Plug)
-- http://www.kbdbabel.org/conn/kbd_connector_ibm3179_318x_319x.png (DIN 5P Socket)
-- http://www.kbdbabel.org/conn/kbd_connector_ibmterm.png (RJ45 Socket)
-
-## Host side
-![](https://i.imgur.com/hX4YUTN.png)
-p.111 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-https://i.imgur.com/xmvGaDz.png
-
-p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-https://i.imgur.com/4XbSv3o.png
-
-p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
-
-## Keyboard side
-### 101-key
-![](https://i.imgur.com/47KsLSL.png)
-p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
-
-### 84-key
-![](https://i.imgur.com/xqBwyMd.png)
-http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
-
-## Pull up resistors
-2K Ohm on 84-key and 10K on host.
 
 
 # Keyboard ID
