@@ -657,31 +657,17 @@ http://www.seasip.info/VintagePC/ibm_6110344.html
 This keyboard's compatibility to AT protocol seems to be very bad.
 It works somewhat with some converter or PS/2 port on PC while not at all with others. 
 
-See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-beige) above. Its stop bit is obvious violation of IBM AT protocol.
+See [wafeform](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-beige) above. It is obviously violation of IBM AT protocol.
 
 ### TMK IBMPC Converter
-The converter can read scan code from the keyboard without problem but it fails to send commands when lock indicator is updated.
-~~Sending commands 'F2'(read ID) makes the keyboard stopped working after that, while 'ED' doesn't prevent.~~
+The converter can read scan code from the keyboard without stop bit check but it fails to send commands when lock indicator is updated.
 
+- https://deskthority.net/viewtopic.php?f=2&t=25160
 - https://geekhack.org/index.php?topic=103648.msg2896146#msg2896146
 - https://geekhack.org/index.php?topic=103648.msg2896196#msg2896196
+- IBMPC: Send Command - Zenith Z-150 AT beige: https://github.com/tmk/tmk_keyboard/issues/661
 
-#### Error at ibmpc_host_send()
-Debug output from the converter when plugin and capslock key is pressed, firmware is at commit 19853b4 probably. 2020-11-14
 
-Something wrong seems to happen on stop bit handling when sending command.
-
-```
-ERR:17 ISR:6A90 // ibmpc_host_send() failed at stop bit
-PRT:11 ISR:0000 X1370 rAA W1813 // receive 0xAA with protocol AT_Z150 successfully
-wF2 R2315 // send ID:0xF2 command
-ID:FFFF(1)  // PC_XT, reconized wrongly by read_keyboad_id()
-ERR:17 ISR:6A90  // ibmpc_host_send() failed at stop bit
-S2316 L2316 r58 rF0 r58 // capslock scan code: 0x58
-```
-https://i.imgur.com/F0If7Sn.png
-
-https://github.com/tmk/tmk_keyboard/issues/661
 
 ### Lock Indicators
 It seems to accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter fails to send 'Set Indicator' commands.
