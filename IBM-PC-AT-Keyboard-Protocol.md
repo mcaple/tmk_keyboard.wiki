@@ -16,7 +16,10 @@ Reading at falling edges:
 
 p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
+
 ### Clock and Data Signals 
+<details><summary>Details</summary><p>
+
 The keyboard and system communicate over the 'clock' and
 'data' lines. The source of each of these lines is an
 open-collector device on the keyboard that allows either the
@@ -44,8 +47,11 @@ system can prevent the keyboard from sending data by forcing the
 inactive during this time.
 During the BAT, the keyboard allows the 'clock' and 'data' lines
 to go to an active level. 
+</p></details>
 
 ### Data Stream
+<details><summary>Details</summary><p>
+
 Data transmissions to and from the keyboard consist of an 11-bit
 data stream (Mode 2) sent serially over the 'data' line. A logical
 1 is sent at an active (high) level. The following table shows the
@@ -70,9 +76,11 @@ bit, always have an odd number of 1 's.
 
 Note: Mode 1 is a 9-bit data stream that does not have a
 parity bit or stop bit and the start bit is always 1. 
-
+</p></details>
 
 ### Keyboard Data Output
+<details><summary>Details</summary><p>
+
 When the keyboard is ready to send data, it first checks for a
 keyboard-inhibit or system request-to-send status on the 'clock'
 and 'data' lines. If the 'clock' line is inactive (low), data is
@@ -96,8 +104,11 @@ resend the data.
 Following a transmission, the system can inhibit the keyboard
 until the system processes the input, or until it requests that a
 response be sent.
+</p></details>
 
 ### Keyboard Data Input
+<details><summary>Details</summary><p>
+
 When the system is ready to send data to the keyboard, it first
 checks to see if the keyboard is sending data. If the keyboard is
 sending, but has not reached the 10th 'clock' signal, the system
@@ -137,6 +148,7 @@ Mode Indicators) have been sent and acknowledged, and the
 value byte has been sent but the response is invalid or has a parity
 error, the system will resend both the command and the value
 byte. 
+</p></details>
 
 ## Waveform
 ### IBM 1394100 Terminal
