@@ -12,10 +12,9 @@ Reading at falling edges:
 
     start(0), bit0, ... bit7, parity(odd), stop(1)
 
+## Clock and Data Signals 
 p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
-
-### Clock and Data Signals 
 <details><summary>Details</summary><p>
 
 The keyboard and system communicate over the 'clock' and
@@ -45,11 +44,9 @@ system can prevent the keyboard from sending data by forcing the
 inactive during this time.
 During the BAT, the keyboard allows the 'clock' and 'data' lines
 to go to an active level. 
-</p></details>
+
 
 ### Data Stream
-<details><summary>Details</summary><p>
-
 Data transmissions to and from the keyboard consist of an 11-bit
 data stream (Mode 2) sent serially over the 'data' line. A logical
 1 is sent at an active (high) level. The following table shows the
@@ -74,11 +71,9 @@ bit, always have an odd number of 1 's.
 
 Note: Mode 1 is a 9-bit data stream that does not have a
 parity bit or stop bit and the start bit is always 1. 
-</p></details>
+
 
 ### Keyboard Data Output
-<details><summary>Details</summary><p>
-
 When the keyboard is ready to send data, it first checks for a
 keyboard-inhibit or system request-to-send status on the 'clock'
 and 'data' lines. If the 'clock' line is inactive (low), data is
@@ -102,11 +97,9 @@ resend the data.
 Following a transmission, the system can inhibit the keyboard
 until the system processes the input, or until it requests that a
 response be sent.
-</p></details>
+
 
 ### Keyboard Data Input
-<details><summary>Details</summary><p>
-
 When the system is ready to send data to the keyboard, it first
 checks to see if the keyboard is sending data. If the keyboard is
 sending, but has not reached the 10th 'clock' signal, the system
@@ -149,11 +142,10 @@ byte.
 </p></details>
 
 
-
-# Waveform
-## IBM 1394100 Terminal
+## Waveform
 <details><summary>Details</summary><p>
 
+### IBM 1394100 Terminal
 0x15(Q make):
 
 ![](https://i.imgur.com/GIvEm57.png)
@@ -163,26 +155,20 @@ byte.
 ![](https://i.imgur.com/EIwMDUP.png)
 
 https://geekhack.org/index.php?topic=62168.msg1469247#msg1469247
-</p></details>
 
-## kbdbabel.org
-<details><summary>Details</summary><p>
 
+### kbdbabel.org
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_ps2.png)
 http://www.kbdbabel.org/
-</p></details>
 
-## TechRef
-<details><summary>Details</summary><p>
 
+### TechRef
 ![](https://i.imgur.com/qXJTNjH.png)
 ![](https://i.imgur.com/Ef8EpIy.png)
 http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
-</p></details>
 
-## Zenith Z-150 beige
-<details><summary>Details</summary><p>
 
+### Zenith Z-150 beige
 0xAA(BAT OK):
 ![](https://i.imgur.com/wjYVM0V.png)
 Note that **stop bit is low and this is clearly violation of IBM AT protocol**.
@@ -276,13 +262,17 @@ https://geekhack.org/index.php?topic=103648.msg2897404#msg2897404
 Scan code set 1 and 2 are also listed in [Scan Code Translation Table](https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf) of Microsoft.
 
 ## Scan Code Set 1
+<details><summary>Details</summary><p>
+
 ### IBM XT 83-key
 ![](https://www.seasip.info/VintagePC/Images/1501105_keytops.svg)
 ![](https://www.seasip.info/VintagePC/Images/1501105_xlated.svg)
 https://www.seasip.info/VintagePC/ibm_1501105.html
-
+</p></details>
 
 ## Scan Code Set 2
+<details><summary>Details</summary><p>
+
 The break code consists of
 2 bytes, the first of which is the break code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
@@ -359,9 +349,11 @@ The keyobard stars up with Code Set 2 and can be switched to Code Set 3.
 https://geekhack.org/index.php?topic=103648.msg2894275#msg2894275
 
 https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
-
+</p></details>
 
 ## Scan Code Set 3
+<details><summary>Details</summary><p>
+
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
 second byte is the same as the make scan code for that key.
 
@@ -411,10 +403,10 @@ Its scan codes are identical to IBM 122-key terminal keyboard except for four ex
 https://geekhack.org/index.php?topic=103648.msg2894921#msg2894921
 
 https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
+</p></details>
 
-
-## Other Scan Codes Set
-### IBM 5576 Keyboard
+## IBM 5576 Scan Codes Set
+<details><summary>Details</summary><p>
 The 5576 keyboard supports special code sets.
 
 |Code Set|Description|
@@ -426,8 +418,8 @@ The 5576 keyboard supports special code sets.
 |82h| Code Set 1 with Japanese specific key support|
 |8Ah| IBM 5550 compatible |
 
-
 https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
+</p></details>
 
 
 # Commands from the System
