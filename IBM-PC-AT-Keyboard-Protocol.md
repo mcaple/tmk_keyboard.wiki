@@ -1,18 +1,16 @@
 # Technical Reference
-
 - http://bitsavers.org/pdf/ibm/pc/at/
 - http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
 ## IBM 84-key Model F (AT) keyboard ROM
-http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_AT_INTERN.TEXT
-
-http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20ROM%20disassemblies.html
+- http://www.halicery.com/Hardware/Intel%208042%20and%208048/8048_AT_INTERN.TEXT
+- http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042%20and%208048%20ROM%20disassemblies.html
 
 
 # Protocol
 Reading at falling edges:
 
-    start(0), bit0, bit1, bit2, bit3, bit4, bit5, bit6, bit7, parity(odd), stop(1)
+    start(0), bit0, ... bit7, parity(odd), stop(1)
 
 p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
@@ -150,8 +148,12 @@ error, the system will resend both the command and the value
 byte. 
 </p></details>
 
-## Waveform
-### IBM 1394100 Terminal
+
+
+# Waveform
+## IBM 1394100 Terminal
+<details><summary>Details</summary><p>
+
 0x15(Q make):
 
 ![](https://i.imgur.com/GIvEm57.png)
@@ -161,17 +163,26 @@ byte.
 ![](https://i.imgur.com/EIwMDUP.png)
 
 https://geekhack.org/index.php?topic=62168.msg1469247#msg1469247
+</p></details>
 
-### kbdbabel.org
+## kbdbabel.org
+<details><summary>Details</summary><p>
+
 ![](http://www.kbdbabel.org/signaling/kbd_signaling_ps2.png)
 http://www.kbdbabel.org/
+</p></details>
 
-### TechRef
+## TechRef
+<details><summary>Details</summary><p>
+
 ![](https://i.imgur.com/qXJTNjH.png)
 ![](https://i.imgur.com/Ef8EpIy.png)
 http://www.mcamafia.de/pdf/ibm_hitrc07.pdf
+</p></details>
 
-### Zenith Z-150 beige
+## Zenith Z-150 beige
+<details><summary>Details</summary><p>
+
 0xAA(BAT OK):
 ![](https://i.imgur.com/wjYVM0V.png)
 Note that **stop bit is low and this is clearly violation of IBM AT protocol**.
@@ -213,6 +224,9 @@ Sending Data
 ```
 See this for error when sending command.
 https://github.com/tmk/tmk_keyboard/issues/661
+</p></details>
+
+
 
 # Keyboard Scan Codes
 'Keyboard Scan Code Specification Appendix A' of Microsoft gives really details for Sanc Code Set 1 and 2.
