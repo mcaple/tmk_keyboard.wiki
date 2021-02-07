@@ -731,6 +731,14 @@ Monprice converter works with the Z-150 but it doesn't control lock indicators a
 
 https://geekhack.org/index.php?topic=103648.msg2900928#msg2900928
 
+Yet another: F7(0x83) issue
+https://geekhack.org/index.php?topic=79453.0
+
+### Belkin one
+This works but has F7(0x83) issue as well.
+
+https://geekhack.org/index.php?topic=79453.msg2048467#msg2048467
+
 ### Soarer's doesn't work
 Due to 'stop bit error'
 .
