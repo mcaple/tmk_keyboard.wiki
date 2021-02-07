@@ -695,6 +695,8 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 # Weirdness
 ## Zenith Z-150 AT
+https://deskthority.net/wiki/Zenith_Z-150
+
 This keyboard's compatibility to AT protocol seems to be very bad.
 It works somewhat with some converter or PS/2 port on PC while not at all with others. 
 
