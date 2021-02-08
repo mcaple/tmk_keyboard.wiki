@@ -111,7 +111,7 @@ Hex Keycode Symbol      Short name      Description
 63  KC_KP_DOT           KC_PDOT         Keypad . and Delete
 64  KC_NONUS_BSLASH     KC_NUBS         Keyboard Non-US \ and |
 65  KC_APPLICATION      KC_APP          Keyboard Application10
-66  KC_POWER                            Keyboard Power9
+66  KC_POWER                            Keyboard Power9 - For Windows use KC_PWR instead
 67  KC_KP_EQUAL         KC_PEQL         Keypad =
 68  KC_F13                              Keyboard F13
 69  KC_F14                              Keyboard F14
@@ -136,9 +136,9 @@ Hex Keycode Symbol      Short name      Description
 7C  KC_COPY                             Keyboard Copy
 7D  KC_PASTE                            Keyboard Paste
 7E  KC_FIND                             Keyboard Find
-7F  KC__MUTE                            Keyboard Mute
-80  KC__VOLUP                           Keyboard Volume Up
-81  KC__VOLDOWN                         Keyboard Volume Down
+7F  KC__MUTE                            Keyboard Mute - For Windows use KC_MUTE instead
+80  KC__VOLUP                           Keyboard Volume Up - For Windows use KC_VOLU instead
+81  KC__VOLDOWN                         Keyboard Volume Down - For Windows use KC_VOLD instead
 82  KC_LOCKING_CAPS                     Keyboard Locking Caps Lock12
 83  KC_LOCKING_NUM                      Keyboard Locking Num Lock12
 84  KC_LOCKING_SCROLL                   Keyboard Locking Scroll Lock12
@@ -319,3 +319,9 @@ FD  KC_MS_ACCEL0        KC_ACL0         Mouse Acceleration 0
 FE  KC_MS_ACCEL1        KC_ACL1         Mouse Acceleration 1
 FF  KC_MS_ACCEL2        KC_ACL2         Mouse Acceleration 2
 ```
+
+System Media Control
+--------------------
+Check this for OS specific info.
+
+https://github.com/tmk/tmk_keyboard/issues/332
