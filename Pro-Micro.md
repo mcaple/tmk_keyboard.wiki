@@ -44,7 +44,7 @@ https://www.arduino.cc/en/Main/Arduino_BoardLeonardo
 
 There is no reason for you to select 3.3V one in most cases, for keyboard converter in particular.
 
-Note that 5V version has 16MHz cyrstal while 3.3V has 8MHz.
+Note that 5V Pro Micro has 5V-regulator and 16MHz-cyrstal while 3.3V Pro Mircor has 3.3V-regulator and 8MHz-crystal.
 
 
 J1 Solder bridge
@@ -55,7 +55,7 @@ Without the solder bridge cheap Pro Micro spit out only 4.6V instead of 5V at bo
 
 **Cheap Pro Micro clones come without the bridge** unfortunately, I believe it is just laziness or ignorance of its manufacturers or vendors. **Make solder bridge on J1 immediately withoug asking questions** if you don't want to check schematics or voltage with mulitimeter yourself.
 
-**Use VCC pin to power 5V onto keyboard**, instead of RAW pin. (RAW pin can give the low voltage even with the solder bridge. But it depends on regulator behavior. Various unknown regulators are used on Pro Micro in the market. At least one Pro Micro gives 5V at RAW pin backward through regulator pins from OUT to IN or EN.)
+**Use VCC pin to power 5V onto keyboard**, instead of RAW pin. (You may see 5V at RAW pin which is given backward through regulator, but the voltage will drop when supplying power to keyboard and is not good for powre source even with the solder bridge.)
 
 Legitimate [SparkFun Pro Micro](https://www.sparkfun.com/products/12640) doesn't have this problem. This is good and SparkFun is reliable but PJRC Teensy 2.0 is still preferable and easy to program for beginners.
 
