@@ -1,7 +1,54 @@
-See [#173](https://github.com/tmk/tmk_keyboard/issues/173)
+# MEMO
+
+See [#173](https://github.com/tmk/tmk_keyboard/issues/173) as well.
+
+
+Sync between tmk_core and tmk_keyboard
+===============
+2021-02-10
+
+## Update tmk_core
+
+Push split branch from tmk_keyboard to tmk_core local working repo
+```
+$ git subtree push -P tmk_core ~/tmp/tmk_core/ core_210209
+git push using:  /home/noname/tmp/tmk_core/ core_210209
+Enumerating objects: 1698, done.
+Counting objects: 100% (1290/1290), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (744/744), done.
+Writing objects: 100% (1085/1085), 226.97 KiB | 9.46 MiB/s, done.
+Total 1085 (delta 770), reused 340 (delta 329)
+remote: Resolving deltas: 100% (770/770), completed with 100 local objects.
+To /home/noname/tmp/tmk_core/
+ * [new branch]        1b3fe95435592189f7f1d431fda17f5a9a556f0b -> core_210209
+```
+
+
+Merge the split branch into master
+```
+$ cd ~/tmp/tmk_core
+$ git checkout master
+$ git merge core_210209
+```
+
+Push local master to remote repo of tmk_core
+```
+$ git push origin
+```
+
+## Update tmk_keyboard/tmk_core
+
+    git subtree pull -P tmk_core --squash ~/tmp/tmk_core/ master
+
+
+
+
+
+# How to contribute your change to TMK Core
+TBD
 
 # Use TMK Core in your own project
-
 ## 1. How to embed
 ### a. git submodule
 
