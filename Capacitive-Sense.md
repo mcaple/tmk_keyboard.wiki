@@ -10,6 +10,15 @@ Disscussion: https://forums.adafruit.com/viewtopic.php?f=8&p=610501
 ## Keyboard controller using QMatrix
 https://geekhack.org/index.php?topic=76040.0
 
+
+# Topre capsense TP1684
+This is resource for analyze Topre capsense method(TP1684).
+
+Waveforms of TP1684 and signal charts of scan switches.
+http://imgur.com/a/jat2a
+![](https://i.imgur.com/VMT2VYA.png)
+
+
 # Resources
 
 mTouch Theory                               
