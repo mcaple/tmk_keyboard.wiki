@@ -16,7 +16,8 @@ This is resource for analyze Topre capsense method(TP1684).
 
 Waveforms of TP1684 and signal charts of scan switches.
 http://imgur.com/a/jat2a
-![](https://i.imgur.com/VMT2VYA.png)
+
+<img src="https://i.imgur.com/VMT2VYA.png" width=320>
 
 
 # Resources
