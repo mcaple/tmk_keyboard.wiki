@@ -200,6 +200,14 @@ Key 'K'(0x25)
 ![](https://i.imgur.com/XUlkU3c.jpg)
 https://deskthority.net/viewtopic.php?p=467589#p467589
 
+### Model F XT?
+Key 'B'(0x30)
+![](https://i.ibb.co/8mW6TVh/B-Model-F-XT.jpg)
+Key 'K'(0x25)
+![](https://i.ibb.co/Q66PQrq/K-Model-F-XT.jpg)
+https://deskthority.net/viewtopic.php?p=467824#p467824
+
+
 ## One start bit
 ### Leading Edge DC-2014
 ![](https://i.imgur.com/ri9WCn3.png)
