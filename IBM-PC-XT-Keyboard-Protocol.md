@@ -201,7 +201,8 @@ Key 'K'(0x25)
 https://deskthority.net/viewtopic.php?p=467589#p467589
 
 ### Model F XT?
-Note that data line is HI at idle state.
+Note that data line is HI at idle state unlike others.
+
 Key 'B'(0x30)
 ![](https://i.ibb.co/8mW6TVh/B-Model-F-XT.jpg)
 Key 'K'(0x25)
