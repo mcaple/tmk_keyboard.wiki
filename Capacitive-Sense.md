@@ -2,6 +2,8 @@
 
 QTouch Library Peripheral Touch Controller: http://ww1.microchip.com/downloads/en/DeviceDoc/atmel-42195-qtouch-library-peripheral-touch-controller_user-guide.pdf
 
+## QMatrix
+http://ww1.microchip.com/downloads/en/DeviceDoc/qmatrix_white_paper_100.pdf
 
 
 ## MEMO
