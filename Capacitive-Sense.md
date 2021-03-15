@@ -5,6 +5,8 @@ QTouch Library Peripheral Touch Controller: http://ww1.microchip.com/downloads/e
 ## QMatrix
 http://ww1.microchip.com/downloads/en/DeviceDoc/qmatrix_white_paper_100.pdf
 
+http://ww1.microchip.com/downloads/en/DeviceDoc/qt60248_402.pdf
+
 
 ## MEMO
 ```
