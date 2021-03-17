@@ -60,3 +60,11 @@ It is important to make control endpoint responsive to packets form host in earl
 ### LUFA solution
 1) if `INTERRUPT_CONTROL_ENDPOINT` is defined you have to enable interrupt by `sei()` earlier as possible
 2) otherwise `USB_USBTask()` should be called earlier and more frequently
+
+
+# Strange Keymapping
+You have unexpected keymapping like: swap of `Alt` and `Gui`, disabled `Gui`, `Grave` instead of `Esc`?
+
+Hold `Space` and `Backspace` down and then plug into USB port to clear Boot Magic configuration on eeprom.
+
+https://github.com/tmk/tmk_keyboard#boot-magic-configuration---virtual-dip-switch
