@@ -554,7 +554,7 @@ Scan codes for the second row from the top:
 |Key:|ESC|markier/CH.CODE|Blind|druck 1/MODE|druck 2/DRUCK|Blind|Zeichen| WORT|Zeile|Blind|Zeichen|Daten/WORT|Zeile|Blind|>/HELP|</START|^/END|DRUCK|K1/ROLL|K2/PAUSE|skip/K3|lö.Bild/rs.Anz./NumL|Blind
 |-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
 |Scan Code:|r76|r08|r0F|r18|r10|r67|rE0+r70|r84|r51|r68|r6F|r50|r64|r6A|r63|r5C|r28|rE0+r12+rE0+r7C|r7E|rE1+r14+r77|r20|r77|r17|
-|TMK unimap|Esc|F13|RALT|F15|F14|MHEN|Insert|PrintScreen|RO|NUHS|MUTE|F22|HENK|JYEN|KP=|APP|F17|PrintScreen|ScrollLock|Pause|F16|Num Lock|RCTL|
+|TMK unimap:|Esc|F13|RALT|F15|F14|MHEN|Insert|PrintScreen|RO|NUHS|MUTE|F22|HENK|JYEN|KP=|APP|F17|PrintScreen|ScrollLock|Pause|F16|Num Lock|RCTL|
 
 
 
