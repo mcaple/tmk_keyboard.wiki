@@ -546,6 +546,18 @@ https://geekhack.org/index.php?topic=103648.msg2894275#msg2894275
 
 https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
+### Siemens S26381-K257-L120
+https://www.picclickimg.com/00/s/OTAwWDE2MDA=/z/rOAAAOSwaMRgVIvQ/$/PC-Tastatur-SIEMENS-KBPC-EM-D-S26381-K257-L120-_57.jpg
+
+Scan codes for the second row from the top:
+
+|ESC|markier/CH.CODE|Blind|druck 1/MODE|druck 2/DRUCK|Blind|Zeichen| WORT|Zeile|Blind|Zeichen|Daten/WORT|Zeile|Blind|>/HELP|</START|^/END|DRUCK|K1/ROLL|K2/PAUSE|skip/K3|lö.Bild/rs.Anz./NumL|Blind
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+|r76|r08|r0F|r18|r10|r67|rE0+r70|r84|r51|r68|r6F|r50|r64|r6A|r63|r5C|r28|rE0+r12+rE0+r7C|r7E|rE1+r14+r77|r20|r77|r17|
+
+
+https://geekhack.org/index.php?topic=103648.msg3033910#msg3033910
+
 
 ## Scan Code Set 3
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
