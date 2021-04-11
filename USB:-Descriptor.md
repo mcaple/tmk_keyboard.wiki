@@ -143,3 +143,6 @@ https://gist.github.com/tmk/3e7af2b10b162b9eea853871918a0a2d
 
 ## Varmilo VA87
 https://geekhack.org/index.php?topic=110250.0
+
+## Nintendo SWITCH Pro Controller
+https://gist.github.com/tmk/9725596c6726b561ad2bf1f1e07e1523
