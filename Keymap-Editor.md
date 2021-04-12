@@ -27,10 +27,12 @@ To load keymap from firmware HEX file choose the file in 'File' chooser and clic
 If your firmware file is hosted on server you can indicate its URL in 'URL' textbox.
 
 
-# How to use Editor
+
+## Video
+### How to use Editor
 https://www.youtube.com/watch?v=TYmAb8zOPWU&feature=youtu.be&t=10m59s
 
-# How to flash dowloaded firmware
+### How to flash dowloaded firmware
 https://www.youtube.com/watch?v=TYmAb8zOPWU&feature=youtu.be&t=14m0s
 
 # Unimap firmware
