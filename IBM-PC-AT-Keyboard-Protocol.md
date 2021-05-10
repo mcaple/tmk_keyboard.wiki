@@ -726,6 +726,36 @@ The keyboard sends tricky signaling at startup to be recognized by both AT and X
 
 https://geekhack.org/index.php?topic=103648.msg3047049#msg3047049
 
+## PS/2 Mode 1 and Mode 2
+Keyboard Mode Selection
+
+The keyboard modes establish the line protocol needed for the keyboard to communicate with
+the host system. Based on the signals found on the keyboard 'clock' and 'data' lines
+immediately following POR, the keyboard selects either Mode 1 or Mode 2 for communication
+with the attached system unit.
+
+The following describes the keyboard 'clock' and 'data' signal conditions necessary to establish
+each mode.
+
+If the 'clock' line is active (high) immediately after POR, the keyboard sets up for Mode 1
+operation. It then waits for the 'clock' line to become inactive (low), executes the basic
+assurance test (BAT), and returns the completion code.
+If the 'clock' line is inactive (low) immediately after POR, the keyboard executes the BAT, waits
+for the 'clock' line to become active (high), and sends the completion code in Mode 2
+protocol. If the system has not made the 'data' line inactive within 40 microseconds, Mode 2
+operation is established. If the 'data' line has become inactive within this time, Mode 1 is
+established.
+
+Mode 1 uses scan code set 1 only. Mode 2 uses scan code set 2, but can be switched to scan code
+set 1 or scan code set 3 using the Select Alternate Scan Codes command.
+Note: After the mode is set, it can be changed only by another 'power-on-reset.' 
+
+P.4-4 IBM 7531/7532 Technical Reference
+
+http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
+
+
+
 # Weirdness
 ## Zenith Z-150 AT
 https://deskthority.net/wiki/Zenith_Z-150
