@@ -21,6 +21,8 @@
     - [Host side schematics](#host-side-schematics)
     - [Keyboard side schematics](#keyboard-side-schematics)
 - [AT/XT Auto-Switch](#atxt-auto-switch)
+    - [BTC-5161](#btc-5161)
+    - [PS/2 Mode 1 and Mode 2](#ps2-mode-1-and-mode-2)
 - [Weirdness](#weirdness)
     - [Zenith Z-150 AT](#zenith-z-150-at)
 - [Resources](#resources)
