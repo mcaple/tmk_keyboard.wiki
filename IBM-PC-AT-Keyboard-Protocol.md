@@ -20,6 +20,7 @@
     - [Connector](#connector)
     - [Host side schematics](#host-side-schematics)
     - [Keyboard side schematics](#keyboard-side-schematics)
+- [AT/XT Auto-Switch](#atxt-auto-switch)
 - [Weirdness](#weirdness)
     - [Zenith Z-150 AT](#zenith-z-150-at)
 - [Resources](#resources)
