@@ -710,7 +710,20 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 
 
+# AT/XT Auto-Switch
+## BTC-5161
+BTC-5161 seems to require command(Reset or Resend) to start AT mode.
+The keyboard sends tricky signaling at startup to be recognized by both AT and XT host.
+                                                                              
+    Signal:  1 0 1 0 1 0 1 0 1 0 0 (ISR:AA90)
+    AT:      S p D D D D D D D D s
+    XT:      D D D D D D D D s i i
+    (s:start bit, p:parity bit, S:stop bit, D:data bit, i:ignored)
 
+- AT host reads the AA with detecting parity error and should send FE resend(or FF reset) command to recover the error.
+- XT host reads the data as AA with ingoring two preceding 0.
+
+https://geekhack.org/index.php?topic=103648.msg3047049#msg3047049
 
 # Weirdness
 ## Zenith Z-150 AT
