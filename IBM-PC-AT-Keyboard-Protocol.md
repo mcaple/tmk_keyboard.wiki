@@ -716,7 +716,8 @@ http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 # AT/XT Auto-Switch
 ## BTC-5161
 BTC-5161 seems to require command(Reset or Resend) to start AT mode.
-The keyboard sends tricky signaling at startup to be recognized by both AT and XT host.
+
+The keyboard sends AA with tricky signaling repeatedly at startup to be recognized by both AT and XT host.
                                                                               
     Signal:  1 0 1 0 1 0 1 0 1 0 0 (ISR:AA90)
     AT:      S p D D D D D D D D s
@@ -726,7 +727,13 @@ The keyboard sends tricky signaling at startup to be recognized by both AT and X
 - AT host reads the AA with detecting parity error and should send FE resend(or FF reset) command to recover the error.
 - XT host reads the data as AA with ingoring two preceding 0.
 
-https://geekhack.org/index.php?topic=103648.msg3047049#msg3047049
+
+https://geekhack.org/index.php?topic=103648.msg3047128#msg3047128
+
+It sends the AA reapeadly at very high rate until receiving a command from host and this makes converter buffer full.
+
+https://geekhack.org/index.php?topic=103648.msg3047679#msg3047679
+
 
 ## PS/2 Mode 1 and Mode 2
 Keyboard Mode Selection
