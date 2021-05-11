@@ -763,6 +763,9 @@ P.4-4 IBM 7531/7532 Technical Reference
 
 http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
 
+Industrial version and some version of Model M are supposed to support both XT and AT.
+
+https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
 
 
 # Weirdness
