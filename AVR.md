@@ -1,3 +1,182 @@
+# Delay
+https://www.nongnu.org/avr-libc/user-manual/group__util__delay.html
+
+## _delay_ms(double __ms)
+> The maximal possible delay is 262.14 ms / F_CPU in MHz.
+> When the user request delay which exceed the maximum possible one, _delay_ms() provides a decreased resolution functionality. In this mode _delay_ms() will work with a resolution of 1/10 ms, providing delays up to 6.5535 seconds (independent from CPU frequency). The user will not be informed about decreased resolution.
+
+When F_CPU is 16000000(16MHz):
+- 6553.5ms at max with full resolution
+- 16.38375ms at max with 1/10 resolution
+
+This is for old and backward-compatibility implementation.
+
+> If the avr-gcc toolchain has __builtin_avr_delay_cycles() support, maximal possible delay is 4294967.295 ms/ F_CPU in MHz. For values greater than the maximal possible delay, overflows results in no delay i.e., 0ms.
+
+When F_CPU is 16000000(16MHz):
+- **268435.4559375ms** at max
+
+This is be default now unless `__DELAY_BACKWARD_COMPATIBLE__` macro is defined.
+
+```
+void
+_delay_ms(double __ms)
+{
+        double __tmp ;
+#if __HAS_DELAY_CYCLES && defined(__OPTIMIZE__) && \
+  !defined(__DELAY_BACKWARD_COMPATIBLE__) &&       \
+  __STDC_HOSTED__
+        uint32_t __ticks_dc;
+        extern void __builtin_avr_delay_cycles(unsigned long);
+        __tmp = ((F_CPU) / 1e3) * __ms;
+
+        #if defined(__DELAY_ROUND_DOWN__)
+                __ticks_dc = (uint32_t)fabs(__tmp);
+
+        #elif defined(__DELAY_ROUND_CLOSEST__)
+                __ticks_dc = (uint32_t)(fabs(__tmp)+0.5);
+
+        #else
+                //round up by default
+                __ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+        #endif
+
+        __builtin_avr_delay_cycles(__ticks_dc);
+
+#else
+        uint16_t __ticks;
+        __tmp = ((F_CPU) / 4e3) * __ms;
+        if (__tmp < 1.0)
+                __ticks = 1;
+        else if (__tmp > 65535)
+        {
+                //      __ticks = requested delay in 1/10 ms
+                __ticks = (uint16_t) (__ms * 10.0);
+                while(__ticks)
+                {
+                        // wait 1/10 ms
+                        _delay_loop_2(((F_CPU) / 4e3) / 10);
+                        __ticks --;
+                }
+                return;
+        }
+        else
+                __ticks = (uint16_t)__tmp;
+        _delay_loop_2(__ticks);
+#endif
+}
+```
+
+## _delay_us(double __us)
+> The maximal possible delay is 768 us / F_CPU in MHz.
+
+When F_CPU is 16000000(16MHz):
+- 48us at max
+
+This is for old and backward-compatibility implementation.
+
+> If the avr-gcc toolchain has __builtin_avr_delay_cycles() support, maximal possible delay is 4294967.295 us/ F_CPU in MHz. For values greater than the maximal possible delay, overflow results in no delay i.e., 0us.
+
+When F_CPU is 16000000(16MHz):
+- **268435.4559375us** at max
+
+This is be default now unless `__DELAY_BACKWARD_COMPATIBLE__` macro is defined.
+
+```
+void
+_delay_us(double __us)
+{
+        double __tmp ;
+#if __HAS_DELAY_CYCLES && defined(__OPTIMIZE__) && \
+  !defined(__DELAY_BACKWARD_COMPATIBLE__) &&       \
+  __STDC_HOSTED__
+        uint32_t __ticks_dc;
+        extern void __builtin_avr_delay_cycles(unsigned long);
+        __tmp = ((F_CPU) / 1e6) * __us;
+
+        #if defined(__DELAY_ROUND_DOWN__)
+                __ticks_dc = (uint32_t)fabs(__tmp);
+
+        #elif defined(__DELAY_ROUND_CLOSEST__)
+                __ticks_dc = (uint32_t)(fabs(__tmp)+0.5);
+
+        #else
+                //round up by default
+                __ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+        #endif
+
+        __builtin_avr_delay_cycles(__ticks_dc);
+
+#else
+        uint8_t __ticks;
+        double __tmp2 ;
+        __tmp = ((F_CPU) / 3e6) * __us;
+        __tmp2 = ((F_CPU) / 4e6) * __us;
+        if (__tmp < 1.0)
+                __ticks = 1;
+        else if (__tmp2 > 65535)
+        {
+                _delay_ms(__us / 1000.0);
+        }
+        else if (__tmp > 255)
+        {
+                uint16_t __ticks=(uint16_t)__tmp2;
+                _delay_loop_2(__ticks);
+                return;
+        }
+        else
+                __ticks = (uint8_t)__tmp;
+        _delay_loop_1(__ticks);
+#endif
+}
+```
+
+
+## _delay_loop_1(uint8_t __count)
+>Delay loop using an 8-bit counter \c __count, so up to 256
+iterations are possible.  (The value 256 would have to be passed
+as 0.)  The loop executes three CPU cycles per iteration, not
+including the overhead the compiler needs to setup the counter
+register.  
+> Thus, at a CPU speed of 1 MHz, delays of up to 768 microseconds
+can be achieved.
+
+```
+void
+_delay_loop_1(uint8_t __count)
+{
+        __asm__ volatile (
+                "1: dec %0" "\n\t"
+                "brne 1b"
+                : "=r" (__count)
+                : "0" (__count)
+        );
+}
+```
+
+## _delay_loop_2(uint16_t __count)
+> Delay loop using a 16-bit counter \c __count, so up to 65536
+iterations are possible.  (The value 65536 would have to be
+passed as 0.)  The loop executes four CPU cycles per iteration,
+not including the overhead the compiler requires to setup the
+counter register pair.
+> Thus, at a CPU speed of 1 MHz, delays of up to about 262.1
+milliseconds can be achieved.
+
+```
+void
+_delay_loop_2(uint16_t __count)
+{
+        __asm__ volatile (
+                "1: sbiw %0,1" "\n\t"
+                "brne 1b"
+                : "=w" (__count)
+                : "0" (__count)
+        );
+}
+```
+
+
 Instruction Set
 ===============
 http://ww1.microchip.com/downloads/en/devicedoc/atmel-0856-avr-instruction-set-manual.pdf
