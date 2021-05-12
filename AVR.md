@@ -176,8 +176,10 @@ _delay_loop_2(uint16_t __count)
 }
 ```
 
-# void __builtin_avr_delay_cycles (unsigned long ticks)
+
+## void __builtin_avr_delay_cycles (unsigned long ticks)
 https://gcc.gnu.org/onlinedocs/gcc/AVR-Built-in-Functions.html
+
 
 
 Instruction Set
