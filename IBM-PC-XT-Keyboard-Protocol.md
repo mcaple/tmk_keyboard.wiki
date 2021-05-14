@@ -479,7 +479,7 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-2.html
 
 https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
-## XT keybaords
+## XT keyboards
 ### XT Clone boards BIOS
 http://minuszerodegrees.net/xt_clone_bios/xt_clone_bios.htm
 
@@ -517,6 +517,11 @@ Pravetz 16 is Bulgarian IBM PC/XT clone computer. Its keyboard has two specific 
 
 https://i.imgur.com/zqpAMm2.jpg
 https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
+
+### Copam K-430
+https://deskthority.net/wiki/Copam_K-430
+
+https://geekhack.org/index.php?topic=111510.0
 
 
 ## AT2XT keyboard converter for PIC
