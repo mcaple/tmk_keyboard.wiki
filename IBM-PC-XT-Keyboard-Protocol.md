@@ -206,6 +206,24 @@ http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_75
 
 
 # Waveforms
+
+
+    IBM XT(Two start bits):
+        ____       _ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _______
+    CLK     \_____/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/   
+                 _____ ___ ___ ___ ___ ___ ___ ___ ___
+    DAT ________/     \___X___X___X___X___X___X___X___\_______
+            ^   ^  S    0   1   2   3   4   5   6   7
+            RTS CTS
+
+    XT Clones(One start bit):
+        ____________ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _______
+    CLK             \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/     
+        ______________ ___ ___ ___ ___ ___ ___ ___ ___ _______
+    DAT               \___X___X___X___X___X___X___X___/
+                   S    0   1   2   3   4   5   6   7
+
+
 ## Two start bits
 ### IBM PC XT and Lynk 122 Key terminal(LX-122-US)
 ![](https://i.imgur.com/AS3oAIU.png)
