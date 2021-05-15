@@ -201,7 +201,7 @@ microseconds after the trailing edge of each keyboard clock cycle.
 p.4-27
 http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
 
-
+Data line is actually pulled down by IBM XT keyboard in idle state and released immediately after Clock line is pulled down(CTS).
 
 
 
