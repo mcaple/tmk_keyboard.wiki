@@ -790,11 +790,16 @@ The converter can read scan code from the keyboard without stop bit check but it
 
 
 ### Lock Indicators
-It seems to accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter fails to send 'Set Indicator' commands.
+It ~~seems to~~ accept 'ED' command from some computer, LEDs can be controlled normally from host. But TMK converter and most of PS/2 ports fails to send 'Set Indicator' commands.
 
 > The lock keys of a separate keyboard do indeed turn on the corresponding indicator LED of the Zenith when connected to the HP.
 
 https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
+
+> Over native ps/2 the lock lights will similarly fail to register with rapid presses and causes a reset.
+The only difference I see compared to with the converter is that the board does a "softer reset" such that the beeper on/off state is not changed.
+
+https://geekhack.org/index.php?topic=103648.msg3050259#msg3050259
 
 ### Monoprice PS/2 Converter
 http://www.newegg.com/Product/Product.aspx?Item=9SIA8SV3807929
