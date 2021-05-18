@@ -43,6 +43,8 @@ Host reads/sends data on falling edges of clock.
 ## Clock and Data Signals 
 p.212 http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Mar86.pdf
 
+p.4-27 http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
+
 
 The keyboard and system communicate over the 'clock' and
 'data' lines. The source of each of these lines is an
