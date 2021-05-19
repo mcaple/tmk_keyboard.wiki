@@ -731,6 +731,14 @@ p.132 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 
 p.95 of http://bitsavers.org/pdf/ibm/pc/at/1502494_PC_AT_Technical_Reference_Mar84.pdf
 
+### i8042
+PC/AT 8042 seems to support XT keyboard when bit 5 of CMD(@$20) is on.(0115:)
+The bit can be written by host with 60 'Write Command Byte' command.
+Meanwhile, PS/2 8042 doesn't support XT keyboard, it doesn't check bit 5 of CMD byte.
+
+http://halicery.com/8042/8042_1503033.TXT
+
+
 ## Keyboard side schematics
 ### 101-key
 ![](https://i.imgur.com/47KsLSL.png)
@@ -740,12 +748,7 @@ p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 ![](https://i.imgur.com/xqBwyMd.png)
 http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
-### i8042
-PC/AT 8042 seems to support XT keyboard when bit 5 of CMD(@$20) is on.(0115:)
-The bit can be written by host with 60 'Write Command Byte' command.
-Meanwhile, PS/2 8042 doesn't support XT keyboard, it doesn't check bit 5 of CMD byte.
 
-http://halicery.com/8042/8042_1503033.TXT
 
 
 # AT/XT Auto-Switch
