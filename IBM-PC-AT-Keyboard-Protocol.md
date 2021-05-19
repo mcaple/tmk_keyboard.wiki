@@ -169,6 +169,33 @@ value byte has been sent but the response is invalid or has a parity
 error, the system will resend both the command and the value
 byte. 
 
+### Data Input
+http://halicery.com/8042/8042_1503033.TXT (0232:)
+
+http://www.halicery.com/Hardware/Intel%208042%20and%208048/8042_PS2_INTERN.TEXT
+
+##### ACK of Data Input
+IBM keyboard controller checks data line only, no clock on ACK. (0274:) (026C:)
+```
+0268: F0      MOV A,@R0     ; send Stop bit..
+0269: 62      MOV T,A
+026A: 55      STRT T
+026B: 26 6B   JNT0 $026B    ; wait for Clock Hi
+026D: 44 6F   JMP $026F
+026F: 36 6F   JT0 $026F     ; wait for Clock Lo
+0271: 8A 80   ORL P2,#$80   ; P27: Data Hi
+0273: 65      STOP TCNT
+
+0274: F0      MOV A,@R0     ; Wait for |_| on DATA (ACK)..
+0275: 62      MOV T,A
+0276: 55      STRT T
+0277: 56 77   JT1 $0277    ; wait for Data Lo
+0279: 44 7B   JMP $027B
+027B: 46 7B   JNT1 $027B   ; wiat for Data Hi
+027D: 65      STOP TCNT
+```
+
+
 
 
 ## Waveform
