@@ -894,7 +894,10 @@ It didn't work at all on any other computer I tried.
 
 https://geekhack.org/index.php?topic=103648.msg2896728#msg2896728
 
+## Break on Unicomp PS/2
+Control + Pause doesn't seems to be handled correctly.
 
+https://deskthority.net/viewtopic.php?f=2&t=25718
 
 
 # Resources
