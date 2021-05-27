@@ -325,3 +325,11 @@ System Media Control
 Check this for OS specific info.
 
 https://github.com/tmk/tmk_keyboard/issues/332
+
+
+## Keycode range: 0x0B-DD
+It seems Keycodes(USB HID usages) in range 0xB0-DD are virtually unuseful on most of computers with default configuration if not completely.
+
+This firmware doesn't support to send them currently, the range is used for TMK specific actions instead.
+
+https://github.com/tmk/tmk_keyboard/issues/684
