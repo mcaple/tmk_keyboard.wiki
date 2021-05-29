@@ -664,7 +664,7 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
 
 ## IBM 5576 Scan Codes Set
-The 5576 keyboard supports special code sets.
+The 5576 keyboard supports special code sets. Resouces says 5576-001 doesn't support Code Set 1, 3 and 81h, though, 5576-001 can work with Code Set 3 actually.
 
 |Code Set|Description|
 |-|-|
@@ -677,7 +677,9 @@ The 5576 keyboard supports special code sets.
 
 https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
 
-### 5576-001
+http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
+
+### Code Set 3
 http://zigsow.jp/img.php?a=a&filename=mi_100977_1359272740_1521804289.jpg
 
 ```
