@@ -603,6 +603,10 @@ Scan codes for bottom row:
 
 https://geekhack.org/index.php?topic=103648.msg3033910#msg3033910
 
+Keyboard ID: AB83
+
+https://geekhack.org/index.php?topic=103648.msg3033527#msg3033527
+
 
 ## Scan Code Set 3
 The break code consists of 2 bytes, the first of which is the break-code prefix, hex F0; the
