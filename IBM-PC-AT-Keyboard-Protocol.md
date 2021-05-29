@@ -711,6 +711,13 @@ Differences from IBM 122-key:
 
 https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850761559
 
+### Quckey!
+Quckey! uses Code Set 82h to convert 5576 to standard JIS 106-key keyboard.
+
+https://www.soramimi.jp/quckey/index.html
+
+
+
 ## Translation to Set 1 of i8042
 ```
 |SC|00|01|02|03|04|05|06|07|08|09|0a|0b|0c|0d|0e|0f|
