@@ -360,6 +360,9 @@ But it doesn't response with ID atfter receiving the command.
 
 ## AB83
 Most of PS/2 Keyboards has this ID.
+- Cherry G80-3600
+- Cherry G84-4100
+- Topre Realforce 101 ML0100
 
 ## AB84
 Many short keyboards, like IBM ThinkPads, and Spacesaver keyboards
