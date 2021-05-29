@@ -711,7 +711,7 @@ Differences from IBM 122-key:
 
 https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850761559
 
-### Quckey!
+### Quckey! PS/2 Converter for IBM 5576
 Quckey! uses Code Set 82h to convert 5576 to standard JIS 106-key keyboard.
 
 https://www.soramimi.jp/quckey/index.html
