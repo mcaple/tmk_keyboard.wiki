@@ -688,6 +688,8 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 5576-001: http://zigsow.jp/img.php?a=a&filename=mi_100977_1359272740_1521804289.jpg
 
+5576-002: https://upload.wikimedia.org/wikipedia/commons/8/83/IBM_5576_002_Keyboard.jpg
+
 
 ### IBM 5576 Code Set 82h
 ```
@@ -712,11 +714,51 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 ^7C: rE0 r12 rE0 r7C rE0 rF0 r7C rE0 rF0 r12
 ^77: rE1 r14 r77 rE1 rF0 r14 rF0 r77
 ```
-https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850855323  
+https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850855323
+
+```
+IBM 5576-002 106-key Code Set 82h:
+,---.   ,-----------------------------------------------.     ,-----------.
+| 76|   | 05| 06| 04| 0C| 03| 0B| 83| 0A| 01| 09| 78| 07|     |+7C| 7E|+77|
+`---'   `-----------------------------------------------'     `-----------'
+,-----------------------------------------------------------. ,-----------. ,---------------.
+| 62| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55| 5D| 66| |*70|*6C|*7D| | 7C|*4A|*41| 7B|
+|-----------------------------------------------------------| |-----------| |---------------|
+| 0D  | 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 0E| 54|     | |*71|*69|*7A| | 6C| 75| 7D|   |
+|------------------------------------------------------`    | `-----------' |-----------| 79|
+| 13   | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| 5B| 5A |               | 6B| 73| 74|   |
+|-----------------------------------------------------------|     ,---.     |---------------|
+| 12     | 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A| 51|  59  |     |*75|     | 69| 72| 7A|   |
+|-----------------------------------------------------------| ,-----------. |-----------|*5A|
+| 14  |   |  13 |  67  |  29   |  64  | *11 |  11 |   | *14 | |*6B|*72|*74| |     70| 71|   |
+`-----'   `---------------------------------------'   `-----' `-----------' `---------------'
+
+| Ctrl|   |漢字 |無変換|       | 変換 |ひら |前面 |   | Ctrl|
+`-----'   `---------------------------------------'   `-----'
+Speculation from 5576-001 CS82h and Quckey! translation table.
+```
+
+#### Quckey! PS/2 Converter for IBM 5576
+Quckey! uses Code Set 82h and convert 5576-002 to standard JIS 106-key keyboard.
+
+```
+uckey! Translation:
+KP*    7C -> 77     NumLock
+KP'   *41 -> 7C     KP*
+半/全  62 -> 0E     `~
+       0E -> 54     [
+       54 -> 5B     ]
+       5B -> 5D     \
+       5C -> 6A     JYEN
+       5D -> 6A     JYEN
+       11 -> *11    RAlt
+       13 -> 11     LAlt
+      *11 -> 13     KANA
+```
+https://www.soramimi.jp/quckey/index.html
+
 
 ### IBM 5576 Code Set 3
-
-
 ```
 IBM 5576-001 124-key Code Set 3:
              ,---------------.  ,---------------.  ,---------------.
@@ -735,23 +777,12 @@ IBM 5576-001 124-key Code Set 3:
 |-------| |-----------------------------------------------------------| `-----------' |-----------|   |
 | 01| 09| | 11  |  | 19  |  85   |  29   |  86   | 39  |        | 58  |     | 60|     |     70| 71|   |   
 `-------' `-----'  `-----------------------------------'        `-----'     `---'     `---------------'
-+: different from IBM 122-key Terminal
-```
-
-Differences from IBM 122-key:
-```
-5D -> 13
-51 -> 5C
-76 -> 7E
-7E -> 76
++: different from IBM 122-key Terminal [5D->13, 51->5C, 76->7E, 7E->76]
 ```
 https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850761559
 
 
-### Quckey! PS/2 Converter for IBM 5576
-Quckey! uses Code Set 82h to convert 5576 to standard JIS 106-key keyboard.
 
-https://www.soramimi.jp/quckey/index.html
 
 
 
