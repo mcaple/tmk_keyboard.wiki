@@ -490,7 +490,11 @@ http://www.seasip.info/VintagePC/ibm_6110344.html
 
 
 # Scan Codes
-'Keyboard Scan Code Specification Appendix A' of Microsoft gives really details for Sanc Code Set 1 and 2.
+This lists scan codes supported by Windows.
+
+https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
+
+'Keyboard Scan Code Specification Appendix A' of Microsoft gives really details for Scan Code Set 1 and 2.
 
 https://babbage.cs.qc.cuny.edu/courses/cs345/Manuals/ms_scancode.pdf
 
