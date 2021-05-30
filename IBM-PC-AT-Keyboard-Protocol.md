@@ -412,7 +412,7 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 ### IBM 5576-001
 ~~Code Set 2 is only supported.~~ Code Set 2 by default and Code Set 3 and 82h also are supported at least.
 
-https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850855323
+https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850741943
 
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
