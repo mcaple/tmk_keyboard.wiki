@@ -690,6 +690,9 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 5576-002: https://upload.wikimedia.org/wikipedia/commons/8/83/IBM_5576_002_Keyboard.jpg
 
+5576-003: https://pbs.twimg.com/media/EOSuNygUUAISROB?format=jpg&name=4096x4096
+
+5576-A01: http://blog-imgs-75.fc2.com/k/c/g/kcg0319/securedownload_20150302100522d30.jpg
 
 ### IBM 5576 Code Set 82h
 ```
