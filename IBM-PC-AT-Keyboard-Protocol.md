@@ -410,7 +410,10 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ## AB92
 ### IBM 5576-001
-Code Set 2 is only supported.
+~~Code Set 2 is only supported.~~ Code Set 2 by default and Code Set 3 and 82h also are supported at least.
+
+https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850855323
+
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
 ## BFBF
@@ -679,8 +682,36 @@ https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
 
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 
-### Code Set 3
-http://zigsow.jp/img.php?a=a&filename=mi_100977_1359272740_1521804289.jpg
+5576-001: http://zigsow.jp/img.php?a=a&filename=mi_100977_1359272740_1521804289.jpg
+
+
+### IBM 5576 Code Set 82h
+```
+5576-001 Code Set 82h:
+             ,---------------.  ,---------------.  ,---------------.                                                   
+             |^7C| 7E| 1F| 27|  | 2F| 5E| 08| 10|  | 50| 18| 17| 37|                                                   
+             |----------------  |----------------  |---------------|
+             | 05| 06| 04| 0C|  | 03| 0B| 83| 0A|  | 01| 09| 78| 07|
+             `---------------'  `---------------'  `---------------'
+,-------. ,-----------------------------------------------------------. ,-----------. ,---------------.                
+| 5F| 48| | 76| 16| 1E| 26| 25| 2E| 36| 3D| 3E| 46| 45| 4E| 55| 5D| 66| |*7D|*69|*7A| | 7C|*4A|*41| 7B|                
+|-------| |-----------------------------------------------------------| |-----------| |---------------|                
+| 38|^77| | 0D  | 15| 1D| 24| 2D| 2C| 35| 3C| 43| 44| 4D| 0E| 54|     | |*70|*71|*40| | 6C| 75| 7D| 79|                
+|-------| |------------------------------------------------------`    | `-----------' |---------------|                
+| 30| 62| | 13   | 1C| 1B| 23| 2B| 34| 33| 3B| 42| 4B| 4C| 52| 5B| 5A |     |*75|     | 6B| 73| 74|   |                
+|-------| |-----------------------------------------------------------| ,-----------. |-----------|   |                
+| 20| 28| | 12     | 1A| 22| 21| 2A| 32| 31| 3A| 41| 49| 4A| 51|  59  | |*6B|*6C|*74| | 69| 72| 7A|*5A|                
+|-------| |-----------------------------------------------------------| `-----------' |-----------|   |                
+| 60| 14| | 11  |  |  58  |  67   |  29   |  64   |*11 |        |*14  |     |*72|     |     70| 71|   |                
+`-------' `-----'  `-----------------------------------'        `-----'     `---'     `---------------'                
+*: E0 prefixed                                                                                                         
+^7C: rE0 r12 rE0 r7C rE0 rF0 r7C rE0 rF0 r12
+^77: rE1 r14 r77 rE1 rF0 r14 rF0 r77
+```
+https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850855323  
+
+### IBM 5576 Code Set 3
+
 
 ```
 IBM 5576-001 124-key Code Set 3:
@@ -710,8 +741,8 @@ Differences from IBM 122-key:
 76 -> 7E
 7E -> 76
 ```
-
 https://github.com/tmk/tmk_keyboard/issues/685#issuecomment-850761559
+
 
 ### Quckey! PS/2 Converter for IBM 5576
 Quckey! uses Code Set 82h to convert 5576 to standard JIS 106-key keyboard.
