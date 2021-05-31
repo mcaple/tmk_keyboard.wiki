@@ -695,6 +695,7 @@ http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
 5576-A01: http://blog-imgs-75.fc2.com/k/c/g/kcg0319/securedownload_20150302100522d30.jpg
 
 ### IBM 5576 Code Set 82h
+Code Set 82h is not useful for 5576-001, which is a terminal keyboard and fits better with Code Set 3.
 ```
 5576-001 124-key Code Set 82h:
              ,---------------.  ,---------------.  ,---------------.                                                   
@@ -735,9 +736,6 @@ IBM 5576-002 106-key Code Set 82h:
 |-----------------------------------------------------------| ,-----------. |-----------|*5A|
 | 14  |   |  13 |  67  |  29   |  64  | *11 |  11 |   | *14 | |*6B|*72|*74| |     70| 71|   |
 `-----'   `---------------------------------------'   `-----' `-----------' `---------------'
-
-| Ctrl|   |漢字 |無変換|       | 変換 |ひら |前面 |   | Ctrl|
-`-----'   `---------------------------------------'   `-----'
 Speculation from 5576-001 CS82h and Quckey! translation table.
 ```
 
