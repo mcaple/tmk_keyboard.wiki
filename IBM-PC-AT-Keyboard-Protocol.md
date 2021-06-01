@@ -428,6 +428,10 @@ https://github.com/tmk/tmk_keyboard/issues/687
 
 https://user-images.githubusercontent.com/7271421/120397187-1f8f4500-c338-11eb-935e-376645d7354b.jpg
 
+It doesn't seem to be configurable of keyboard ID.
+
+https://user-images.githubusercontent.com/7271421/120395902-0f766600-c336-11eb-9fc2-607a3a43a558.jpeg
+
 ## BFB0
 ### IBM RT Keyboard(Code Set 3)
 https://deskthority.net/viewtopic.php?p=105422#p105422
