@@ -422,6 +422,10 @@ ID can be configured with DIP swithes or pins.
 http://www.seasip.info/VintagePC/ibm_1390876.html
 http://www.seasip.info/VintagePC/ibm_6110344.html
 
+## 7F7F
+### IBM Terminal 101 1394204
+https://github.com/tmk/tmk_keyboard/issues/687
+
 ## BFB0
 ### IBM RT Keyboard(Code Set 3)
 https://deskthority.net/viewtopic.php?p=105422#p105422
