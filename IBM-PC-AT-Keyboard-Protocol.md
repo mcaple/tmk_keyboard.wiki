@@ -675,11 +675,11 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 
 
 ## IBM 5576 Scan Codes Set
-The 5576 keyboard supports special code sets. Resouces says 5576-001 doesn't support Code Set 1, 3 and 81h, though, 5576-001 can work with Code Set 3 actually.
+The 5576 keyboard series supports special code sets. 
 
-The 5576 keyboads starts up with Code Set 2 which doesn't enable Japanese specific keys and emulates US layout. Code Set 2 is not useuful in fact.
+The 5576 keyboads starts up with Code Set 2 which doesn't enable Japanese specific keys and emulates US layout. Code Set 2 is not useuful in fact. TMK IBMPC converter uses Code Set 3 for 5576-001 and Code Set 82h for 5576-002 and 5576-003. Resouces says 5576-001 doesn't support Code Set 1, 3 and 81h, though, 5576-001 can work with Code Set 3 actually.
 
-TMK IBMPC converter uses Code Set 3 for 5576-001 and Code Set 82h for 5576-002 and 5576-003.  
+5576-A01 is completely compatible to standard Japanese PS/2 keyboard.
 
 |Code Set|Description|
 |-|-|
@@ -693,6 +693,10 @@ TMK IBMPC converter uses Code Set 3 for 5576-001 and Code Set 82h for 5576-002 a
 https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
 
 http://radioc.web.fc2.com/column/ps55/ps55kbd_scancode.htm
+
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-8.html#ss8.3
+
+### IBM 5576 Keyboard Layout
 
 5576-001: http://zigsow.jp/img.php?a=a&filename=mi_100977_1359272740_1521804289.jpg
 
