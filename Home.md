@@ -40,6 +40,18 @@ brew install dfu-programmer
 
 [MacPorts](https://www.macports.org/), [CrossPack](https://obdev.at/products/crosspack/index.html) or [[Build on VirtualBox]] may be option if you want.
 
+## Build on Linux
+If you are on Ubuntu or similar distribution you will need to install following packages.
+
+    git unzip build-essential make
+
+for AVR microcntroller:
+
+    gcc-avr avr-libc binutils-avr dfu-programmer
+
+for ARM Cortex-M:
+
+    binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib dfu-util
 
 
 # Flash firmware
