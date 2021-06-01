@@ -426,6 +426,8 @@ http://www.seasip.info/VintagePC/ibm_6110344.html
 ### IBM Terminal 101 1394204
 https://github.com/tmk/tmk_keyboard/issues/687
 
+https://user-images.githubusercontent.com/7271421/120397187-1f8f4500-c338-11eb-935e-376645d7354b.jpg
+
 ## BFB0
 ### IBM RT Keyboard(Code Set 3)
 https://deskthority.net/viewtopic.php?p=105422#p105422
