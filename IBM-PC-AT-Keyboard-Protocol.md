@@ -677,6 +677,10 @@ https://gist.github.com/tmk/22cb8680ca8ef854630ecd1953268c5b
 ## IBM 5576 Scan Codes Set
 The 5576 keyboard supports special code sets. Resouces says 5576-001 doesn't support Code Set 1, 3 and 81h, though, 5576-001 can work with Code Set 3 actually.
 
+The 5576 keyboads starts up with Code Set 2 which doesn't enable Japanese specific keys and emulates US layout. Code Set 2 is not useuful in fact.
+
+TMK IBMPC converter uses Code Set 3 for 5576-001 and Code Set 82h for 5576-002 and 5576-003.  
+
 |Code Set|Description|
 |-|-|
 |1| without Japanese specific key support|
