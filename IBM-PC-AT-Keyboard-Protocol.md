@@ -432,6 +432,10 @@ It doesn't seem to be configurable of keyboard ID.
 
 https://user-images.githubusercontent.com/7271421/120395902-0f766600-c336-11eb-9fc2-607a3a43a558.jpeg
 
+It doesn't support F0 command and always uses Code Set 3.
+
+https://github.com/tmk/tmk_keyboard/issues/687#issuecomment-852610160
+
 ## BFB0
 ### IBM RT Keyboard(Code Set 3)
 https://deskthority.net/viewtopic.php?p=105422#p105422
