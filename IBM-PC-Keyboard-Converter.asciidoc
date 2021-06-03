@@ -5,7 +5,7 @@ https://geekhack.org/index.php?topic=103648.0
 
 
 = Default Mapping
-== Scan Code Set 1
+== XT - Scan Code Set 1
 === XT 83-key
     ,-------.  ,--------------------------------------------------------------------------.
     | F1| F2|  |Esc|  1|  2|  3|  4|  5|  6|  7|  8|  9|  0|  -|  =|  BS  |NumLck |ScrLck |
@@ -77,7 +77,7 @@ https://geekhack.org/index.php?topic=103648.0
 
 
 
-== Scan Code Set 2
+== AT - Scan Code Set 2
 === Full-key
             ,-----------------------------------------------.
             |F13|F14|F15|F16|F17|F18|F19|F20|F21|F22|F23|F24|
@@ -148,7 +148,7 @@ https://geekhack.org/index.php?topic=103648.0
 
 
 
-== Scan Code Set 3
+== Terminal - Scan Code Set 3
 === 122-key
                   ,-----------------------------------------------.
                   |F13|F14|F15|F16|F17|F18|F19|F20|F21|F22|F23|F24|
