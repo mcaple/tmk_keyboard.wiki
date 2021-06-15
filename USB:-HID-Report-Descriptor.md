@@ -286,3 +286,6 @@ https://gist.github.com/tmk/8e8e6185af93e4e3ccd2660684f9cf7c
 
 ## Griffin PowerMate
 https://forum.pjrc.com/threads/52752-USBHost-for-Griffin-Powermate?p=181527&viewfull=1#post181527
+
+## EzKEY Corp. USB to PS2 Adaptor v1.09
+https://gist.github.com/tmk/593657709a4cdc67799db60665e18f4b
