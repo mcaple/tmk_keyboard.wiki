@@ -43,6 +43,8 @@ https://en.wikipedia.org/wiki/IntelliMouse
 
 
 # Logitech
+Logitech PS/2++ protocol
+
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
 
 https://github.com/torvalds/linux/blob/d2912cb15bdda8ba4a5dd73396ad62641af2f520/drivers/input/mouse/logips2pp.c#L41
