@@ -1,4 +1,8 @@
 # Commands
+# E6 - Set Scaling 1:1
+
+# E7 - Set Scaling 2:1
+
 # F3 - Set Sampling Rate
 Set mouse sample rate in Hz. 
 
