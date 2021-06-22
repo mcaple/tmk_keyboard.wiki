@@ -1,6 +1,10 @@
 # Specification
 https://www.usb.org/documents
 
+## HID Usage Tables
+https://www.usb.org/document-library/hid-usage-tables-122
+
+
 # HID Report Dump
 ```
 usbhid-dump -eall -t10000 -d feed:caaa
