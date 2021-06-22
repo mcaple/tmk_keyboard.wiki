@@ -1,6 +1,7 @@
 # Specification
 https://www.usb.org/documents
-
+## HID
+https://www.usb.org/document-library/device-class-definition-hid-111
 ## HID Usage Tables
 https://www.usb.org/document-library/hid-usage-tables-122
 
