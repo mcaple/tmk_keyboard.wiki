@@ -62,10 +62,14 @@ https://github.com/torvalds/linux/blob/d2912cb15bdda8ba4a5dd73396ad62641af2f520/
 
 
 ## Logitech Data
+Logitec Mouse report consists of 3 bytes and reports following data.
+
 - X: 9-bit, -255(0x101) to 255(0x0FF)
 - Y: 9-bit, -255(0x101) to 255(0x0FF)
 - Wheel: 5-bit, -15(0x11) to 15(0x0F)
 - Buttons: Left, Right, Middle, Back, Forward, Up, Down, Task, ...
+
+Standard PS/2 mouse data Byte0 looks like this. Logitech mouse never overflow on X and Y count, so the overflow bits are useded to discriminate four kind of data reports.
 
 Byte0:
 |Bit|Description|
@@ -79,10 +83,10 @@ Byte0:
 |Bit 1 |Right button|
 |Bit 0 |Left button|
 
-Logitech mouse doesn't overflow on X and Y count, the overflow bits are useded to discriminate data kind.
 
 
-### Cursor Data
+
+### 1. Cursor Data
 When both Bit7 and Bit6 is 0(Byte0 == XY-sign | 0x08 | 3-buttons)
 
 Byte0:
@@ -101,7 +105,7 @@ Byte1: X movement, 8-bit
 
 Byte2: Y movement, 8-bit
 
-### Extra Button Data 1
+### 2. Extra Button Data 1
 When Overflow bits are 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xD2
 Byte2: Bit4: Back button, Bit5: Forward button
 
@@ -117,7 +121,7 @@ Byte2:
 |Bit 1 |0|
 |Bit 0 |0|
 
-### Extra Button Data 2
+### 3. Extra Button Data 2
 When Overflow bits are 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xE2
 
 Byte2:
@@ -132,7 +136,7 @@ Byte2:
 |Bit 1 |??? button|
 |Bit 0 |??? button|
 
-### Wheel Data
+### 4. Wheel Data
 When Overflow bits are 1(Byte0 == 0xC8|3-buttons), Byte1 is 0xD6 or 0xDE
 
 Wheel movement: 5-bit, -1(0x1F) or 1(0x01) [-15(0x11) to 15(0x0F) in theory]
