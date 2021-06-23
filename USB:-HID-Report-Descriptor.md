@@ -289,3 +289,6 @@ https://forum.pjrc.com/threads/52752-USBHost-for-Griffin-Powermate?p=181527&view
 
 ## EzKEY Corp. USB to PS2 Adaptor v1.09
 https://gist.github.com/tmk/593657709a4cdc67799db60665e18f4b
+
+## Ducky One 2 Mini
+https://gist.github.com/tmk/2f3a680cfe4cba78b678611032ac20e4
