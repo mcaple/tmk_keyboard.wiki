@@ -294,3 +294,6 @@ https://gist.github.com/tmk/593657709a4cdc67799db60665e18f4b
 Extracted by USB Device Tree Viewer. No HID Report Descriptor.
 
 https://gist.github.com/tmk/2f3a680cfe4cba78b678611032ac20e4
+
+1.0.9:
+https://gist.github.com/tmk/79068a4fcc922e8877691d5518513914
