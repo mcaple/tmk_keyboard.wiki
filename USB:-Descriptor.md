@@ -21,6 +21,8 @@ These tools can be used to get descriptors.
 
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 
+- [win-hid-dump](https://github.com/todbot/win-hid-dump)
+
 
 ## On Linux
 You can use `lsusb -v` to get descriptor. To designate your device give vendor and product ID to `-d` option.
