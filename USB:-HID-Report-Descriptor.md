@@ -1,7 +1,7 @@
 # On Windows and MacOS
 See this page.
 
-https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor
+https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#how-to-get-descriptor
 
 
 # On Linux
