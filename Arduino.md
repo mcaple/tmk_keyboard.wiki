@@ -14,7 +14,12 @@ It seems that arduino-cli doesn't use Arduino IDE files. You don't have to insta
 
 
 ## Example
-###  Compile
+### Serial Monitor Alternatives
+- cutecom - GUI App
+- microcom
+- jerm
+
+### Compile
 Build files are located under build/ in sketch directory.
 
     $ arduino-cli compile -v -b arduino:avr:uno ~/Arduino/Blink
