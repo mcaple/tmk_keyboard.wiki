@@ -17,7 +17,10 @@ It seems that arduino-cli doesn't use Arduino IDE files. You don't have to insta
 ### Serial Monitor Alternatives
 - cutecom - GUI App
 - microcom
+- picocom
 - jerm
+
+https://alternativeto.net/software/minicom/?platform=linux
 
 ### Compile
 Build files are located under build/ in sketch directory.
