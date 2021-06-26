@@ -19,14 +19,19 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 # How to get descriptor
 
 ## On Windows
-### USB Device Tree Viewer
-Use [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download). 
+### USB Tree Viewer
+Use [USB Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download). 
 
 You may have to **run it as administrator** to get HID Report descriptor.
 
 Just select your USB device in tree view, the tool shows USB descriptor in right pane.
 
 ![](https://i.imgur.com/SdX7uZil.jpg)
+
+USB Tree Viewer shows Report Descriptor successfully with some devices but error like below with other devices. This seems to depend on device implementation.
+
+    Error reading descriptor : ERROR_INVALID_PARAMETER (due to a obscure limitation of the Win32 USB API, see UsbTreeView.txt)
+
 
 ### Alternatives
 Other tools below may be also useful. Not confirmed.
