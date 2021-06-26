@@ -1,3 +1,6 @@
+# USB Descriptor in 'USB in a NutShell'
+https://www.beyondlogic.org/usbnutshell/usb5.shtml
+
 # Device Descriptor
 ## bMaxPacketSize0
 
@@ -9,8 +12,8 @@
 
 https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
-# USB Descriptor in 'USB in a NutShell'
-https://www.beyondlogic.org/usbnutshell/usb5.shtml
+# HID Report Descriptor
+https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
 
 # How to get descriptor
@@ -93,8 +96,7 @@ This gives you info perhaps?
 
     system_profiler SPUSBDataType
 
-## HID Report Descriptor
-https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
+
 
 
 
