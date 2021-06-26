@@ -23,6 +23,7 @@ You may have to **run it as administrator** to get HID Report descriptor.
 
 Just select your USB device in tree view, the tool shows USB descriptor in right pane.
 
+![](https://i.imgur.com/SdX7uZil.jpg)
 
 ### Alternatives
 Other tools below may be also useful. Not confirmed.
@@ -86,6 +87,8 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
 
 ## On MacOS
+Good method to get USB descriptor on MacOS is not known yet.
+
 This gives you info perhaps?
 
     system_profiler SPUSBDataType
