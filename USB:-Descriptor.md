@@ -168,3 +168,9 @@ https://geekhack.org/index.php?topic=110250.0
 
 ## Nintendo SWITCH Pro Controller
 https://gist.github.com/tmk/9725596c6726b561ad2bf1f1e07e1523
+
+##  Connectpro UD-12+ KVM
+https://gist.github.com/tmk/2a4026e322a561687485c2537ad4421b
+
+## RealForce R2
+https://gist.github.com/tmk/7c089602ce7eb70b9be64c7e822be3b9
