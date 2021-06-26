@@ -98,7 +98,7 @@ These commands may give useuful info, perhaps?
 
     ioreg -p IOUSB -w0 -l
 
-
+Both commands don't seem to give useful informaions so much unfortuantely. Use Windows or Linux for the purpose if possible.
 
 
 
