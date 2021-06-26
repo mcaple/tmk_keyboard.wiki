@@ -92,9 +92,11 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 ## On MacOS
 Good method to get USB descriptor on MacOS is not known yet.
 
-This gives you info perhaps?
+These commands may give useuful info, perhaps?
 
     system_profiler SPUSBDataType
+
+    ioreg -p IOUSB -w0 -l
 
 
 
