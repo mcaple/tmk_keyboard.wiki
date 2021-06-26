@@ -16,15 +16,23 @@ https://www.beyondlogic.org/usbnutshell/usb5.shtml
 # How to get descriptor
 
 ## On Windows
-These tools can be used to get descriptors.
-- [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) (Recommended 2019-09-26)
+### USB Device Tree Viewer
+Use [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download). 
 
-- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
+You may have to **run it as administrator** to get HID Report descriptor.
 
+Just select your USB device in tree view, the tool shows USB descriptor in right pane.
+
+
+### Alternatives
+Other tools below may be also useful. Not confirmed.
 - [win-hid-dump](https://github.com/todbot/win-hid-dump)
+- [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
+- https://www.eltima.com/products/usb-port-monitor/ (14-day free tiral)
 
 
 ## On Linux
+### lsusb
 You can use `lsusb -v` to get descriptor. To designate your device give vendor and product ID to `-d` option.
 
     lsusb -v -d feed:cafe
