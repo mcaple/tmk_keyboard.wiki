@@ -1,3 +1,10 @@
+# Keyboard Test Tool
+### EK Switch Hitter
+https://web.archive.org/web/20190428204254/https://www.elitekeyboards.com/switchhitter.php
+### AquaKeyTest
+https://geekhack.org/index.php?topic=34670.0
+
+
 # TMK USB NKRO
 ## MEMO
 https://github.com/tmk/tmk_keyboard/blob/1a02ebcc612e9a9c0d87e02295c7258de3a70ccc/tmk_core/doc/USB_NKRO.txt
