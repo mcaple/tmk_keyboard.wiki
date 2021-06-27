@@ -24,9 +24,9 @@ Byte0:
 |Bit 5 |0 = Disable / 1 = Enable|
 |Bit 4 |0 = Scaling 1:1 / 1 = Scaling 2:1|
 |Bit 3 |0 = Always (Reserved for future use)|
-|Bit 2 |1 = Left button depressed (TrackPoint system or external device)|
-|Bit 1 |1 = Middle button depressed (TrackPoint system or external device)|
-|Bit 0 |1 = Right button depressed (TrackPoint system or external device)|
+|Bit 2 |1 = Left button depressed|
+|Bit 1 |1 = Middle button depressed|
+|Bit 0 |1 = Right button depressed|
 
 Byte 1: Current resolution setting (Same format as second byte of ”E8” command)
 
@@ -46,6 +46,8 @@ Byte 2: Current sampling rate (Same format as second byte of ”F3” command)
 
 # TrackPoint
 https://web.archive.org/web/20100613123840/http://wwwcssrv.almaden.ibm.com/trackpoint/files/ykt3eext.pdf
+
+https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.c
 
 # Intellimouse Explorer
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
