@@ -3,6 +3,27 @@
 https://web.archive.org/web/20190428204254/https://www.elitekeyboards.com/switchhitter.php
 ### AquaKeyTest
 https://geekhack.org/index.php?topic=34670.0
+### usbhid-dump
+https://github.com/DIGImend/usbhid-dump
+
+You can see report data in stream mode of usbhiddump.
+```
+$ sudo usbhid-dump -d feed:caaa -es                                                                                   
+Starting dumping interrupt transfer stream                                                                            
+with 1 minute timeout.                                                                                                
+                                                                                                                      
+005:091:003:STREAM             1624765630.955897
+ 00 10 00 40 00 00 00 00 00 00 00 00 00 00 00 00           
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00           
+                                                           
+005:091:003:STREAM             1624765630.970874           
+ 00 90 00 40 00 00 00 00 00 00 00 00 00 00 00 00           
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+                             
+005:091:003:STREAM             1624765631.054870           
+ 00 90 40 40 00 00 00 00 00 00 00 00 00 00 00 00
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+```
 
 
 # TMK USB NKRO
