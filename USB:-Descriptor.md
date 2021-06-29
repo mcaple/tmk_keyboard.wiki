@@ -35,6 +35,7 @@ USB Tree Viewer shows Report Descriptor successfully with some devices but error
 
 ### Alternatives
 Other tools below may be also useful. Not confirmed.
+- https://www.thesycon.de/eng/usb_descriptordumper.shtml
 - [win-hid-dump](https://github.com/todbot/win-hid-dump)
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 - https://www.eltima.com/products/usb-port-monitor/ (14-day free tiral)
