@@ -2,7 +2,11 @@
 ## Minmal firmware Build
 for non-keyboard project
 
-- NO_KEYBOARD or KEYBOARD_ENABLE build option for minimal build
+- NO_KEYBOARD build option for minimal build
+- 6KRO_ENABLE(boot keyboard compatible when report protocol)
+- NKRO_ENABLE
+
+currently keyboard function is built automatically without any options.
 
 ## Mouse Scroll Wheel Emulation
 two implementatons exists on PS/2 and ADB.
