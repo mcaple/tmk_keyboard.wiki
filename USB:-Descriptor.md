@@ -18,6 +18,14 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
 # How to get descriptor
 
+## USB Decriptor Dumper
+https://github.com/tmk/tmk_keyboard/tree/master/converter/usb_desc_dump
+
+If following methods doessn't work for you try this.
+You need [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) or USB Host Shield with Arduino Leonardo.
+
+
+
 ## On Windows
 ### USB Tree Viewer
 Use [USB Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download). 
