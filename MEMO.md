@@ -19,3 +19,5 @@ TODO: Fix
 
 ## MOUSE_ENABLE/MOUSEKEY_ENABLE Build Option
 need to be organized
+
+MOUSE_ENABLE is needed for mouse project without mouse key feature. It enables mouse output interface.
