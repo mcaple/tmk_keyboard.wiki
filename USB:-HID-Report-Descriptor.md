@@ -291,9 +291,14 @@ https://forum.pjrc.com/threads/52752-USBHost-for-Griffin-Powermate?p=181527&view
 https://gist.github.com/tmk/593657709a4cdc67799db60665e18f4b
 
 ## Ducky One 2 Mini
-Extracted by USB Device Tree Viewer. No HID Report Descriptor.
+This keyboad doesn't have Boot Keyboard support.
 
-https://gist.github.com/tmk/2f3a680cfe4cba78b678611032ac20e4
+https://gist.github.com/tmk/6c9b88c117725446dd768a4270847019
 
+
+Followings were extracted by USB Device Tree Viewer. No HID Report Descriptor.
 1.0.9:
 https://gist.github.com/tmk/79068a4fcc922e8877691d5518513914
+
+1.0.8?:
+https://gist.github.com/tmk/2f3a680cfe4cba78b678611032ac20e4
