@@ -188,3 +188,40 @@ https://gist.github.com/tmk/2a4026e322a561687485c2537ad4421b
 
 ## RealForce R2
 https://gist.github.com/tmk/7c089602ce7eb70b9be64c7e822be3b9
+
+## Apple Magic Keyboard model A1644
+https://gist.github.com/tmk/0626b78f73575d5c1efa86470c4cdb18
+
+https://github.com/tmk/tmk_keyboard/issues/606
+
+
+## HHKB Classic
+https://gist.github.com/tmk/5e29450724fc30d06681212b0e9b5056
+
+## Adafruit nRF52 Arduino hid_keyboard example
+https://gist.github.com/tmk/8e8e6185af93e4e3ccd2660684f9cf7c
+
+## Griffin PowerMate
+https://forum.pjrc.com/threads/52752-USBHost-for-Griffin-Powermate?p=181527&viewfull=1#post181527
+
+## EzKEY Corp. USB to PS2 Adaptor v1.09
+https://gist.github.com/tmk/593657709a4cdc67799db60665e18f4b
+
+## Ducky One 2 Mini
+This keyboad doesn't have Boot Keyboard support.
+
+https://gist.github.com/tmk/6c9b88c117725446dd768a4270847019
+
+
+Followings were extracted by USB Device Tree Viewer. No HID Report Descriptor.
+1.0.9:
+https://gist.github.com/tmk/79068a4fcc922e8877691d5518513914
+
+1.0.8?:
+https://gist.github.com/tmk/2f3a680cfe4cba78b678611032ac20e4
+
+## Logitech MX518 Legendary
+https://gist.github.com/tmk/2407fdaa73deb35082154c3ba81c84ef
+
+## Logitech MX510
+https://gist.github.com/tmk/344c185fd2834d2142ae50dccb0916f8
