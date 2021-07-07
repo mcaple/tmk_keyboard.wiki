@@ -727,7 +727,7 @@ The 5576 keyboads starts up with Code Set 2 which doesn't enable Japanese specif
 |2| without Japanese specific key support|
 |3| All keys can be used|
 |81h| Code Set 1 with Japanese specific key support|
-|82h| Code Set 1 with Japanese specific key support|
+|82h| Code Set 2 with Japanese specific key support|
 |8Ah| IBM 5550 compatible |
 
 https://diarywind.com/blog/e/ibm-5576002-keyboard-info.html
