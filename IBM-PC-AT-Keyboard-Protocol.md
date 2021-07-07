@@ -460,6 +460,12 @@ Command F2 and ED(p.9-5):
 |6 |Caps lock|
 |7 |Scroll lock |
 
+## 00
+All PS/2 Mouses send AA 00 at startup and responds with *one-byte* `00` to F2 command.
+
+Microsoft IntelliMouse and ExplorerMouse respods with id `03` and `04` respectively after proprietary intialization command sequence.
+
+
 ## Keyboard ID configuration
 ### IBM 1389160 122 Key Terminal Keyboard
 DIP Switch: 0100 0000(~0xBF) [pic](https://cdn11.bigcommerce.com/s-a1x7hg2jgk/images/stencil/1280x1280/products/32942/174351/ibm-1389160-122-key-terminal-keyboard-5-pin-din-model-m-25.20__11563.1490253022.jpg?c=2?imbypass=on)
