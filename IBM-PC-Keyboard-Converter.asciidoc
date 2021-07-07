@@ -1,7 +1,12 @@
 :toc:
+= IBM PC Keyboard Converter
 
-= Discussion
-https://geekhack.org/index.php?topic=103648.0
+
+
+= Resources
+*Discussion:* https://geekhack.org/index.php?topic=103648.0
+
+*Source Code:* https://github.com/tmk/tmk_keyboard/tree/master/converter/ibmpc_usb
 
 
 = Keyboard Discrimination
