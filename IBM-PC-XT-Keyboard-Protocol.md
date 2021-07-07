@@ -324,6 +324,9 @@ p13: https://archive.org/details/grokking-the-mcs-48
 Colppit oscillator: 7.34MHz(47uH,20pF,20pF)?
 https://www.electronics-tutorials.ws/oscillator/colpitts.html
 
+Max clock frequency of 8048/8049 is 6MHz or 11MHz for faster version.
+https://en.wikipedia.org/wiki/Intel_MCS-48#Variants
+
 
 ## Connector
 DIN 5P 180-degree
