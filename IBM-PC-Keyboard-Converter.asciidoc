@@ -4,6 +4,38 @@
 https://geekhack.org/index.php?topic=103648.0
 
 
+= Keyboard Discrimination
+This section explains how the converter determines proper protocol and scan code set for keyboard. The converter need to do that before starting to receive and translate scan codes from keyboard.
+
+== Keyboard ID                                                                                                        
+After startup the converter sends 0xF2 command to get keyboard ID and sees how the keyboard responds to the command.   
+                                                                                                                       
+Response from keyboard:         
+
+- XT keyboard doesn't support any command and returns no response.                                                     
+- AT keyboard should respond with 0xFA to the command but returns no keyboard ID.                                      
+- PS/2 keyboard should respond with 0xFA to the command, followd by keyboard ID, such as 0xAB86.
+- Terminal keyboard should respond with 0xFA to the command, followed by keyboard ID, such as 0xBFBF.
+- PS/2 mouse should respond with 0xFA to the command, followd by single-byte ID 0x00.                                  
+
+Now we can dscriminate the keyboard and determine suitable protocol and scan code set as described below.              
+
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#keyboard-id                                       
+
+== Protocol
+- Signals from XT keyboard are recognized by XT protocol.                                                              
+- Signals from AT, PS/2 and Terminal keyboard are recognized by AT protocol.                                           
+- Signals from PS/2 mouse are also recognized by AT protocol.                                                          
+
+== Scan code Set   
+- Scan codes from XT keyboard are handled as CodeSet1.
+- Scan codes from AT and PS/2 keyboard are handled as CodeSet2.
+- Scan codes from Terminal keyhboard are handled as CodeSet3.
+                    
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#scan-codes                                        
+                                                                                 
+
+
 = Default Mapping
 == XT - Scan Code Set 1
 === XT 83-key
