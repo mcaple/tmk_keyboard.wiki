@@ -321,6 +321,9 @@ D-12, D-14: http://www.bitsavers.org/pdf/ibm/pc/xt/1502237_PC_XT_Technical_Refer
 Assuming oscillator frequency is around 6MHz, machine cycle will be 2.5us(15/F).
 p13: https://archive.org/details/grokking-the-mcs-48
 
+Colppit oscillator: 7.34MHz(47uH,20pF,20pF)?
+https://www.electronics-tutorials.ws/oscillator/colpitts.html
+
 
 ## Connector
 DIN 5P 180-degree
