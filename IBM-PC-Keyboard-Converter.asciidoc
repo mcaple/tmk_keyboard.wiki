@@ -4,6 +4,7 @@
 
 
 = Resources
+- Prebuilt TMK Converters: https://geekhack.org/index.php?topic=72052.0
 - Source Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/ibmpc_usb
 - Discussion: https://geekhack.org/index.php?topic=103648.0
 - XT Protocol: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol
