@@ -18,7 +18,7 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
 # How to get descriptor
 
-## USB Decriptor Dumper
+## USB Descriptor Dumper
 If you have [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) or USB Host Shield with Arduino Leonardo 
 try prebuilt firmware of USB Descriptor Dumper. You can get USB descriptors in HEX format including HID Report descriptor. 
 
