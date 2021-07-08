@@ -19,17 +19,15 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 # How to get descriptor
 
 ## USB Decriptor Dumper
-If methods below doessn't work for you try this.
-You need [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) or USB Host Shield with Arduino Leonardo.
-
-Dump descriptors in HEX format with this firmware.
+If you have [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) or USB Host Shield with Arduino Leonardo 
+try prebuilt firmware of USB Descriptor Dumper. You can get USB descriptors in HEX format including HID Report descriptor. 
 
 https://github.com/tmk/tmk_keyboard/tree/master/converter/usb_desc_dump
 
-And then parse the HEX data with this online tool.
+To check descriptor contente use parser tool.
 
-https://eleccelerator.com/usbdescreqparser/
-
+- Online USB descriptor parser: https://eleccelerator.com/usbdescreqparser/
+- HID Report descriptor parser: https://github.com/DIGImend/hidrd
 
 ## On Windows
 ### USB Tree Viewer
