@@ -102,8 +102,7 @@ Device Descriptor:
 
 Also check this to get HID Report Descriptor.
 
-https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
-
+https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor#lsusb-on-linux
 
 
 ## On MacOS
