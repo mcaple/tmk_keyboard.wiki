@@ -29,6 +29,12 @@ To check descriptor contente use parser tool.
 - Online USB descriptor parser: https://eleccelerator.com/usbdescreqparser/
 - HID Report descriptor parser: https://github.com/DIGImend/hidrd
 
+
+## Wireshark - USB Capture
+https://wiki.wireshark.org/CaptureSetup/USB
+
+This works on Linux, MacOS and Widows. You need to check `GET_DESCRIPTOR` responses from captured data.
+
 ## On Windows
 ### USB Tree Viewer
 Use [USB Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download). 
