@@ -225,3 +225,6 @@ https://gist.github.com/tmk/2407fdaa73deb35082154c3ba81c84ef
 
 ## Logitech MX510
 https://gist.github.com/tmk/344c185fd2834d2142ae50dccb0916f8
+
+## Wacom Intuos S CTL-4100
+https://gist.github.com/tmk/2541aa5966fdaa3640f141e3a9d2f4bc
