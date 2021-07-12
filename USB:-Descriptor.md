@@ -236,6 +236,30 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
 
 
+# String Descriptor
+Index:0
+```C
+uint8_t bLength             // Size of this descriptor in bytes
+uint8_t bDescriptorType     // Constant STRING Descriptor Type 0x03
+uint16_t wLANGID[0]         // Number LANGID code              
+    :               :                                              
+uint16_t wLANGID[n]         // Number LANGID code  
+```
+
+Index:1-
+```C
+uint8_t bLength             // Size of this descriptor in bytes    
+uint8_t bDescriptorType     // Constant STRING Descriptor Type 0x03         
+uint16_t bString[x]         // UNICODE encoded string x = (bLength - 2) / 2
+```
+
+## Language IDs
+|Identifire|Language|
+|-|-|
+|0x0409 |English (United States)|
+|0x0411 |Japanese|
+
+
 # Device_Qualifier Descriptor
 The device_qualifier descriptor describes information about a high-speed capable device that would
 change if the device were operating at the other speed.
