@@ -78,6 +78,20 @@ USB 2.0 Spec 9.6.5
 https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
 
+# Configuration Descriptor
+```C
+uint8_t  bLength;               // Length of this descriptor.
+uint8_t  bDescriptorType;       // CONFIGURATION descriptor type 0x02
+uint16_t wTotalLength;          // Total length of all descriptors for this configuration.
+uint8_t  bNumInterfaces;        // Number of interfaces in this configuration.
+uint8_t  bConfigurationValue;   // Value of this configuration (1 based).
+uint8_t  iConfiguration;        // Index of String Descriptor describing the configuration.
+uint8_t  bmAttributes;          // Configuration characteristics.
+uint8_t  bMaxPower;             // Maximum power consumed by this configuration.
+```
+USB 2.0 Spec 9.6.3
+
+
 # Interface Descriptor
 ```C
 uint8_t bLength;            // Size of this descriptor in bytes
