@@ -78,6 +78,8 @@ https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
 
 # Configuration Descriptor
+When the host requests the configuration descriptor, all related interface and endpoint descriptors are returned (refer to Section 9.4.3).
+
 An endpoint is not shared among interfaces within a single configuration unless the endpoint is used by alternate settings of the same interface. Endpoints may be shared among interfaces that are part of different configurations without this restriction.
 
 ```C
