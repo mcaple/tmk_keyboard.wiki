@@ -49,6 +49,24 @@ https://www.usb.org/defined-class-codes
 </details>
 
 # Device Descriptor
+```C
+uint8_t  bLength;           // Length of this descriptor.
+uint8_t  bDescriptorType;   // DEVICE descriptor type (USB_DESCRIPTOR_DEVICE).
+uint16_t bcdUSB;            // USB Spec Release Number (BCD).
+uint8_t  bDeviceClass;      // Class code (assigned by the USB-IF). 0xFF-Vendor specific.
+uint8_t  bDeviceSubClass;   // Subclass code (assigned by the USB-IF).
+uint8_t  bDeviceProtocol;   // Protocol code (assigned by the USB-IF). 0xFF-Vendor specific.
+uint8_t  bMaxPacketSize0;   // Maximum packet size for endpoint 0.
+uint16_t idVendor;          // Vendor ID (assigned by the USB-IF).
+uint16_t idProduct;         // Product ID (assigned by the manufacturer).
+uint16_t bcdDevice;         // Device release number (BCD).
+uint8_t  iManufacturer;     // Index of String Descriptor describing the manufacturer.
+uint8_t  iProduct;          // Index of String Descriptor describing the product.
+uint8_t  iSerialNumber;     // Index of String Descriptor with the device's serial number.
+uint8_t  bNumConfigurations;// Number of possible configurations.
+```
+USB 2.0 Spec 9.6.5
+
 ## bMaxPacketSize0
 
 |Speed|Value|
