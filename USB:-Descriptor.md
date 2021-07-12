@@ -13,7 +13,8 @@ https://www.beyondlogic.org/usbnutshell/usb5.shtml
 https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
 # HID Descriptor
-Descriptor Type: 0x21
+https://www.usb.org/sites/default/files/hid1_11.pdf
+
 ```C                                                                                                      
     uint8_t  bLength;
     uint8_t  bDescriptorType;       // 0x21                                                                            
