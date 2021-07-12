@@ -1,9 +1,25 @@
 # USB Descriptor in 'USB in a NutShell'
 https://www.beyondlogic.org/usbnutshell/usb5.shtml
 
+# Descriptor Types
+|Descriptor |Types Value|
+|-|-|
+|DEVICE |1|
+|CONFIGURATION |2|
+|STRING |3|
+|INTERFACE |4|
+|ENDPOINT |5|
+|DEVICE_QUALIFIER |6|
+|OTHER_SPEED_CONFIGURATION |7|
+|INTERFACE_POWER |8|
+
+USB 2.0 9.4
+
 
 # Class Codes
 https://www.usb.org/defined-class-codes
+<details>
+<summary>Open</summary>
 
 |Base Class |Descriptor |Usage Description|
 |-|-|-|
@@ -30,6 +46,7 @@ https://www.usb.org/defined-class-codes
 |FEh |Interface |Application Specific|                                                                                 
 |FFh |Both |Vendor Specific|
 
+</details>
 
 # Device Descriptor
 ## bMaxPacketSize0
@@ -44,9 +61,18 @@ https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
 
 # Interface Descriptor
-
-
-
+```C
+uint8_t bLength;            // Size of this descriptor in bytes
+uint8_t bDescriptorType;    // INTERFACE Descriptor Type 0x04
+uint8_t bInterfaceNumber;   // Index of the interface in the current configuration
+uint8_t bAlternateSetting;  // Value used to select this alternate setting for the interface
+uint8_t bNumEndpoints;      // Number of endpoints used by this interface(excluding endpoint zero)   
+uint8_t bInterfaceClass;    // Interface class code                         
+uint8_t bInterfaceSubClass; // Interface subclass code                      
+uint8_t bInterfaceProtocol; // Interface protocol code                      
+uint8_t iInterface;         // Index of the string descriptor describing the interface
+```
+USB 2.0 Spec 9.6.5
 
 ## HID Class 03h
 
@@ -56,13 +82,16 @@ https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 |1 |Boot Interface Subclass|
 |2 - 255 |Reserved|
 
+HID Spec 4.2
+
 |Protocol Code |Description|
 |-|-|
 |0 |None|
 |1 |Keyboard|
 |2 |Mouse|
 |3 - 255 |Reserved|
-        
+
+HID Spec 4.3
 
 
 # HID Descriptor
