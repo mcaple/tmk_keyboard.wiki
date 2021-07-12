@@ -18,8 +18,7 @@ USB 2.0 9.4
 
 # Class Codes
 https://www.usb.org/defined-class-codes
-<details>
-<summary>Open</summary>
+<details><summary>Open</summary>
 
 |Base Class |Descriptor |Usage Description|
 |-|-|-|
@@ -128,6 +127,79 @@ HID Spec 4.2
 
 HID Spec 4.3
 
+
+
+# Endpoint Descriptor
+This descriptor contains the information
+required by the host to determine the bandwidth requirements of each endpoint. An endpoint descriptor is always returned as part of the configuration information returned by a GetDescriptor(Configuration) request.
+
+```C
+uint8_t  bLength;           // Length of this descriptor.
+uint8_t  bDescriptorType;   // ENDPOINT descriptor type 0x05
+uint8_t  bEndpointAddress;  // Endpoint address. Bit 7 indicates direction (0=OUT, 1=IN).
+uint8_t  bmAttributes;      // Endpoint transfer type.
+uint16_t wMaxPacketSize;    // Maximum packet size.
+uint8_t  bInterval;         // Interval for polling endpoint
+```
+
+<details>
+<summary>Open</summary>
+
+## bEndpointAddress
+The address of the endpoint on the USB device described by this descriptor. The address is encoded as follows:
+
+```
+Bit 3...0: The endpoint number
+Bit 6...4: Reserved, reset to zero
+Bit 7:     Direction, ignored forcontrol endpoints
+           0 = OUT endpoint
+           1 = IN endpoint
+```
+
+## bmAttributes
+This field describes the endpoint’s attributes when it isconfigured using the bConfigurationValue.
+```
+Bits 1..0: Transfer Type
+           00 = Control
+           01 = Isochronous
+           10 = Bulk
+           11 = Interrupt
+```
+If not an isochronous endpoint, bits 5..2 are reserved and must be set to zero. If isochronous, they are defined as follows:
+```
+Bits 3..2: Synchronization Type
+           00 = No Synchronization
+           01 = Asynchronous
+           10 = Adaptive
+           11 = Synchronous
+Bits 5..4: Usage Type
+           00 = Data endpoint
+           01 = Feedback endpoint
+           10 = Implicit feedback Data endpoint
+           11 = Reserved
+```
+
+## wMaxPacketSize
+For all endpoints, bits 10..0 specify the maximumpacket size (in bytes).
+
+For high-speed isochronous and interrupt endpoints:
+```
+Bits 12..11 specify the number of additional transaction opportunities per microframe:
+            00 = None (1 transaction per microframe)
+            01 = 1 additional (2 per microframe)
+            10 = 2 additional (3 per microframe)
+            11 = Reserved
+```
+Bits 15..13 are reserved and must be set to zero.
+
+## bInterval
+For full-/low-speed interrupt endpoints, the value of this field may be from 1 to 255.
+
+For full-/high-speed isochronous endpoints and high-speed interrupt endpoints, this value must be from 1 to 16 and is used as the exponent for a 2**(bInterval - 1). e.g., a bInterval of 4 means a period of 8 [2**(4-1)].
+
+For high-speed bulk/control OUT endpoints, the bInterval must specify the maximum NAK rate of the endpoint. A value of 0 indicates the endpoint never NAKs. Other values indicate at most 1 NAK each bInterval number of microframes. This value must be in the range from 0 to 255.
+
+</details>
 
 # HID Descriptor
 https://www.usb.org/sites/default/files/hid1_11.pdf
