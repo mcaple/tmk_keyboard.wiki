@@ -453,6 +453,9 @@ Both commands don't seem to give useful informaions so much unfortuantely. Use W
 
 
 # Descriptor Example
+## HHKB Professional PD-KB300
+https://gist.github.com/tmk/e9d5b0b514e9d0c353344d7d4424e653
+
 ## HHKB Professional 2 PD-KB400
 https://gist.github.com/tmk/62ba55c7a26078552084bccbaf70a19d
 
