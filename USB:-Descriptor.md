@@ -456,6 +456,8 @@ Both commands don't seem to give useful informaions so much unfortuantely. Use W
 ## HHKB Professional 2 PD-KB400
 https://gist.github.com/tmk/62ba55c7a26078552084bccbaf70a19d
 
+## HHKB Professional JP PD-KB420
+https://gist.github.com/tmk/267254db25f0039f2e51aa7918666164
 
 ## HHKB Professional Classic PD-KB401
 https://gist.github.com/tmk/5f22878a7ddca01e9174e5d6224395d2
