@@ -1,6 +1,36 @@
 # USB Descriptor in 'USB in a NutShell'
 https://www.beyondlogic.org/usbnutshell/usb5.shtml
 
+
+# Class Codes
+https://www.usb.org/defined-class-codes
+
+|Base Class |Descriptor |Usage Description|
+|-|-|-|
+|00h |Device |Use class information in the Interface Descriptors|
+|01h |Interface |Audio|
+|02h |Both |Communications and CDC Control|
+|03h |Interface |HID (Human Interface Device)|
+|05h |Interface |Physical|
+|06h |Interface |Image|
+|07h |Interface |Printer|
+|08h |Interface |Mass Storage|
+|09h |Device |Hub|
+|0Ah |Interface |CDC-Data|
+|0Bh |Interface |Smart Card|
+|0Dh |Interface |Content Security|
+|0Eh |Interface |Video|
+|0Fh |Interface |Personal Healthcare|
+|10h |Interface |Audio/Video Devices|
+|11h |Device |Billboard Device Class|
+|12h |Interface |USB Type-C Bridge Class|
+|DCh |Both |Diagnostic Device|
+|E0h |Interface |Wireless Controller|
+|EFh |Both |Miscellaneous|
+|FEh |Interface |Application Specific|                                                                                 
+|FFh |Both |Vendor Specific|
+
+
 # Device Descriptor
 ## bMaxPacketSize0
 
@@ -11,6 +41,29 @@ https://www.beyondlogic.org/usbnutshell/usb5.shtml
 |High Speed | 64 |
 
 https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
+
+
+# Interface Descriptor
+
+
+
+
+## HID Class 03h
+
+|Subclass Code |Description|
+|-|-|
+|0 |No Subclass|
+|1 |Boot Interface Subclass|
+|2 - 255 |Reserved|
+
+|Protocol |Code Description|
+|-|-|
+|0 |None|
+|1 |Keyboard|
+|2 |Mouse|
+|3 - 255 |Reserved|
+        
+
 
 # HID Descriptor
 https://www.usb.org/sites/default/files/hid1_11.pdf
