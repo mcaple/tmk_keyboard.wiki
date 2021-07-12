@@ -51,7 +51,7 @@ https://www.usb.org/defined-class-codes
 # Device Descriptor
 ```C
 uint8_t  bLength;           // Length of this descriptor.
-uint8_t  bDescriptorType;   // DEVICE descriptor type (USB_DESCRIPTOR_DEVICE).
+uint8_t  bDescriptorType;   // DEVICE descriptor type (USB_DESCRIPTOR_DEVICE). 0x01
 uint16_t bcdUSB;            // USB Spec Release Number (BCD).
 uint8_t  bDeviceClass;      // Class code (assigned by the USB-IF). 0xFF-Vendor specific.
 uint8_t  bDeviceSubClass;   // Subclass code (assigned by the USB-IF).
@@ -116,16 +116,16 @@ HID Spec 4.3
 https://www.usb.org/sites/default/files/hid1_11.pdf
 
 ```C                                                                                                      
-    uint8_t  bLength;
-    uint8_t  bDescriptorType;       // 0x21                                                                            
-    uint16_t bcdHID;                // Major(8), Minor(4), Revision(4)                                                 
-    uint8_t  bCountryCode;
-    uint8_t  bNumDescriptors;       // Total number of HID report descriptors for the interface.                                                                                                                                             
-    uint8_t  bDescriptorType2[0];   // Type of HID class descriptor                                                    
-    uint16_t wDescriptorLength[0];  // Length of HID class descriptor                                                  
-        :               :
-    uint8_t  bDescriptorType2[n];   // There can be multiple HID class descriptors                                        
-    uint16_t wDescriptorLength[n];                                                                                     
+uint8_t  bLength;
+uint8_t  bDescriptorType;       // HID descriptor type 0x21
+uint16_t bcdHID;                // Major(8), Minor(4), Revision(4)
+uint8_t  bCountryCode;
+uint8_t  bNumDescriptors;       // Total number of HID report descriptors for the interface.
+uint8_t  bDescriptorType2[0];   // Type of HID class descriptor
+uint16_t wDescriptorLength[0];  // Length of HID class descriptor
+    :               :
+uint8_t  bDescriptorType2[n];   // There can be multiple HID class descriptors
+uint16_t wDescriptorLength[n];
 ```
 HID Spec 6.2.1
 
@@ -138,8 +138,26 @@ HID Spec 6.2.1
 
 HID Spec 7.1
 
-# HID Report Descriptor
+## HID Report Descriptor
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
+
+# Device_Qualifier Descriptor
+The device_qualifier descriptor describes information about a high-speed capable device that would
+change if the device were operating at the other speed.
+
+```C
+uint8_t  bLength              // Number Size of descriptor
+uint8_t  bDescriptorType      // Constant Device Qualifier Type
+uint16_t bcdUSB               // BCD USB specification version number
+uint8_t  bDeviceClass         // Class Class Code
+uint8_t  bDeviceSubClass      // SubClass SubClass Code
+uint8_t  bDeviceProtocol      // Protocol Protocol Code
+uint8_t  bMaxPacketSize0      // Number Maximum packet size for other speed
+uint8_t  bNumConfigurations   // Number Number of Other-speed Configurations
+uint8_t  bReserved            // Zero Reserved for future use, must be zero
+```
+USB 2.0 Spec 9.6.2
+
 
 
 # How to get descriptor
