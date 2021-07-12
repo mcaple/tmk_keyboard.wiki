@@ -56,7 +56,7 @@ https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 |1 |Boot Interface Subclass|
 |2 - 255 |Reserved|
 
-|Protocol |Code Description|
+|Protocol Code |Description|
 |-|-|
 |0 |None|
 |1 |Keyboard|
