@@ -78,6 +78,8 @@ https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
 
 # Configuration Descriptor
+An endpoint is not shared among interfaces within a single configuration unless the endpoint is used by alternate settings of the same interface. Endpoints may be shared among interfaces that are part of different configurations without this restriction.
+
 ```C
 uint8_t  bLength;               // Length of this descriptor.
 uint8_t  bDescriptorType;       // CONFIGURATION descriptor type 0x02
