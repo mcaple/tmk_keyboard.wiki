@@ -205,6 +205,8 @@ For high-speed bulk/control OUT endpoints, the bInterval must specify the maximu
 
 </details>
 
+
+
 # HID Descriptor
 https://www.usb.org/sites/default/files/hid1_11.pdf
 
@@ -222,6 +224,9 @@ uint16_t wDescriptorLength[n];
 ```
 HID Spec 6.2.1
 
+<details><summary>Open</summary>
+
+## HID Class Descriptor Types
 |Value |HID Class Descriptor Types|
 |-|-|
 |0x21 |HID|
@@ -230,6 +235,50 @@ HID Spec 6.2.1
 |0x24-0x2F |Reserved|
 
 HID Spec 7.1
+
+## Country Codes
+|Code (decimal) |Country|
+|-|-|
+|00 |Not Supported|
+|01 |Arabic|
+|02 |Belgian|
+|03 |Canadian-Bilingual|
+|04 |Canadian-French|
+|05 |Czech Republic|
+|06 |Danish|
+|07 |Finnish|
+|08 |French|
+|09 |German|
+|10 |Greek|
+|11 |Hebrew|
+|12 |Hungary|
+|13 |International (ISO)|
+|14 |Italian|
+|15 |Japan (Katakana)|
+|16 |Korean|
+|17 |Latin American|
+|18 |Netherlands/Dutch|
+|19 |Norwegian|
+|20 |Persian (Farsi)|
+|21 |Poland|
+|22 |Portuguese|
+|23 |Russia|
+|24 |Slovakia|
+|25 |Spanish|
+|26 |Swedish|
+|27 |Swiss/French|
+|28 |Swiss/German|          
+|29 |Switzerland|
+|30 |Taiwan|
+|31 |Turkish-Q|
+|32 |UK|
+|33 |US|
+|34 |Yugoslavia|
+|35 |Turkish-F|
+|36-255 |Reserved|
+
+</details>
+
 
 ## HID Report Descriptor
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
