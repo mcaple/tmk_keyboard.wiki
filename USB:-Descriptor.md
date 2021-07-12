@@ -93,6 +93,9 @@ USB 2.0 Spec 9.6.3
 
 
 # Interface Descriptor
+An interface descriptor is always returned as part of a configuration descriptor. Interface descriptors cannot
+be directly accessed with a GetDescriptor() or SetDescriptor() request.
+
 ```C
 uint8_t bLength;            // Size of this descriptor in bytes
 uint8_t bDescriptorType;    // INTERFACE Descriptor Type 0x04
@@ -155,6 +158,8 @@ HID Spec 7.1
 ## HID Report Descriptor
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
+
+
 # Device_Qualifier Descriptor
 The device_qualifier descriptor describes information about a high-speed capable device that would
 change if the device were operating at the other speed.
@@ -171,6 +176,22 @@ uint8_t  bNumConfigurations   // Number Number of Other-speed Configurations
 uint8_t  bReserved            // Zero Reserved for future use, must be zero
 ```
 USB 2.0 Spec 9.6.2
+
+
+# Other_Speed_Configuration Descriptor
+The other_speed_configuration descriptor describes a configuration of a high-speed capable device if it were operating at its other possible speed. The structure of the other_speed_configuration is identical to a configuration descriptor. The host accesses this descriptor using the GetDescriptor() request. The descriptor type in the GetDescriptor() request is set to ther_speed_configuration.
+
+```C
+uint8_t  bLength;               // Length of this descriptor.
+uint8_t  bDescriptorType;       // Other_speed_Configuration descriptor type 0x07
+uint16_t wTotalLength;          // Total length of data returned
+uint8_t  bNumInterfaces;        // Number of interfaces supported by this speedconfiguration
+uint8_t  bConfigurationValue;   // Value to use to select configuration
+uint8_t  iConfiguration;        // Index of String Descriptor
+uint8_t  bmAttributes;          // Configuration characteristics.
+uint8_t  bMaxPower;             // Maximum power consumed by this configuration.
+```
+USB 2.0 Spec 9.6.4
 
 
 
