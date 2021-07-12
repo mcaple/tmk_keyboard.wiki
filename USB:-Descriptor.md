@@ -12,6 +12,31 @@ https://www.beyondlogic.org/usbnutshell/usb5.shtml
 
 https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
+# HID Descriptor
+Descriptor Type: 0x21
+```C                                                                                                      
+    uint8_t  bLength;
+    uint8_t  bDescriptorType;       // 0x21                                                                            
+    uint16_t bcdHID;                // Major(8), Minor(4), Revision(4)                                                 
+    uint8_t  bCountryCode;
+    uint8_t  bNumDescriptors;       // Total number of HID report descriptors for the interface.                                                                                                                                             
+    uint8_t  bDescriptorType2[0];   // Type of HID class descriptor                                                    
+    uint16_t wDescriptorLength[0];  // Length of HID class descriptor                                                  
+        :               :
+    uint8_t  bDescriptorType2[n];   // There can be multiple HID class descriptors                                        
+    uint16_t wDescriptorLength[n];                                                                                     
+```
+HID Spec 6.2.1
+
+|Value |HID Class Descriptor Types|
+|-|-|
+|0x21 |HID|
+|0x22 |Report|
+|0x23 |Physical descriptor|
+|0x24-0x2F |Reserved|
+
+HID Spec 7.1
+
 # HID Report Descriptor
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor
 
