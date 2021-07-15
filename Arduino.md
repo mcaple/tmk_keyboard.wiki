@@ -145,3 +145,16 @@ https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-supp
 
     $ arduino-cli completion bash > arduino-cli_completion.sh
     $ sudo mv arduino-cli_completion.sh /etc/bash_completion.d/
+
+
+
+# avrdude
+https://manpages.debian.org/testing/avrdude/avrdude.1.en.html
+
+For Leonardo or ATmega32u4 with Atmel bootloader
+
+    $ avrdude -patmega32u4 -cflip1 -Uflash:w:example.hex
+
+For Uno
+
+    $ avrdude -patmega328p -cavrdude -Uflash:w:example.hex -P/dev/ttyACM0
