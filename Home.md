@@ -56,8 +56,51 @@ for ARM Cortex-M:
 
 # Flash firmware
 To flash firmware there are several tools you can use with keyboard or converter.
-- Atmel FLIP
+
 - dfu-programmer
+- avrdude
+- QMK Toolbox
+- Atmel FLIP
+
+
+## dfu-programmer for Windows, Mac and Linux
+Install `dfu-programmer` with package manager like Brew, Mac Port or apt. Or refer http://dfu-programmer.github.io/ directly. For Windows see [[dfu-programmer-for-Windows]].
+
+0. Boot your device into **programming mode or bootloader** before flashing. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
+
+1. To flash firmware run three commands in terminal(cmd.exe for Windows/Terminal.app for Mac).
+```
+dfu-programmer <controller> erase --force
+dfu-programmer <controller> flash <your_firmware.hex>
+dfu-programmer <controller> reset
+```
+- Remove `--force` if you use **0.6.x** version.
+
+- `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Conveter) or **atmega32u2**(for other Converters and Alps64). 
+
+- `<your_firmware.hex>` part should be file path to firmware hex file. You can copy file path by draging the firmware file from Finder or Explorer into terminal window like [this](https://lifehacker.com/5382503/quickly-copy-file-paths-to-your-command-prompt-via-drag-and-drop).
+
+### Permission
+On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
+
+
+## avrdude
+https://manpages.debian.org/testing/avrdude/avrdude.1.en.html
+
+    $ avrdude -patmega32u4 -cflip1 -Uflash:w:example.hex
+
+Or
+
+    $ avrdude -patmega32u2 -cflip1 -Uflash:w:example.hex
+
+
+
+## QMK Toolbox
+This probably works for TMK also. https://github.com/qmk/qmk_toolbox
+
+You can download from: https://github.com/qmk/qmk_toolbox/releases
+
+
 
 ## Atmel FLIP for Windows
 
@@ -83,38 +126,6 @@ First, try to remove current driver and re-install from Device Manager. See [[Dr
 
 - FLIP: AtLibUsbDfu.dll not found
 - Could not open USB device
-
-
-
-## dfu-programmer for Windows, Mac and Linux
-Install `dfu-programmer` with package manager like Brew, Mac Port or apt. Or refer http://dfu-programmer.github.io/ directly. For Windows see [[dfu-programmer-for-Windows]].
-
-0. Boot your device into **programming mode or bootloader** before flashing. Usually you can start bootloader with **pressing program button** or specific key combo, consult with document of your device.
-
-1. To flash firmware run three commands in terminal(cmd.exe for Windows/Terminal.app for Mac).
-```
-dfu-programmer <controller> erase --force
-dfu-programmer <controller> flash <your_firmware.hex>
-dfu-programmer <controller> reset
-```
-- Remove `--force` if you use **0.6.x** version.
-
-- `<controller>` part will be **atmega32u4**(for HHKB/FC660C/FC980C Alt Controllers and USB-USB Conveter) or **atmega32u2**(for other Converters and Alps64). 
-
-- `<your_firmware.hex>` part should be file path to firmware hex file. You can copy file path by draging the firmware file from Finder or Explorer into terminal window like [this](https://lifehacker.com/5382503/quickly-copy-file-paths-to-your-command-prompt-via-drag-and-drop).
-
-
-### Permission
-On Linux and Mac OSX you will need proper permission to program a microcontroller and you can use [`sudo`](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#cant-program-on-linux-and-mac) command for this purpose probably. On Linux you also can configure [udev rules](https://github.com/tmk/tmk_keyboard/wiki/FAQ-Build#linux-udev-rules) to set permission. 
-
-
-
-## QMK Toolbox
-This probably works for TMK also. https://github.com/qmk/qmk_toolbox
-
-You can download from: https://github.com/qmk/qmk_toolbox/releases
-
-
 
 
 
