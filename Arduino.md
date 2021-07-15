@@ -151,10 +151,14 @@ https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-supp
 # avrdude
 https://manpages.debian.org/testing/avrdude/avrdude.1.en.html
 
-For Leonardo or ATmega32u4 with Atmel bootloader
+For ATmega32u4 with Atmel bootloader
 
     $ avrdude -patmega32u4 -cflip1 -Uflash:w:example.hex
 
+For Leonardo
+
+    $ avrdude -patmega32u4 -cavr109 -b57600 -Uflash:w:example.hex
+
 For Uno
 
-    $ avrdude -patmega328p -cavrdude -Uflash:w:example.hex -P/dev/ttyACM0
+    $ avrdude -patmega328p -cavrdude -b115200 -Uflash:w:example.hex -P/dev/ttyACM0
