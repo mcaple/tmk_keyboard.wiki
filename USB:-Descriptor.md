@@ -572,3 +572,10 @@ https://gist.github.com/tmk/5a8dcd84801a33f286c6677f1fa7e914
 
 ## IK Multimedia iRig Keys
 https://gist.github.com/tmk/f6ad630003a3052500384188c536a439
+
+## Apple Keyboard A1243
+https://gist.github.com/tmk/db28c9b5cb417780fd24077a729c7f2a
+
+The keyobard has a USB hub.
+
+https://gist.github.com/tmk/88dd53305e788937fc78fecc7870c470
