@@ -585,3 +585,6 @@ https://gist.github.com/tmk/787a00f23874d7d1e2bf3a64618eb8c6
 
 ## 0ea0:2168 Transcend JetFlash 2.0
 https://gist.github.com/tmk/904775279178c073f25bb49d718dce6c
+
+## 14cd:1212 Super Top microSD card reader (SY-T18)
+https://gist.github.com/tmk/774225e2d9e2685df3c6a442893550c1
