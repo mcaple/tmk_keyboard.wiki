@@ -588,3 +588,6 @@ https://gist.github.com/tmk/904775279178c073f25bb49d718dce6c
 
 ## 14cd:1212 Super Top microSD card reader (SY-T18)
 https://gist.github.com/tmk/774225e2d9e2685df3c6a442893550c1
+
+## 14cd:121c Super Top microSD card reader
+https://gist.github.com/tmk/54658fb8a2dbab4a3c2550023d2fc24a
