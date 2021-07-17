@@ -582,3 +582,6 @@ https://gist.github.com/tmk/88dd53305e788937fc78fecc7870c470
 
 ## Cambridge Silicon Radio, Ltd Bluetooth Dongle (HCI mode)
 https://gist.github.com/tmk/787a00f23874d7d1e2bf3a64618eb8c6
+
+## 0ea0:2168 Transcend JetFlash 2.0
+https://gist.github.com/tmk/904775279178c073f25bb49d718dce6c
