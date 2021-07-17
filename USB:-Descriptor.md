@@ -579,3 +579,6 @@ https://gist.github.com/tmk/db28c9b5cb417780fd24077a729c7f2a
 The keyobard has a USB hub.
 
 https://gist.github.com/tmk/88dd53305e788937fc78fecc7870c470
+
+## Cambridge Silicon Radio, Ltd Bluetooth Dongle (HCI mode)
+https://gist.github.com/tmk/787a00f23874d7d1e2bf3a64618eb8c6
