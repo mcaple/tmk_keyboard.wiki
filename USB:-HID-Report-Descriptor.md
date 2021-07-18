@@ -1,4 +1,13 @@
+# Spec
 https://www.usb.org/hid
+
+# How to inspect Report Descriptor
+## Online Parser
+http://eleccelerator.com/usbdescreqparser/
+
+## hidrd-convert
+https://github.com/DIGImend/hidrd
+
 
 # How to get Report Descriptor
 ## On Windows and MacOS
