@@ -1,3 +1,5 @@
+https://www.usb.org/hid
+
 # On Windows and MacOS
 See this page.
 
