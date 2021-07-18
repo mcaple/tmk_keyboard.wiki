@@ -10,7 +10,10 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#how-to-get-descriptor
 ## /sys/bus/usb/drivers/usbhid/ on Linux
 You can get Report descriptor from sysfs file without superuser permission.
 
-    $ cat /sys/bus/usb/drivers/usbhid/3-3.3\:1.0/0003\:056D\:4026.02D5/report_descriptor | od -An -t x1
+    /sys/bus/usb/drivers/usbhid/3-3.3\:1.0/0003\:056D\:4026.02D5/report_descriptor
+
+
+Script below prints Report descriptor in hex dump when giving VID and PID as prameter.
 
 ```
 #! /bin/bash
