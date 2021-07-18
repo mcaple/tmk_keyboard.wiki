@@ -361,7 +361,7 @@ To check descriptor contente use parser tool.
 ## Wireshark - USB Capture
 https://wiki.wireshark.org/CaptureSetup/USB
 
-This works on Linux, MacOS and Widows. You need to check `GET_DESCRIPTOR` responses from captured data.
+This works on Linux, MacOS and Windows. You need to check `GET_DESCRIPTOR` responses from captured data.
 
 ## On Windows
 ### USB Tree Viewer
