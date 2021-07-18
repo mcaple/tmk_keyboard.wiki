@@ -1,12 +1,41 @@
 https://www.usb.org/hid
 
-# On Windows and MacOS
+# How to get Report Descriptor
+## On Windows and MacOS
 See this page.
 
 https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#how-to-get-descriptor
 
 
-# On Linux
+## /sys/bus/usb/drivers/usbhid/ on Linux
+You can get Report descriptor from sysfs file without superuser permission.
+
+    $ cat /sys/bus/usb/drivers/usbhid/3-3.3\:1.0/0003\:056D\:4026.02D5/report_descriptor | od -An -t x1
+
+```
+#! /bin/bash
+
+VID=$1
+PID=$2
+
+if [ -z $VID ]; then
+    VID="*"
+fi
+
+if [ -z $PID ]; then
+    PID="*"
+fi
+
+for i in `grep -il "v${VID}p${PID}" /sys/bus/usb/drivers/usbhid/*/modalias`; do
+    dir=$(dirname $i)
+    vid=$(cat $i | sed -e 's/^usb:v\(....\)p\(....\).*$/\1/')
+    pid=$(cat $i | sed -e 's/^usb:v\(....\)p\(....\).*$/\2/')
+    echo "// VID:${vid} PID:${pid} ${dir}"
+    cat ${dir}/*/report_descriptor | od  -An -t x1
+done
+```
+
+
 
 ## lsusb on Linux     
 http://www.slashdev.ca/2010/05/08/get-usb-report-descriptor-with-linux/
