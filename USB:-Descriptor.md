@@ -600,3 +600,6 @@ https://gist.github.com/tmk/54658fb8a2dbab4a3c2550023d2fc24a
 
 ## 056d:4026 EIZO EV2451
 https://gist.github.com/tmk/5dd869c19f216ee833c47569c7b4f3f6
+
+## FTDI FT232 variants - 0403:6001
+https://gist.github.com/tmk/865cc8e9caac6c817b2b032d271c3865
