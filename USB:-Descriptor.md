@@ -504,7 +504,9 @@ https://gist.github.com/tmk/78dd3ff4507025bcd8b3d574095fe93f
 
 
 ## Arduino Uno
-https://gist.github.com/tmk/74bac1c8e59def302f9cfaf2f2e082a0
+CDC interface:
+https://gist.github.com/tmk/c2cd88429e08e6b9f8e381c04be80d3b
+
 
 ## Adafruit Feather
 UF2 Bootloader:
