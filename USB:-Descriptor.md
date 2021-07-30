@@ -508,6 +508,10 @@ CDC interface:
 https://gist.github.com/tmk/c2cd88429e08e6b9f8e381c04be80d3b
 
 
+## Arduino Leonardo
+Bootloader CDC interface: https://gist.github.com/tmk/57898ca51b6f61df9bdb8c2908a3de53
+
+
 ## Adafruit Feather
 UF2 Bootloader:
 https://gist.github.com/tmk/ab44c726b06bda1fcdb617b9144161c0
