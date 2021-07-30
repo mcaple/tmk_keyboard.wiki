@@ -602,4 +602,9 @@ https://gist.github.com/tmk/54658fb8a2dbab4a3c2550023d2fc24a
 https://gist.github.com/tmk/5dd869c19f216ee833c47569c7b4f3f6
 
 ## FTDI FT232 variants - 0403:6001
+Vendor specific:
 https://gist.github.com/tmk/865cc8e9caac6c817b2b032d271c3865
+
+## Prolific PL2303 - 067b:2303
+Vendor specific:
+https://gist.github.com/tmk/a51be69e460f26b7613c4d1df36d2e9e
