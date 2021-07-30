@@ -608,3 +608,6 @@ https://gist.github.com/tmk/865cc8e9caac6c817b2b032d271c3865
 ## Prolific PL2303 - 067b:2303
 Vendor specific:
 https://gist.github.com/tmk/a51be69e460f26b7613c4d1df36d2e9e
+
+## Atmel AVRISP mkII - 03eb:2104
+Vendor specific: https://gist.github.com/tmk/75342dbc1fb6d7872b11611017efa6e1
