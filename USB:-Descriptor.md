@@ -611,3 +611,7 @@ https://gist.github.com/tmk/a51be69e460f26b7613c4d1df36d2e9e
 
 ## Atmel AVRISP mkII - 03eb:2104
 Vendor specific: https://gist.github.com/tmk/75342dbc1fb6d7872b11611017efa6e1
+
+
+## Nordic nRF52840 DK - 239a:0029 239a:8029
+CDC inteface association: https://gist.github.com/tmk/aaa071e9baf9797c12f3f4bba620841b
