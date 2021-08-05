@@ -76,6 +76,16 @@ USB 2.0 Spec 9.6.5
 
 https://wiki.onakasuita.org/pukiwiki/?bMaxPacketSize0
 
+## bcdDevice
+> The bcdDevice value indicates the device-defined revision number. The USB driver stack uses bcdDevice, along with idVendor and idProduct, to generate hardware and compatible IDs for the device. You can view the those identifiers in Device Manager.
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/standard-usb-descriptors
+
+>When the device is originally enumerated by the USB stack, the USBHUB driver extracts idVendor, idProduct, and bcdDevice from the device descriptor. These three fields are incorporated to generate a USB hardware ID. Note that the vendor, device, and revision numbers are always stored in hexadecimal format.
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/hid/plug-and-play-support
+
+**Should be incremented for Windows when descriptors are updated?**
 
 # Configuration Descriptor
 When the host requests the configuration descriptor, all related interface and endpoint descriptors are returned (refer to Section 9.4.3).
