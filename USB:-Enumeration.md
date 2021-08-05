@@ -8,3 +8,8 @@ https://techcommunity.microsoft.com/t5/microsoft-usb-blog/usb-2-1-2-0-1-1-device
 
 ## Bus Analyzer Capture
 https://www.cypress.com/file/134171/download Appendix B
+
+## bcdDevice
+Should be incremented for Windows when descriptors are updated?
+
+https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#bcddevice
