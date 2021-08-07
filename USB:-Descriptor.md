@@ -628,3 +628,6 @@ CDC interface association: https://gist.github.com/tmk/aaa071e9baf9797c12f3f4bba
 
 ## Adafruit Feather nRF52840 Express - 239a:0029
 CDC interface association: https://gist.github.com/tmk/2e7a3a250940b3ce4797f7cd04c057e3
+
+## Matrix Vita Keyboard - 4d58:6500
+https://gist.github.com/tmk/51fa7f70e9131c7bca541d13957b438c
