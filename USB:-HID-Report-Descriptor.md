@@ -22,33 +22,45 @@ https://github.com/tmk/tmk_keyboard/wiki/USB:-Descriptor#how-to-get-descriptor
 ## /sys/bus/usb/drivers/usbhid/ on Linux
 You can get Report descriptor from sysfs file without superuser permission.
 
-    /sys/bus/usb/drivers/usbhid/3-3.3\:1.0/0003\:056D\:4026.02D5/report_descriptor
+This is file path for device with VID:046D PID:C08E, for example.
+
+    /sys/bus/usb/drivers/usbhid/3-3.3\:1.0/0003\:056D\:4026.07F8/report_descriptor
 
 
-Script below prints Report descriptor in hex dump when giving VID and PID as prameter.
-
+Dump Report descriptor in hexadicimal form.
 ```
-#! /bin/bash
-
-VID=$1
-PID=$2
-
-if [ -z $VID ]; then
-    VID="*"
-fi
-
-if [ -z $PID ]; then
-    PID="*"
-fi
-
-for i in `grep -il "v${VID}p${PID}" /sys/bus/usb/drivers/usbhid/*/modalias`; do
-    dir=$(dirname $i)
-    vid=$(cat $i | sed -e 's/^usb:v\(....\)p\(....\).*$/\1/')
-    pid=$(cat $i | sed -e 's/^usb:v\(....\)p\(....\).*$/\2/')
-    echo "// VID:${vid} PID:${pid} ${dir}"
-    cat ${dir}/*/report_descriptor | od  -An -t x1
-done
+$ cat /sys/bus/usb/drivers/usbhid/3-3.3\:1.0/0003\:056D\:4026.07F8/report_descriptor | od -An -t x1
+ 05 80 09 01 a1 01 06 30 ff 85 01 75 08 96 04 02
+ 15 00 26 ff 00 09 01 b1 02 85 02 75 08 95 26 15
+ 00 26 ff 00 09 02 b1 02 85 03 75 08 95 26 15 00
+ 26 ff 00 09 03 81 02 09 03 b1 02 85 04 75 08 96
+ 06 01 15 00 26 ff 00 09 04 b1 02 85 05 75 08 96
+ 06 01 15 00 26 ff 00 09 05 b1 02 85 06 75 10 95
+ 01 15 01 26 ff 7f 09 06 b1 02 85 07 75 08 95 07
+ 15 00 26 ff 00 09 07 b1 02 85 08 75 08 95 18 15
+ 00 26 ff 00 09 08 b1 02 85 09 75 08 95 4a 15 00
+ 26 ff 00 09 09 b1 02 c0
 ```
+
+Parse Report descriptor with `hidrd-convert`.
+```
+$ cat /sys/bus/usb/drivers/usbhid/3-3.3\:1.0/0003\:056D\:4026.07F8/report_descriptor | hidrd-convert -i natv -o spec
+Usage Page (Monitor),           ; USB monitor (80h, monitor page)
+Usage (01h),
+Collection (Application),
+    Usage Page (FF30h),         ; FF30h, vendor-defined
+    Report ID (1),
+    Report Size (8),
+    Report Count (516),
+    Logical Minimum (0),
+    Logical Maximum (255),
+    Usage (01h),
+    Feature (Variable),
+    Report ID (2),
+    ...
+```
+
+Or you can use this script. https://gist.github.com/tmk/e7eea510e41b51305c8a8bcb650059c2
 
 
 
