@@ -8,10 +8,10 @@
 | 0x64  | <> | \| | <>        | Non-US \\\|  |
 
 
-# Keyboard Layout
-## US Layout
+## Keyboard Layout
+### US Layout
 ![](https://upload.wikimedia.org/wikipedia/commons/5/51/KB_United_States-NoAltGr.svg)
-## UK Layout
+### UK Layout
 ![](https://upload.wikimedia.org/wikipedia/commons/d/da/KB_United_Kingdom.svg)
-## Norwegian Layout
+### Norwegian Layout
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c9/KB_Norway.svg)
