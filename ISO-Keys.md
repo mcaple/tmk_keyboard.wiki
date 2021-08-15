@@ -2,7 +2,7 @@
 How computer handles keys of Keyboard/Keypad Page (0x07)
  
 ## Linux/Xorg/Ubuntu
-| Usage | US | UK | German | French |  Norwegian | Descripttion |
+| Usage | US | UK | German | French |  Norwegian | Description |
 |-      |-   |-   | -      | -      | -          |- |
 | 0x31  |\\\|| #~ | #'     | *µ     | '*        | Keyboard \ and \| |
 | 0x32  |\\\|| #~ | #'     | *µ     | '*        | Keyboard Non-US # and ˜ |
