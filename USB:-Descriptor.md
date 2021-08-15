@@ -631,3 +631,6 @@ CDC interface association: https://gist.github.com/tmk/2e7a3a250940b3ce4797f7cd0
 
 ## Matrix Vita Keyboard - 4d58:6500
 https://gist.github.com/tmk/51fa7f70e9131c7bca541d13957b438c
+
+## TrulyErgonomic.com Truly Ergonomic CLEAVE - 258a:0016 
+https://gist.github.com/tmk/d8a3bfa0e886164c2d75a772c3ef07ae
