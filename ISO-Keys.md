@@ -4,10 +4,19 @@ How computer handles keys of Keyboard/Keypad Page (0x07)
 ## Linux/Xorg/Ubuntu
 | Usage | US | UK | German | French |  Norwegian | Description |
 |-      |-   |-   | -      | -      | -          |- |
-| 0x31  |\\\|| #~ | #'     | *µ     | '*        | Keyboard \ and \| |
-| 0x32  |\\\|| #~ | #'     | *µ     | '*        | Keyboard Non-US # and ˜ |
-| 0x35  | `~ | `¬ | ^°     | ²~     | \|§       | Keyboard Grave Accent and Tilde |
-| 0x64  | <> |\\\|| <>     | <>     |  <>       | Keyboard Non-US \ and \| |
+| 0x31  |\\\|| #~ | #'     | *µ     | '*         | Keyboard \ and \| |
+| 0x32  |\\\|| #~ | #'     | *µ     | '*         | Keyboard Non-US # and ˜ |
+| 0x35  | `~ | `¬ | ^°     | ²~     | \|§        | Keyboard Grave Accent and Tilde |
+| 0x64  | <> |\\\|| <>     | <>     |  <>        | Keyboard Non-US \ and \| |
+
+### Japanese Specific Keys
+| Usage | Japanese  | Description   |
+|-      |-          |-              |
+| 0x89  | \ \|      | Keyboard International3 (JP_YEN) |
+| 0x87  | \ _       | Keyboard International1 (JP_RO) |
+| 0x32  | ] }       | Keyboard Non-US # and ˜ |
+| 0x35  | 全角/半角 | Keyboard Grave Accent and Tilde |
+                                                  
 
 ## HID Usages of Keyboard/Keypad Page (0x07)
 https://usb.org/sites/default/files/hut1_22.pdf
@@ -63,3 +72,6 @@ https://en.wikipedia.org/wiki/German_keyboard_layout
 https://en.wikipedia.org/wiki/AZERTY
 ### Norwegian Layout
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c9/KB_Norway.svg)
+### Japanese Layout
+![](https://upload.wikimedia.org/wikipedia/commons/b/bc/KB_Japanese.svg)
+https://en.wikipedia.org/wiki/Language_input_keys#Keys_for_Japanese_Keyboards
