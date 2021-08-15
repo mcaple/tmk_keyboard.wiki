@@ -9,7 +9,7 @@ How computer handles keys of Keyboard/Keypad Page (0x07)
 | 0x35  | `~ | `¬ | ^°     | ²~     | \|§       | Keyboard Grave Accent and Tilde |
 | 0x64  | <> |\\\|| <>     | <>     |  <>       | Keyboard Non-US \ and \| |
 
-## Usages
+## HID Usages of Keyboard/Keypad Page (0x07)
 https://usb.org/sites/default/files/hut1_22.pdf
 
 ```
