@@ -90,10 +90,12 @@ https://en.wikipedia.org/wiki/AZERTY
 https://en.wikipedia.org/wiki/Language_input_keys#Keys_for_Japanese_Keyboards
 
 
-# MacOS Problem
-If you use third-party USB keyboard you may have problem on ISO keys.
+# ADB
+ADB internatioanl key handling is complex.
 
-TBD
+https://github.com/tmk/tmk_keyboard/wiki/Apple-Desktop-Bus#apple-extended-keyboard-ii-iso-specific-keys
+
+https://github.com/tmk/tmk_keyboard/issues/35
 
 
 # IBM PC XT
@@ -113,3 +115,10 @@ https://github.com/tmk/tmk_keyboard/issues/702
 XT(Code Set 1) <-> HID
 
 https://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
+
+
+
+# MacOS Problem
+If you use third-party USB keyboard you may have problem on ISO keys.
+
+TBD
