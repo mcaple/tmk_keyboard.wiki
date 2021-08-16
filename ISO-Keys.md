@@ -76,3 +76,22 @@ https://en.wikipedia.org/wiki/AZERTY
 ### Japanese Layout
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bc/KB_Japanese.svg)
 https://en.wikipedia.org/wiki/Language_input_keys#Keys_for_Japanese_Keyboards
+
+
+# IBM PC XT
+Original IBM XT keyboard has no ISO key but some clones do.
+
+|XT key|XT code|USB HID key|USB HID code|Desc|
+|-|-|-|-|-|
+| # ~ (\| §) | 0x29| ` ~ (\| §) | 0x35 | near Enter on IBM XT<br>near 1 on Norwegian |
+| \ \| (` *) | 0x2B| US \ \| (` *) | 0x31 | near Left Shift on IBM XT<br>near Backspace on Norwegian keyboard |
+| (< >) | 0x56| Non-US \ \| (< >) | 0x64 | Not exist on IBM XT<br>near Left Shift on Norwegian keyboards |
+
+Charactors inside parenthesises indicates Norwegian keys.
+
+https://github.com/tmk/tmk_keyboard/issues/702
+
+## Microsoft Scan Code Translate Table
+XT(Code Set 1) <-> HID
+
+https://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
