@@ -16,7 +16,8 @@ How computer handles keys of Keyboard/Keypad Page (0x07)
 | 0x87  | \ _       | Keyboard International1 (JP_RO) |
 | 0x32  | ] }       | Keyboard Non-US # and ˜ |
 | 0x35  | 全角/半角 | Keyboard Grave Accent and Tilde |
-                                                  
+
+It seems that 0x31(Keyboard \ and |) and 0x32(Keyboard Non-US # and ˜) do not coexist on a keyboard.
 
 ## HID Usages of Keyboard/Keypad Page (0x07)
 https://usb.org/sites/default/files/hut1_22.pdf
