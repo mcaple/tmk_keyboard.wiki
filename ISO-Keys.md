@@ -1,7 +1,9 @@
 # USB HID
 How computer handles keys of Keyboard/Keypad Page (0x07)
  
-## Linux/Xorg/Ubuntu
+## Linux
+Xfce4/Xorg/Ubuntu
+
 | Usage | US | UK | German | French |  Norwegian | Description |
 |-      |-   |-   | -      | -      | -          |- |
 | 0x35  | `~ | `¬ | ^°     | ²~     | \|§        | Keyboard Grave Accent and Tilde |
@@ -12,7 +14,7 @@ How computer handles keys of Keyboard/Keypad Page (0x07)
 ## Windows 10
 | Usage | US | UK | German | French |  Norwegian | Description |
 |-      |-   |-   | -      | -      | -          |- |
-| 0x35  | `~ | `¬ | ^°     | ²~     | \|§        | Keyboard Grave Accent and Tilde |
+| 0x35  | `~ | `¬ | ^°     | ²      | \|§        | Keyboard Grave Accent and Tilde |
 | 0x31  |\\\|| #~ | #'     | *µ     | '*         | Keyboard \ and \| |
 | 0x32  |\\\|| #~ | #'     | *µ     | '*         | Keyboard Non-US # and ˜ |
 | 0x64  |\\\||\\\|| <>     | <>     |  <>        | Keyboard Non-US \ and \| |
