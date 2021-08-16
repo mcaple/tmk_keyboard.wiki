@@ -90,6 +90,12 @@ https://en.wikipedia.org/wiki/AZERTY
 https://en.wikipedia.org/wiki/Language_input_keys#Keys_for_Japanese_Keyboards
 
 
+# MacOS Problem
+If you use third-party USB keyboard you may have problem on ISO keys.
+
+TBD
+
+
 # IBM PC XT
 Original IBM XT keyboard has no ISO key but some clones do.
 
