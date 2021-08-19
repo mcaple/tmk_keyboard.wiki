@@ -6,7 +6,11 @@ How computer handles keys of Keyboard/Keypad Page (0x07)
 It seems that 0x31(Keyboard \ and |) and 0x32(Keyboard Non-US # and ˜) won't coexist on a keyboard, it is not useful at least.
 
 ISO keyboard is likely to use 0x31 while JIS keyboard does 0x32 seemingly?(To be researched.)
-Computers handle 0x31 and 0x32 as equivalent key so keyboard can use either code safely in fact.
+Computers handle 0x31 and 0x32 as equivalent key basically so keyboard can use either code safely in fact.
+
+> 0x32 is supposed to be interpreted the same as 0x31 (backslash key) on US layouts. However, when I was experimenting with scan codes, OSX didn't seem to register any keypress on 0x32, and even the documentation of Soarer's converter tells you to use 0x31 instead of 0x32... 
+
+https://geekhack.org/index.php?topic=71788.0
 
 ## Linux
 Xfce4/Xorg/Ubuntu
