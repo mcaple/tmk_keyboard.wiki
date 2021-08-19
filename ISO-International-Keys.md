@@ -1,7 +1,12 @@
 # USB HID
 How computer handles keys of Keyboard/Keypad Page (0x07)
 
-It seems that 0x31(Keyboard \ and |) and 0x32(Keyboard Non-US # and ˜) do not coexist on a keyboard and are handled equivalently by computer.
+
+## 0x31 and 0x32
+It seems that 0x31(Keyboard \ and |) and 0x32(Keyboard Non-US # and ˜) won't coexist on a keyboard, it is not useful at least.
+
+ISO keyboard is likely to use 0x31 while JIS keyboard does 0x32 seemingly?(To be researched.)
+Computers handle 0x31 and 0x32 as equivalent key so keyboard can use either code safely in fact.
 
 ## Linux
 Xfce4/Xorg/Ubuntu
@@ -21,14 +26,17 @@ Xfce4/Xorg/Ubuntu
 | 0x32  |\\\|| #~ | #'     | *µ     | '*         | Keyboard Non-US # and ˜ |
 | 0x64  |\\\||\\\|| <>     | <>     |  <>        | Keyboard Non-US \ and \| |
 
-### Japanese Specific Keys
+
+### Japanese JIS Specific Keys
 | Usage | Japanese  | Description   |
 |-      |-          |-              |
+| 0x35  | 全角/半角 | Keyboard Grave Accent and Tilde |
+| 0x31  | ] }       | Keyboard \ and \| (Not used)|
+| 0x32  | ] }       | Keyboard Non-US # and ˜ |
 | 0x89  | \ \|      | Keyboard International3 (JP_YEN) |
 | 0x87  | \ _       | Keyboard International1 (JP_RO) |
-| 0x32  | ] }       | Keyboard Non-US # and ˜ |
-| 0x35  | 全角/半角 | Keyboard Grave Accent and Tilde |
 
+Japanese JIS Keyboard doesn't seem to have 0x31 key and use 0x32 instead.(True on HHKB professional JP at least.)
 
 
 ## HID Usages of Keyboard/Keypad Page (0x07)
