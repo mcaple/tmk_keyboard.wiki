@@ -634,3 +634,6 @@ https://gist.github.com/tmk/51fa7f70e9131c7bca541d13957b438c
 
 ## TrulyErgonomic.com Truly Ergonomic CLEAVE - 258a:0016 
 https://gist.github.com/tmk/d8a3bfa0e886164c2d75a772c3ef07ae
+
+## DREVO.Inc BladeMaster TE - 87K 1A2C:B51F
+https://gist.github.com/tmk/a247a9ca9638aa8738a99f049cf69308
