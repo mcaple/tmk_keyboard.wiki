@@ -1,3 +1,15 @@
+# UHS2 Enumeration
+## Usb.cpp
+### Task()
+Manage device state transition depeding on bus state
+
+### Configuring()
+### AttemptConfig()
+
+## usbhost.h
+### busprobe()
+Update bus state
+
 # Linux USB Enumeration
 
 ## drivers/usb/core/hub.c
