@@ -5,6 +5,9 @@ Believe me. Not negligible number of people had trouble with bad USB cable and t
 
 Be cautious of especially Micro USB cables these days, some are for charge only without data lines and others are just crappy and they often come with cheap gadgets.
 
+# USB port
+Try other posts.
+
 # USB VID/PID
 TMK firmware uses `0xFEED` as USB Vendor id(VID) by default. It is not registered with official USB.org or other usb device databases.
 
