@@ -639,3 +639,6 @@ https://gist.github.com/tmk/d8a3bfa0e886164c2d75a772c3ef07ae
 https://gist.github.com/tmk/a247a9ca9638aa8738a99f049cf69308
 
 This has two boot keyboard intefaces.
+
+## HORI Taiko Controller - 0f0d:00f0
+https://gist.github.com/tmk/85d504087e73db7acae6611cb007363b
