@@ -71,3 +71,9 @@ You have unexpected keymapping like: swap of `Alt` and `Gui`, disabled `Gui`, `G
 Hold `Space` and `Backspace` down and then plug into USB port to clear Boot Magic configuration stored on eeprom.
 
 https://github.com/tmk/tmk_keyboard#boot-magic-configuration---virtual-dip-switch
+
+
+# Mac
+## Mac Power Saving
+- pmset manual - https://gist.github.com/tmk/7b92e501457b19574cc4a79ab7cfcfd1 
+- https://en.wikipedia.org/wiki/Pmset
