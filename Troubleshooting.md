@@ -75,5 +75,58 @@ https://github.com/tmk/tmk_keyboard#boot-magic-configuration---virtual-dip-switc
 
 # Mac
 ## Mac Power Saving
+|mode           |RAM powered    |Data stored    |hibernatemode  | Desc |
+|-|-|-|-|-|
+|sleep          |yes            |no             |0              |default for desktop |
+|hibernation    |no             |yes            |1              |default for portable before 2005(not used anymore) |
+|safe sleep     |yes            |yes            |3              |default for portable after 2005 |
+|hibernation    |no             |yes            |25             |new hibernation |
+
+
+### Safe sleep
+Some Mac notebook computers have a feature called safe sleep. With safe sleep, each time the Mac goes to sleep, the current state of the Mac is saved
+
+https://support.apple.com/guide/mac-help/what-is-safe-sleep-mh10328/mac
+
+
+### standby
+availble for Mac released in 2013 and later. standby only works if hibernation is turned on to hibernatemode 3 or 25.
+
+To exit standby mode do any of the following things:
+- Open the MacBook lid and press any button
+- Click a mouse or trackpad button
+- Plug in a display
+
+https://mackeeper.com/blog/mac-sleep-modes-explained/
+
+https://support.apple.com/en-us/HT202124
+
+
+
+### pmset
+```
+$ pmset -g
+System-wide power settings:
+Currently in use:
+ standby              1
+ standbydelaylow      10800
+ womp                 1
+ halfdim              1
+ hibernatefile        /var/vm/sleepimage
+ proximitywake        1
+ powernap             1
+ gpuswitch            2
+ networkoversleep     0
+ disksleep            10
+ standbydelayhigh     86400
+ sleep                30 (sleep prevented by coreaudiod)
+ hibernatemode        3
+ ttyskeepawake        1
+ displaysleep         30
+ tcpkeepalive         1
+ highstandbythreshold 50
+ acwake               0
+ lidwake              1
+```
 - pmset manual - https://gist.github.com/tmk/7b92e501457b19574cc4a79ab7cfcfd1 
 - https://en.wikipedia.org/wiki/Pmset
