@@ -92,6 +92,9 @@ https://support.apple.com/guide/mac-help/what-is-safe-sleep-mh10328/mac
 ### standby
 availble for Mac released in 2013 and later. standby only works if hibernation is turned on to hibernatemode 3 or 25.
 
+Standby is refered as `DEEPSLEEP` in source code.
+https://opensource.apple.com/source/PowerManagement/PowerManagement-1132.141.1/pmset/pmset.c.auto.html
+
 To exit standby mode do any of the following things:
 - Open the MacBook lid and press any button
 - Click a mouse or trackpad button
