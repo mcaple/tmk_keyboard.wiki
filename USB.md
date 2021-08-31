@@ -6,6 +6,18 @@ https://www.usb.org/document-library/device-class-definition-hid-111
 https://www.usb.org/document-library/hid-usage-tables-122
 
 
+## Compliance Tools
+https://www.usb.org/compliancetools
+
+### USB20CV
+| device | CH9 | HID| description |
+|-|-|-|-|
+|USB-USB | pass | pass| 2021-08-31 1ef45c |
+|USB-USB | pass | SET_Protocol:fail | 2020-12-24 2b74203b Mouse interface |
+|IBMPC-USB| pass | pass | 39273d |
+|HHKB Alt| pass | pass | 2021-08-17 |
+
+
 # HID Report Dump
 ```
 usbhid-dump -eall -t10000 -d feed:caaa
