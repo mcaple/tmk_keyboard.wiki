@@ -642,3 +642,6 @@ This has two boot keyboard intefaces.
 
 ## HORI Taiko Controller - 0f0d:00f0
 https://gist.github.com/tmk/85d504087e73db7acae6611cb007363b
+
+## APEM HF11S10U - 068e:0105
+https://gist.github.com/tmk/0ef11df08b783488f03fd4572d1c3bc3
