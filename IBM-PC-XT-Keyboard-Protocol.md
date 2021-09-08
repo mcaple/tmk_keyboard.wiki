@@ -1,5 +1,5 @@
 # TMK Converter for XT keyboard
-The goal is to emulate behaviour of [IBM XT PC host interface comprised of logic ICs](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#host-side-schematics) and to support virtually all of existent XT keyboards in the result. I hope so at least.
+The **_goal_** is to emulate behaviour of [IBM XT PC host interface comprised of logic ICs](https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#host-side-schematics) and to support virtually all of existent XT keyboards in the result. I hope so at least.
 You can get firmware and info from links below.
 
 
@@ -696,10 +696,10 @@ ISR(XT_INT_VECT)
 
 
 
-# Soarer's converter with XT protocol 
+# Soarer's converter with XT protocol
 https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter
 
-**This is my wild guess and sepeculation for how it works.**
+Description below is my wild guess and sepeculation for how it works.
 
 Soarer's converter reads data line at rising edge of clock.
 
