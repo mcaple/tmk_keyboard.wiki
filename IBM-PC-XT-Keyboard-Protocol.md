@@ -247,9 +247,19 @@ Key 'K'(0x25)
 ![](https://i.imgur.com/XUlkU3c.jpg)
 https://deskthority.net/viewtopic.php?p=467589#p467589
 
-### IBM PC XT Model F
-These are captures of XT and AT signal at Engicoder's XT to PS/2 converter. 
-Note that data line of XT is HI at idle state unlike other IBM XT keyboards.
+These are captures of XT and AT signal at Engicoder's XT to PS/2 converter.
+
+XT input 'K'(0x25), AT output 'KP4'(0x6B)
+![](https://i.ibb.co/Jkgk7tD/K-Zhan.jpg)
+
+XT input 'B'(0x30), no AT output
+![](https://i.ibb.co/C04Mc72/B-Zhan.jpg)
+https://deskthority.net/viewtopic.php?p=467824#p467824
+
+### XT Model F ?
+These are captures of XT and AT signal at Engicoder's XT to PS/2 converter.
+
+Note that data line of XT is HI at idle state unlike other IBM XT keyboards. The poster referred to this keyboard as just 'Model F XT'. This is not genuine IBM XT keyboard or different revsion, perhaps.
 
 Key 'B'(XT:0x30, AT:0x32)
 ![](https://i.ibb.co/8mW6TVh/B-Model-F-XT.jpg)
