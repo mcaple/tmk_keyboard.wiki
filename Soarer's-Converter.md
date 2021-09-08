@@ -126,7 +126,7 @@ https://geekhack.org/index.php?topic=103648.msg2895781#msg2895781
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#zenith-z-150-at
 
 ## Focus FK-2001
-People have reported mixed results with this keyboard.
+People have reported mixed results with this keyboard, which is XT/AT switchable.
 
 Focus FK-2001 may use unusual signaling and Soarer's seems to miss '83' part of its keyboard ID here.
 
