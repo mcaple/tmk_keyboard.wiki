@@ -696,21 +696,9 @@ ISR(XT_INT_VECT)
 
 
 
-
-
-# Soarer's converter
-[XT/AT/PS2/Terminal to USB Converter with NKRO](https://geekhack.org/index.php?topic=17458.0)
-
+# Soarer's converter with XT protocol 
 https://github.com/tmk/tmk_keyboard/wiki/Soarer's-Converter
 
-
-## Extended XT scan code
-It doesn't seem to support extended scan code(E0 xx).
-
-https://geekhack.org/index.php?topic=17458.msg2980542#msg2980542
-
-
-## Speculation on XT protocol of Soarer's converter
 **This is my wild guess and sepeculation for how it works.**
 
 Soarer's converter reads data line at rising edge of clock.
@@ -728,14 +716,14 @@ Note: In XT protocol data line should be read at falling edge of clock for legit
 - On startup as soft reset pulse the converter(1.12) ouputs low for 200us on clock line and immediately 20ms low on data line. https://imgur.com/DPI423Eh.jpg
 
 
-### IBM XT(Two start bits)
+## IBM XT(Two start bits)
 Soarer's converter have been known to work well with IBM XT keyboards.
 
 The converter sees start bit(1), 8 data bits and pseudo stop bit(always 0) when reading data line in the that way.
 
 The converter can assembly and process one-byete data after first 9 bits are received, and then the stop bit is ignored. The stop bit will be ignored as invalid start bit on next receiving frame, perhaps.
 
-#### Lynk 122-key Terminal
+### Lynk 122-key Terminal
 This keyboard doesn't work with (v1.10-)v1.12 and does with v1.03. 
 
 https://geekhack.org/index.php?topic=62168.msg1490354#msg1490354
@@ -747,34 +735,37 @@ My guess is that v1.10 fix shortened waiting time for rising edge and the conver
 https://geekhack.org/index.php?topic=62168.msg1469706#msg1469706
 
 
-### Clones(One start bit)
+## Clones(One start bit)
 The converter sees start bit(1), 8 data bits simply and will work with straight clones except for keyboards below.
 
 
 
-#### Microtech Brazilian XT
+### Microtech Brazilian XT
 This keyboard signaling is unique and very different from other clones but this is still compatible to XT. Reading this at rising edge doesn't work at all clearly and we have to read at falling edge legitimately.
 
 The keyboard doesn't work with Soarer's converter. This is one of the reasons why I speculate that the converter reads data line at rising edge of clock.
 
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#microtech-made-in-brazil
 
-#### Leading Edge DC-2014
+### Leading Edge DC-2014
 The covnerter had had problem with Leading Edge DC-2014 XT keyboard until it was fixed at v1.10.
 Period between falling and rising edge on the keyboard is very short and the converter could have missed the rising edge until then.
 
 https://geekhack.org/index.php?topic=17458.msg701240#msg701240
 
-#### Zenith Z-150 XT Black label
+### Zenith Z-150 XT Black label
 Zenith black label Z-150 doesn't work well even with v1.12 Soarer's converter.
 
-```It does work, but drops some keystrokes at a fast speed.```
+> It does work, but drops some keystrokes at a fast speed.
+
 https://deskthority.net/viewtopic.php?p=351086#p351086
 
-```My black label Z-150 also has a problem with missing keystrokes```
+> My black label Z-150 also has a problem with missing keystrokes
+
 https://deskthority.net/viewtopic.php?p=354327#p354327
 
-```it reads keycodes but has lots of errors R05 and R06```
+> it reads keycodes but has lots of errors R05 and R06
+
 https://deskthority.net/viewtopic.php?p=354189#p354189
 
 R05 and R06 indicate timeout error and start bit error.
@@ -783,9 +774,17 @@ On the first clock data line changes earlier after rising edge as compared to ot
 
 https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#zenith-z-150-xtblack-label
 
-```I've noticed that when these problems occur, they are accompanied by the LED on the Teensy being illuminated. When the keyboard is operating okay, the Teensy light is off.```
+> I've noticed that when these problems occur, they are accompanied by the LED on the Teensy being illuminated. When the keyboard is operating okay, the Teensy light is off.
+
 https://deskthority.net/viewtopic.php?p=432280#p432280
 
-##### There are users who reported Soarer's converter worked with the keyboard.
-```I use a Zenith with a Soarer's at work on an imac and it works fine. The mac does occasionally "forget" that the keyboard is plugged in, so randomly about once a day I need to re-plug it, but it works.```
+There are users who reported Soarer's converter worked with the keyboard.
+
+> I use a Zenith with a Soarer's at work on an imac and it works fine. The mac does occasionally "forget" that the keyboard is plugged in, so randomly about once a day I need to re-plug it, but it works.
+
 https://deskthority.net/viewtopic.php?p=458218#p458218
+
+## Extended XT scan code
+Soarer's doesn't seem to support extended scan code(E0 xx).
+
+https://geekhack.org/index.php?topic=17458.msg2980542#msg2980542
