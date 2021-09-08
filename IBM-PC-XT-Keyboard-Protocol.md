@@ -247,12 +247,13 @@ Key 'K'(0x25)
 ![](https://i.imgur.com/XUlkU3c.jpg)
 https://deskthority.net/viewtopic.php?p=467589#p467589
 
-### Model F XT?
-Note that data line is HI at idle state unlike others.
+### IBM PC XT Model F
+These are captures of XT and AT signal at Engicoder's XT to PS/2 converter. 
+Note that data line of XT is HI at idle state unlike other IBM XT keyboards.
 
-Key 'B'(0x30)
+Key 'B'(XT:0x30, AT:0x32)
 ![](https://i.ibb.co/8mW6TVh/B-Model-F-XT.jpg)
-Key 'K'(0x25)
+Key 'K'(XT:0x25, AT:0x42)
 ![](https://i.ibb.co/Q66PQrq/K-Model-F-XT.jpg)
 https://deskthority.net/viewtopic.php?p=467824#p467824
 
