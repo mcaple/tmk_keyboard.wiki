@@ -251,9 +251,12 @@ These are captures of XT and AT signal at Engicoder's XT to PS/2 converter.
 
 XT input 'K'(0x25), AT output 'KP4'(0x6B)
 ![](https://i.ibb.co/Jkgk7tD/K-Zhan.jpg)
+The converter reads 'K' 0x25(01 1010 0100) as 'KP4' 0x4B(1 1101 0010 0) incorrectly, then converts to AT 'KP4' 0x6B here.
 
 XT input 'B'(0x30), no AT output
 ![](https://i.ibb.co/C04Mc72/B-Zhan.jpg)
+The converter reads 'B' 0x30(01 0000 1100) as 0x61(1 1000 0110 0) incorrectly, then fails to convert probably.
+
 https://deskthority.net/viewtopic.php?p=467824#p467824
 
 ### XT Model F ?
