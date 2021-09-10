@@ -9,7 +9,16 @@ https://www.usb.org/document-library/hid-usage-tables-122
 ## Compliance Tools
 https://www.usb.org/compliancetools
 
+### XHCICV
+TBD
+on AB350M Pro4 Windows10(XHCI)
+
+### USB3CV
+TBD
+on AB350M Pro4 Windows10(XHCI)
+
 ### USB20CV
+
 | device | CH9 | HID| description |
 |-|-|-|-|
 |USB-USB | pass | pass| 2021-08-31 1ef45c |
@@ -17,6 +26,7 @@ https://www.usb.org/compliancetools
 |IBMPC-USB| pass | pass | 39273d |
 |HHKB Alt| pass | pass | 2021-08-17 |
 
+on Lenovo ThinkPad X201s Windows10(EHCI).
 
 # HID Report Dump
 ```
