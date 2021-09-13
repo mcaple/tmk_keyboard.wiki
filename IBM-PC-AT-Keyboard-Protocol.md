@@ -991,6 +991,8 @@ And some discussions:
 
 https://geekhack.org/index.php?topic=6916.0
 
+https://www.vcfed.org/forum/forum/marketplace/vintage-computer-items-wanted/14898-wtb-model-m-keyboard-with-at-xt-switch
+
 
 # Weirdness
 ## Zenith Z-150 AT
