@@ -987,6 +987,10 @@ Industrial version and some version of Model M are supposed to support both XT a
 
 https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
 
+And some discussions:
+
+https://geekhack.org/index.php?topic=6916.0
+
 
 # Weirdness
 ## Zenith Z-150 AT
