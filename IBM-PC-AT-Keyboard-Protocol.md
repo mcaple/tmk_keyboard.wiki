@@ -987,7 +987,12 @@ Industrial version and some version of Model M are supposed to support both XT a
 
 https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
 
-And some discussions:
+### IBM 1391401
+Controller board: 1392993
+
+Just tested briefly but this keyboard doesn't seems to support the protocol switching. 2021-09-14
+
+## Discussions
 
 https://geekhack.org/index.php?topic=6916.0
 
