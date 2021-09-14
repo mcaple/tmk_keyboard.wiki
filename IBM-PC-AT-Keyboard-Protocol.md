@@ -993,6 +993,14 @@ https://geekhack.org/index.php?topic=6916.0
 
 https://www.vcfed.org/forum/forum/marketplace/vintage-computer-items-wanted/14898-wtb-model-m-keyboard-with-at-xt-switch
 
+https://geekhack.org/index.php?topic=88397.0
+
+> Commodore PC 30/40 III
+
+> In fact, I've got an 102-key IBM PS/2 keyboard (Model M, 1391409) from 1991, and it actually worked in my early-BIOS XT too! However, as expected, the LED's doesn't work.
+
+https://www.vcfed.org/forum/forum/genres/pcs-and-clones/17898-ibm-model-m-on-a-ibm-xt-machine
+
 
 # Weirdness
 ## Zenith Z-150 AT
