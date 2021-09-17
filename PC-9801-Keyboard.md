@@ -2,6 +2,29 @@
 - [Technical DataBook - Keyboard Protocol](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n151)
 - [Technical DataBook - Keyboard Interface](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n355)
 - [Keyboard Interface & Commands](http://www.webtech.co.jp/company/doc/undocumented_mem/io_kb.txt)
+
+## Scan Codes
+```
+ * PC98 scan codes
+ * ,---. ,---. ,------------------------. ,------------------------. ,------------------------.
+ * | 60| | 61| | 62 | 63 | 64 | 65 | 66 | | 67 | 68 | 69 | 6A | 6B | | 52 | 53 | 54 | 55 | 56 |
+ * `---' `---' `------------------------' `------------------------' `------------------------'
+ * ,-------------------------------------------------------------. ,-------.  ,---------------.
+ * | 00 | 01| 02| 03| 04| 05| 06| 07| 08| 09| 0A| 0B| 0C| 0D| 0E | | 38| 39|  | 3E| 3F| 4D| 41|
+ * |-------------------------------------------------------------| |-------|  |---------------|
+ * |  0F  | 10| 11| 12| 13| 14| 15| 16| 17| 18| 19| 1A| 1B|      | | 36| 37|  | 42| 43| 44| 45|
+ * |-------------------------------------------------------`  1C | |-------|  |---------------|
+ * | 74| 71| 1D| 1E| 1F| 20| 21| 22| 23| 24| 25| 26| 27| 28|     | |   3A  |  | 46| 47| 48| 49|
+ * |-------------------------------------------------------------| |-------|  |---------------|
+ * |   70    | 29| 2A| 2B| 2C| 2D| 2E| 2F| 30| 31| 32| 33| 70/7D | | 3B| 3C|  | 4A| 4B| 4C| 4D|
+ * `-------------------------------------------------------------' |-------|  |---------------|
+ *    | 72 | 77| 73| 51 |        34          | 35 | 79| 78| 5E|    |   3D  |  | 4E| 4F| 50| 1C|
+ *    `-------------------------------------------------------'    `-------'  `---------------'
+ * 5E: HOME on PC98XL keyboard
+ * 79: ALT on DIGITAL WAVE Dboard
+ * 77,78,79: Left Win, right Win and Application on PC-9821 keyboard
+```
+
 - [Scan Codes](https://archive.org/stream/PC9800TechnicalDataBookHARDWARE1993/PC-9800TechnicalDataBook_HARDWARE1993#page/n167)
 - [Scan Codes(Win, App)](https://ixsvr.dyndns.org/wp-content/uploads/2020/10/PC-9821W_CODE.png)
 
