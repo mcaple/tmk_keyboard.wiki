@@ -89,7 +89,7 @@ Byte0:
 
 
 ### 1. Cursor Data with 3 buttons
-When both Bit7 and Bit6 is 0(Byte0 == XY-sign | 0x08 | 3-buttons)
+When Byte0 X-overflow bit is 0
 
 Byte0:
 |Bit|Description|
@@ -107,9 +107,8 @@ Byte1: X movement, 8-bit
 
 Byte2: Y movement, 8-bit
 
-### 2. Extra Button Data 1
-When Overflow bits are 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xD2
-Byte2: Bit4: Back button, Bit5: Forward button
+### 2. Extra Button Data 1(Forward, Back button)
+When Byte0 X-overflow bit is 1, Byte0 both sign bits are 0 and Byte1 is 0xD2
 
 Byte2:
 |Bit|Description|
@@ -124,7 +123,7 @@ Byte2:
 |Bit 0 |0|
 
 ### 3. Extra Button Data 2
-When Overflow bits are 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xE2
+When Overflow bits(Bit7, Bit6) of Byte0 are x1 and Byte1 is 0xE2
 
 Byte2:
 |Bit|Description|
@@ -139,7 +138,7 @@ Byte2:
 |Bit 0 |??? button|
 
 ### 4. Wheel Data
-When Overflow bits are 1(Byte0 == 0xC8|3-buttons), Byte1 is 0xD6 or 0xDE
+When X-overflow bit is 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xD6 or 0xDE
 
 Wheel movement: 5-bit, -1(0x1F) or 1(0x01) [-15(0x11) to 15(0x0F) in theory]
 
