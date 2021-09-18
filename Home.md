@@ -15,9 +15,7 @@ You can buy here to support this project.
 
 # Keymap
 - [[Keymap]] - internal details
-- [[Keymap Editor]] - usage
 - [[FAQ Keymap]]
-- [[FAQ Keymap Editor]]
 - [[Keymap examples]] - share ideas
 - [[Keymap: Custom Key Action]]
 - [[Keycode]]
@@ -26,7 +24,7 @@ You can buy here to support this project.
 Keymap editor is available for TMK products. You can edit keymap and download firmware with web browser, you don't have to build firmware from source code.
 - [TMK Keymap Editor online](http://www.tmk-kbd.com/tmk_keyboard/editor/)
 - [[TMK Keymap Editor Usage|Keymap Editor]]
-
+- [[TMK Keymap Editor FAQ|FAQ Keymap Editor]]
 
 
 
