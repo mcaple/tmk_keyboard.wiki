@@ -88,7 +88,7 @@ Byte0:
 
 
 
-### 1. Cursor Data
+### 1. Cursor Data with 3 buttons
 When both Bit7 and Bit6 is 0(Byte0 == XY-sign | 0x08 | 3-buttons)
 
 Byte0:
