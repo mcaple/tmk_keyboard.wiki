@@ -96,8 +96,8 @@ This is normal report when Byte0 X-overflow bit is 0.
 Byte0:
 |Bit|Description|
 |-|-|
-|Bit 7 |0|
-|Bit 6 |0|
+|Bit 7 |0(Y-overflow)|
+|Bit 6 |0(X-overflow)|
 |Bit 5 |Y-sign|
 |Bit 4 |X-sign|
 |Bit 3 |1|
@@ -111,6 +111,30 @@ Byte2: Y movement, 8-bit
 
 ### 2. Extra Button Data 1(Forward, Back button)
 When Byte0 X-overflow bit is 1, Byte0 both sign bits are 0 and Byte1 is 0xD2
+
+Byte0:
+|Bit|Description|
+|-|-|
+|Bit 7 |-(Y-overflow)|
+|Bit 6 |1(X-overflow)|
+|Bit 5 |0(Y-sign)|
+|Bit 4 |0(X-sign)|
+|Bit 3 |1|
+|Bit 2 |-(Middle button)|
+|Bit 1 |-(Right button)|
+|Bit 0 |-(Left button)|
+
+Byte1:
+|Bit|Description|
+|-|-|
+|Bit 7 |1|
+|Bit 6 |1|
+|Bit 5 |0|
+|Bit 4 |1|
+|Bit 3 |-|
+|Bit 2 |-|
+|Bit 1 |-|
+|Bit 0 |-|
 
 Byte2:
 |Bit|Description|
@@ -126,6 +150,31 @@ Byte2:
 
 ### 3. Extra Button Data 2
 When Overflow bits(Bit7, Bit6) of Byte0 are x1 and Byte1 is 0xE2
+
+
+Byte0:
+|Bit|Description|
+|-|-|
+|Bit 7 |-(Y-overflow)|
+|Bit 6 |1(X-overflow)|
+|Bit 5 |0(Y-sign)|
+|Bit 4 |0(X-sign)|
+|Bit 3 |1|
+|Bit 2 |-(Middle button)|
+|Bit 1 |-(Right button)|
+|Bit 0 |-(Left button)|
+
+Byte1:
+|Bit|Description|
+|-|-|
+|Bit 7 |1|
+|Bit 6 |1|
+|Bit 5 |1|
+|Bit 4 |0|
+|Bit 3 |-|
+|Bit 2 |-|
+|Bit 1 |-|
+|Bit 0 |-|
 
 Byte2:
 |Bit|Description|
@@ -159,7 +208,7 @@ Byte1:
 Byte2:
 |Bit|Description|
 |-|-|
-|Bit 7 |0|
+|Bit 7 |0/1 (1 if horizontal)|
 |Bit 6 |1 = virtual scroll by Up/Down button|
 |Bit 5 |0|
 |Bit 4 |0|
