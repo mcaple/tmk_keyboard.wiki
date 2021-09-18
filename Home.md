@@ -24,8 +24,8 @@ You can buy here to support this project.
 
 ## TMK Keymap Editor
 Keymap editor is available for TMK products. You can edit keymap and download firmware with web browser, you don't have to build firmware from source code.
-- http://www.tmk-kbd.com/tmk_keyboard/editor/
-- [[Keymap Editor]]
+- [TMK Keymap Editor online](http://www.tmk-kbd.com/tmk_keyboard/editor/)
+- [[TMK Keymap Editor Usage|Keymap Editor]]
 
 
 
