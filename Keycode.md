@@ -176,7 +176,7 @@ A2  KC_CLEAR_AGAIN                      Keyboard Clear/Again
 A3  KC_CRSEL                            Keyboard CrSel/Props
 A4  KC_EXSEL                            Keyboard ExSel
 
-/* A5-DF can be used as TMK vertual keycode in Keymap. See below. */
+/* A5-DF are redefined as TMK specific keycodes. See below. */
 B0  KC_KP_00                            Keypad 00
 B1  KC_KP_000                           Keypad 000
 B2  KC_THOUSANDS_SEPARATOR              Thousands Separator
@@ -235,9 +235,9 @@ E7  KC_RGUI                             Keyboard Right GUI(Windows/Apple/Meta ke
 /* E8-FF can be used as TMK vertual keycode in Keymap. See below. */
 
     
-/***********************/
-/* TMK virtual keycode */
-/***********************/
+/************************/
+/* TMK specific keycode */
+/************************/
 /* Generic Desktop Page(0x01) - System Control */
 A5  KC_SYSTEM_POWER     KC_PWR          System Power Down
 A6  KC_SYSTEM_SLEEP     KC_SLEP         System Sleep
@@ -264,11 +264,11 @@ B9  KC_WWW_FORWARD      KC_WFWD         AC Forward
 BA  KC_WWW_STOP         KC_WSTP         AC Stop
 BB  KC_WWW_REFRESH      KC_WREF         AC Refresh
 BC  KC_WWW_FAVORITES    KC_WFAV         AC Bookmarks
-BD                                      Reserved
-BE                                      Reserved
+BD  KC_BRIGHTNESS_INC   KC_BRTI         Display Brightness Control 
+BE  KC_BRIGHTNESS_DEC   KC_BRTD         Display Brightness Control 
 BF  KC_BOOTLOADER       KC_BTLD         Jump to bootloader
 
-/* Fn key to define custom action */
+/* Fn key to define custom action in 8-bit keymap */
 C0  KC_FN0
 C1  KC_FN1
 C2  KC_FN2
