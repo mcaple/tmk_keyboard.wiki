@@ -12,10 +12,23 @@ You can buy here to support this project.
 - [FC980C Alt Controller](https://geekhack.org/index.php?topic=91842.0)
 
 
-# TMK Keymap Editor
+
+# Keymap
+- [[Keymap]] - internal details
+- [[Keymap Editor]] - usage
+- [[FAQ Keymap]]
+- [[FAQ Keymap Editor]]
+- [[Keymap examples]] - share ideas
+- [[Keymap: Custom Key Action]]
+- [[Keycode]]
+
+## TMK Keymap Editor
 Keymap editor is available for TMK products. You can edit keymap and download firmware with web browser, you don't have to build firmware from source code.
 - http://www.tmk-kbd.com/tmk_keyboard/editor/
 - [[Keymap Editor]]
+
+
+
 
 # Build firmware
 Check this first.
