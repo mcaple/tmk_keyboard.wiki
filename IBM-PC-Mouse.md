@@ -66,20 +66,20 @@ https://web.archive.org/web/20030714000535/www.dqcs.com/logitech/ps2ppspec.htm
 
 
 ## Logitech Data
-Logitec Mouse report consists of 3 bytes and reports following data.
+Logitech Mouse report consists of 3 bytes and reports following data.
 
 - X: 9-bit, -255(0x101) to 255(0x0FF)
 - Y: 9-bit, -255(0x101) to 255(0x0FF)
 - Wheel: 5-bit, -15(0x11) to 15(0x0F)
 - Buttons: Left, Right, Middle, Back, Forward, Up, Down, Task, ...
 
-Standard PS/2 mouse data Byte0 looks like this. Logitech mouse never overflow on X and Y count, so the overflow bits are useded to discriminate four kind of data reports.
+Standard PS/2 mouse data Byte0 looks like this. Logitech mouse never overflow on X and Y count, so **the overflow bits are used to discriminate mouse report types**.
 
 Byte0:
 |Bit|Description|
 |-|-|
-|Bit 7 |Y-overflow|
-|Bit 6 |X-overflow|
+|Bit 7 |Y-overflow (1 if report comes from an external device)|
+|Bit 6 |X-overflow (1 when Logitech specific report)|
 |Bit 5 |Y-sign|
 |Bit 4 |X-sign|
 |Bit 3 |1|
@@ -90,8 +90,8 @@ Byte0:
 
 
 
-### 1. Cursor Data with 3 buttons
-When Byte0 X-overflow bit is 0
+### 1. Cursor with 3 buttons
+This is normal report when Byte0 X-overflow bit is 0.
 
 Byte0:
 |Bit|Description|
