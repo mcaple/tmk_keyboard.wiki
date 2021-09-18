@@ -148,9 +148,40 @@ Byte2:
 |Bit 1 |0|
 |Bit 0 |0|
 
-### 3. Extra Button Data 2
-When Overflow bits(Bit7, Bit6) of Byte0 are x1 and Byte1 is 0xE2
 
+
+### 3. Wheel Data
+When X-overflow bit is 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xD6 or 0xDE
+
+Wheel movement: 5-bit, -1(0x1F) or 1(0x01) [-15(0x11) to 15(0x0F) in theory]
+
+Byte1:
+|Bit|Description|
+|-|-|
+|Bit 7 |1|
+|Bit 6 |1|
+|Bit 5 |0|
+|Bit 4 |1|
+|Bit 3 |-|
+|Bit 2 |1|
+|Bit 1 |1|
+|Bit 0 |0|
+
+Byte2:
+|Bit|Description|
+|-|-|
+|Bit 7 |0/1 (1 if horizontal)|
+|Bit 6 |1 = virtual scroll by Up/Down button|
+|Bit 5 |0|
+|Bit 4 |0|
+|Bit 3 |Wheel-sign|
+|Bit 2 |Wheel-2|
+|Bit 1 |Wheel-1|
+|Bit 0 |Wheel-0|
+
+
+### 4. Extra Button Data 2
+When Overflow bits(Bit7, Bit6) of Byte0 are x1 and Byte1 is 0xE2
 
 Byte0:
 |Bit|Description|
@@ -187,32 +218,3 @@ Byte2:
 |Bit 2 |Task button|
 |Bit 1 |??? button|
 |Bit 0 |??? button|
-
-### 4. Wheel Data
-When X-overflow bit is 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xD6 or 0xDE
-
-Wheel movement: 5-bit, -1(0x1F) or 1(0x01) [-15(0x11) to 15(0x0F) in theory]
-
-Byte1:
-|Bit|Description|
-|-|-|
-|Bit 7 |1|
-|Bit 6 |1|
-|Bit 5 |0|
-|Bit 4 |1|
-|Bit 3 |Wheel-Sign|
-|Bit 2 |1|
-|Bit 1 |1|
-|Bit 0 |0|
-
-Byte2:
-|Bit|Description|
-|-|-|
-|Bit 7 |0/1 (1 if horizontal)|
-|Bit 6 |1 = virtual scroll by Up/Down button|
-|Bit 5 |0|
-|Bit 4 |0|
-|Bit 3 |Wheel-3|
-|Bit 2 |Wheel-2|
-|Bit 1 |Wheel-1|
-|Bit 0 |Wheel-0|
