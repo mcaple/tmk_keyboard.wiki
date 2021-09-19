@@ -1,4 +1,7 @@
 # Resources
+## PS/2 Mouse Protocol
+https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
+
 ## PS/2 Mouse Driver
 https://github.com/freebsd/freebsd-src/blob/598f0580f6822e2492231d055f49465a5b55d270/sys/dev/atkbdc/psm.c
 
@@ -9,14 +12,8 @@ https://web.archive.org/web/20100613123840/http://wwwcssrv.almaden.ibm.com/track
 
 https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.c
 
-## Intellimouse Explorer
-https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
 
-https://en.wikipedia.org/wiki/IntelliMouse
-
-
-## Logitech
-Logitech PS/2++ protocol
+## Logitech PS/2++ protocol
 
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
 
@@ -26,8 +23,12 @@ https://web.archive.org/web/20030714000535/www.dqcs.com/logitech/ps2ppspec.htm
 
 
 
-# Mouse Data
-## Standard 3-button Mouse
+
+# Standard 3-button Mouse
+## Mouse ID
+0x00
+
+## Mouse Data
 ```
 byte|7       6       5       4       3       2       1       0
 ----+--------------------------------------------------------------
@@ -36,7 +37,12 @@ byte|7       6       5       4       3       2       1       0
    2|                    Y movement
 ```
 
-## Microsoft IntelliMouse
+# Microsoft IntelliMouse
+## Mouse ID
+0x03
+## Magic Sequence
+f3 c8 f3 64 f3 50(set sample rate 200, 100, 80)
+## Mouse Data
 ```
 byte|7       6       5       4       3       2       1       0
 ----+--------------------------------------------------------------
@@ -46,7 +52,13 @@ byte|7       6       5       4       3       2       1       0
    3|                    V movement
 ```
 
-## Microsoft IntelliMouse Explorer
+# Microsoft IntelliMouse Explorer
+https://en.wikipedia.org/wiki/IntelliMouse
+## Mouse ID
+0x04
+## Magic Sequence
+f3 c8 f3 c8 f3 50(set sample rate 200, 200, 80)
+## Mouse Data
 ```
 byte|7       6       5       4       3       2       1       0
 ----+--------------------------------------------------------------
@@ -56,7 +68,7 @@ byte|7       6       5       4       3       2       1       0
    3|0       0       Forward Back             V movement
 ```
 
-## Logitech PS/2++
+# Logitech PS/2++
 Logitech Mouse report consists of 3 bytes and reports following data.
 
 - X: 9-bit, -255(0x101) to 255(0x0FF)
@@ -64,23 +76,19 @@ Logitech Mouse report consists of 3 bytes and reports following data.
 - Wheel: 5-bit, -15(0x11) to 15(0x0F)
 - Buttons: Left, Right, Middle, Back, Forward, Up, Down, Task, ...
 
-Standard PS/2 mouse data Byte0 looks like this. Logitech mouse never overflow on X and Y count, so **the overflow bits are used to discriminate mouse report types**.
+
+## Mouse Data
+Byte0 is compatible to Standard PS/2 mouse data. But Logitech mouse never overflow its counts, so **the overflow bits are used to discriminate mouse report types**.
 
 Byte0:
 |Bit|Description|
 |-|-|
 |Bit 7 |Y-overflow (1 if report comes from an external device)|
 |Bit 6 |X-overflow (1 when Logitech specific report)|
-|Bit 5 |Y-sign|
-|Bit 4 |X-sign|
-|Bit 3 |1|
-|Bit 2 |Middle button|
-|Bit 1 |Right button|
-|Bit 0 |Left button|
 
 
 ### 1. Cursor with 3 buttons
-This is normal report when Byte0 X-overflow bit is 0.
+This is compatible to standard report when Byte0 X-overflow bit is 0.
 
 Byte0:
 |Bit|Description|
@@ -219,6 +227,10 @@ Byte2:
 Set mouse sample rate in Hz. 
 
 Param: {10d, 20d, 40d, 60d, 80d, 100d, 200d}
+
+## F2 - Read Mouse ID
+The reply is a single byte 00. Wait at least 10ms after issuing this command.
+BallPoint (trackball) devices return a single byte 02, Intellimouse returns 03, Explorer Mouse returns 04, 4d Mouse returns 06, 4dplus Mouse returns 08,as does the Typhoon mouse.
 
 ## E8 - Set Resolution
 This command is followed by a byte indicating the resolution (0, 1, 2, 3: 1, 2, 4, 8 units per mm, respectively).
