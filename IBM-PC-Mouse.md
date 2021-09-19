@@ -12,6 +12,13 @@ https://web.archive.org/web/20100613123840/http://wwwcssrv.almaden.ibm.com/track
 
 https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.c
 
+https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.h
+### E1 - READ SECONDARY ID
+This command will read the secondary device ID of the pointing device (2 bytes).
+First byte is variant ID(IBM=01) and second one indicates revision of specification.
+
+https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.c#L269
+
 
 ## Logitech PS/2++ protocol
 
