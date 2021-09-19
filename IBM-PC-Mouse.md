@@ -1,29 +1,21 @@
+# Resources
+## PS/2 Mouse Driver
+https://github.com/freebsd/freebsd-src/blob/598f0580f6822e2492231d055f49465a5b55d270/sys/dev/atkbdc/psm.c
 
+https://github.com/torvalds/linux/blob/5bfc75d92efd494db37f5c4c173d3639d4772966/drivers/input/serio/libps2.c
 
-# Mouse Data
-```
-/* Data format:
- * byte|7       6       5       4       3       2       1       0
- * ----+--------------------------------------------------------------
- *    0|Yovflw  Xovflw  Ysign   Xsign   1       Middle  Right   Left
- *    1|                    X movement
- *    2|                    Y movement
- */
-```
-
-
-# TrackPoint
+## TrackPoint
 https://web.archive.org/web/20100613123840/http://wwwcssrv.almaden.ibm.com/trackpoint/files/ykt3eext.pdf
 
 https://github.com/torvalds/linux/blob/996d585b079ad494a30cac10e08585bcd5345125/drivers/input/mouse/trackpoint.c
 
-# Intellimouse Explorer
+## Intellimouse Explorer
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
 
 https://en.wikipedia.org/wiki/IntelliMouse
 
 
-# Logitech
+## Logitech
 Logitech PS/2++ protocol
 
 https://www.win.tue.nl/~aeb/linux/kbd/scancodes-13.html
@@ -33,7 +25,38 @@ https://github.com/torvalds/linux/blob/d2912cb15bdda8ba4a5dd73396ad62641af2f520/
 https://web.archive.org/web/20030714000535/www.dqcs.com/logitech/ps2ppspec.htm
 
 
-## Logitech Data
+
+# Mouse Data
+## Standard 3-button Mouse
+```
+byte|7       6       5       4       3       2       1       0
+----+--------------------------------------------------------------
+   0|Yovflw  Xovflw  Ysign   Xsign   1       Middle  Right   Left
+   1|                    X movement
+   2|                    Y movement
+```
+
+## Microsoft IntelliMouse
+```
+byte|7       6       5       4       3       2       1       0
+----+--------------------------------------------------------------
+   0|Yovflw  Xovflw  Ysign   Xsign   1       Middle  Right   Left
+   1|                    X movement
+   2|                    Y movement
+   3|                    V movement
+```
+
+## Microsoft IntelliMouse Explorer
+```
+byte|7       6       5       4       3       2       1       0
+----+--------------------------------------------------------------
+   0|Yovflw  Xovflw  Ysign   Xsign   1       Middle  Right   Left
+   1|                    X movement
+   2|                    Y movement
+   3|0       0       Forward Back             V movement
+```
+
+## Logitech PS/2++
 Logitech Mouse report consists of 3 bytes and reports following data.
 
 - X: 9-bit, -255(0x101) to 255(0x0FF)
@@ -56,8 +79,6 @@ Byte0:
 |Bit 0 |Left button|
 
 
-
-
 ### 1. Cursor with 3 buttons
 This is normal report when Byte0 X-overflow bit is 0.
 
@@ -76,6 +97,7 @@ Byte0:
 Byte1: X movement, 8-bit
 
 Byte2: Y movement, 8-bit
+
 
 ### 2. Extra Button Data 1(Forward, Back button)
 When Byte0 X-overflow bit is 1, Byte0 both sign bits are 0 and Byte1 is 0xD2
@@ -117,38 +139,7 @@ Byte2:
 |Bit 0 |0|
 
 
-
-### 3. Wheel Data
-When X-overflow bit is 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xD6 or 0xDE
-
-Wheel movement: 5-bit, -1(0x1F) or 1(0x01) [-15(0x11) to 15(0x0F) in theory]
-
-Byte1:
-|Bit|Description|
-|-|-|
-|Bit 7 |1|
-|Bit 6 |1|
-|Bit 5 |0|
-|Bit 4 |1|
-|Bit 3 |-|
-|Bit 2 |1|
-|Bit 1 |1|
-|Bit 0 |0|
-
-Byte2:
-|Bit|Description|
-|-|-|
-|Bit 7 |0/1 (1 if horizontal)|
-|Bit 6 |1 = virtual scroll by Up/Down button|
-|Bit 5 |0|
-|Bit 4 |0|
-|Bit 3 |Wheel-sign|
-|Bit 2 |Wheel-2|
-|Bit 1 |Wheel-1|
-|Bit 0 |Wheel-0|
-
-
-### 4. Extra Button Data 2
+### 3. Extra Button Data 2
 When Overflow bits(Bit7, Bit6) of Byte0 are x1 and Byte1 is 0xE2
 
 Byte0:
@@ -186,6 +177,36 @@ Byte2:
 |Bit 2 |Task button|
 |Bit 1 |??? button|
 |Bit 0 |??? button|
+
+
+### 4. Wheel Data
+When X-overflow bit is 1(Byte0 == 0xC8|3-buttons) and Byte1 is 0xD6 or 0xDE
+
+Wheel movement: 5-bit, -1(0x1F) or 1(0x01) [-15(0x11) to 15(0x0F) in theory]
+
+Byte1:
+|Bit|Description|
+|-|-|
+|Bit 7 |1|
+|Bit 6 |1|
+|Bit 5 |0|
+|Bit 4 |1|
+|Bit 3 |-|
+|Bit 2 |1|
+|Bit 1 |1|
+|Bit 0 |0|
+
+Byte2:
+|Bit|Description|
+|-|-|
+|Bit 7 |0/1 (1 if horizontal)|
+|Bit 6 |1 = virtual scroll by Up/Down button|
+|Bit 5 |0|
+|Bit 4 |0|
+|Bit 3 |Wheel-sign|
+|Bit 2 |Wheel-2|
+|Bit 1 |Wheel-1|
+|Bit 0 |Wheel-0|
 
 
 
