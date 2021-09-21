@@ -81,7 +81,7 @@ https://github.com/freebsd/freebsd-src/blob/598f0580f6822e2492231d055f49465a5b55
 https://github.com/torvalds/linux/blob/5bfc75d92efd494db37f5c4c173d3639d4772966/drivers/input/mouse/psmouse-base.c#L656
 
 ## Mouse ID
-0x??
+0x02
 ## Magic Sequence
 set sample rate 20, 60, 40, 20, 20, 60, 40, 20, 20
 
