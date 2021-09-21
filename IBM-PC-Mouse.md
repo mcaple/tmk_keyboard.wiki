@@ -77,6 +77,9 @@ byte|7       6       5       4       3       2       1       0
 
 # Kensington ThinkingMouse
 https://github.com/freebsd/freebsd-src/blob/598f0580f6822e2492231d055f49465a5b55d270/sys/dev/atkbdc/psm.c#L5417
+
+https://github.com/torvalds/linux/blob/5bfc75d92efd494db37f5c4c173d3639d4772966/drivers/input/mouse/psmouse-base.c#L656
+
 ## Mouse ID
 0x??
 ## Magic Sequence
@@ -234,9 +237,9 @@ Byte2:
 
 # PS/2 Mouse Commands
 ## E6 - Set Scaling 1:1
-
 ## E7 - Set Scaling 2:1
-
+## F6 - Set Defaults
+## F5 - Disable Device
 ## F3 - Set Sampling Rate
 Set mouse sample rate in Hz. 
 
