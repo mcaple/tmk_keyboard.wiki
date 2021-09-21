@@ -236,8 +236,9 @@ Byte2:
 
 
 # PS/2 Mouse Commands
-## E6 - Set Scaling 1:1
-## E7 - Set Scaling 2:1
+
+## FF - Reset
+## FE - Resend
 ## F6 - Set Defaults
 ## F5 - Disable Device
 ## F4 - Enable Device
@@ -250,10 +251,6 @@ Param: {10d, 20d, 40d, 60d, 80d, 100d, 200d}
 The reply is a single byte 00. Wait at least 10ms after issuing this command.
 BallPoint (trackball) devices return a single byte 02, Intellimouse returns 03, Explorer Mouse returns 04, 4d Mouse returns 06, 4dplus Mouse returns 08,as does the Typhoon mouse.
 
-## E8 - Set Resolution
-This command is followed by a byte indicating the resolution (0, 1, 2, 3: 1, 2, 4, 8 units per mm, respectively).
-
-Param: {00, 01, 02, 03}
 
 ## E9 - Read Status
 Responds with 3-byte status report.
@@ -273,3 +270,11 @@ Byte0:
 Byte 1: Current resolution setting (Same format as second byte of ”E8” command)
 
 Byte 2: Current sampling rate (Same format as second byte of ”F3” command)
+
+## E8 - Set Resolution
+This command is followed by a byte indicating the resolution (0, 1, 2, 3: 1, 2, 4, 8 units per mm, respectively).
+
+Param: {00, 01, 02, 03}
+
+## E7 - Set Scaling 2:1
+## E6 - Set Scaling 1:1
