@@ -251,7 +251,10 @@ Param: {10d, 20d, 40d, 60d, 80d, 100d, 200d}
 The reply is a single byte 00. Wait at least 10ms after issuing this command.
 BallPoint (trackball) devices return a single byte 02, Intellimouse returns 03, Explorer Mouse returns 04, 4d Mouse returns 06, 4dplus Mouse returns 08,as does the Typhoon mouse.
 
+## F0 - Remote Mode
 
+## EB - Read Data
+## EA - Stream Mode
 ## E9 - Read Status
 Responds with 3-byte status report.
 
