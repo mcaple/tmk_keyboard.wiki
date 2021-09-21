@@ -84,6 +84,24 @@ https://github.com/torvalds/linux/blob/5bfc75d92efd494db37f5c4c173d3639d4772966/
 0x02
 ## Magic Sequence
 set sample rate 20, 60, 40, 20, 20, 60, 40, 20, 20
+## Mouse Data
+```
+byte|7       6       5       4       3       2       1       0
+----+--------------------------------------------------------------
+   0|Yovflw  Xovflw  Ysign   Xsign   4thBtn  Middle  Right   Left
+   1|                    X movement
+   2|                    Y movement
+```
+
+```
+		/*
+		 * Without this bit of weirdness moving up gives wildly
+		 * high Y changes.
+		 */
+		packet[1] |= (packet[0] & 0x40) << 1;
+```
+https://github.com/torvalds/linux/blob/5bfc75d92efd494db37f5c4c173d3639d4772966/drivers/input/mouse/psmouse-base.c#L206
+
 
 # Logitech PS/2++
 Logitech Mouse report consists of 3 bytes and reports following data.
