@@ -240,6 +240,7 @@ Byte2:
 ## E7 - Set Scaling 2:1
 ## F6 - Set Defaults
 ## F5 - Disable Device
+## F4 - Enable Device
 ## F3 - Set Sampling Rate
 Set mouse sample rate in Hz. 
 
