@@ -645,3 +645,6 @@ https://gist.github.com/tmk/85d504087e73db7acae6611cb007363b
 
 ## APEM HF11S10U - 068e:0105 Joystick
 https://gist.github.com/tmk/0ef11df08b783488f03fd4572d1c3bc3
+
+## Griffin Technology iMate, ADB Adapter - 077d:0405
+https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
