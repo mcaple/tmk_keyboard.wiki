@@ -88,3 +88,6 @@ http://blog.daveastels.com.s3-website-us-west-2.amazonaws.com/2014/12/27/type-3-
 
 ## CTCSP SHORT TYPE KEYBOARD(Type 5)
 http://imgur.com/a/QIv6p
+
+## suniversal
+https://github.com/xelalexv/suniversal
