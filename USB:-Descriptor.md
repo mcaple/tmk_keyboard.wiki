@@ -127,9 +127,10 @@ https://www.usb.org/sites/default/files/hid1_11.pdf
 
  The bDeviceClass and bDeviceSubClass fields in the Device Descriptor
 should not be used to identify a device as belonging to the HID class. Instead use
-the bInterfaceClass and bInterfaceSubClass fields in the Interface descriptor.
+the bInterfaceClass and bInterfaceSubClass fields in the Interface descriptor.(5.1)
 
-Bulk and Isochronous. These two types of pipes are not used by HID class devices 
+A HID class device communicates with the HID class driver using either the
+Control (default) pipe or an Interrupt pipe. Bulk and Isochronous pipes are not used by HID class devices.(4.4)
 
 |Subclass Code |Description|
 |-|-|
