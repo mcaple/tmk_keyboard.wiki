@@ -123,6 +123,13 @@ uint8_t iInterface;         // Index of the string descriptor describing the int
 USB 2.0 Spec 9.6.5
 
 ## HID Class 03h
+https://www.usb.org/sites/default/files/hid1_11.pdf
+
+ The bDeviceClass and bDeviceSubClass fields in the Device Descriptor
+should not be used to identify a device as belonging to the HID class. Instead use
+the bInterfaceClass and bInterfaceSubClass fields in the Interface descriptor.
+
+Bulk and Isochronous. These two types of pipes are not used by HID class devices 
 
 |Subclass Code |Description|
 |-|-|
