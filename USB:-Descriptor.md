@@ -122,6 +122,9 @@ uint8_t iInterface;         // Index of the string descriptor describing the int
 ```
 USB 2.0 Spec 9.6.5
 
+## Mass Storage Class 08h
+https://usb.org/sites/default/files/Mass_Storage_Specification_Overview_v1.4_2-19-2010.pdf
+
 ## HID Class 03h
 https://www.usb.org/sites/default/files/hid1_11.pdf
 
