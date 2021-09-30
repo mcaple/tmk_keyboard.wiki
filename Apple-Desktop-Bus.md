@@ -7,6 +7,69 @@ This converts Apple ADB keyboard/mouse protocol to USB, you can use it to plug o
 - Prebuilt TMK ADB-USB converter: https://geekhack.org/index.php?topic=72052.0
 
 
+# Griffin iMate
+My iMate indicates device version "3.70" in Device descriptor and its PCB has revision mark "2010 Rev 6 (iMate)".
+
+- VID:077d PID:0405
+- USB Descriptor: https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
+
+
+## Power/Keypad =
+iMate sends 0x66 and 0x67 for the keys correctly but its Report descriptor declares wrong range of value as 0-101(0x00-0x65) unfortunately. Not sure that it is a stupid bug or intentional design.
+
+In the result Linux and Windows10 don't recognize the keys at least but not confirmed on MacOS.
+You can't use the keys at all 
+
+```
+0x95, 0x06,        //   Report Count (6)
+0x75, 0x08,        //   Report Size (8)
+0x15, 0x00,        //   Logical Minimum (0)
+0x25, 0x65,        //   Logical Maximum (101)
+0x05, 0x07,        //   Usage Page (Kbrd/Keypad)
+0x19, 0x00,        //   Usage Minimum (0x00)
+0x29, 0x65,        //   Usage Maximum (0x65)
+0x81, 0x00,        //   Input (Data,Array,Abs,No Wrap,Linear,Preferred State,No Null Position)
+```
+
+## Other Quirks
+- ISO keyboard: https://geekhack.org/index.php?topic=4185.0
+
+## How Griffin driver works
+I guess that:
+Griffin iMate driver just provides a virtual ADB port on OSX(up to 10.3.x)/OS9, which can be used by ADB drivers supplied by vendors. Checking source codes of imate-osx iMate seems to receive vendor-specific request including ADB command at control endpoint0 and reply in IN-interrupt endpoint1(which is used for keyboard in usual operation).
+
+- https://code.google.com/archive/p/imate-osx/
+- https://github.com/tufty/imate-osx/
+
+TBD
+
+
+## Battery
+iMate works without problem without the coin battery(CR1225).
+
+It is needed only for some old G3(G4) PowerMac/iMac to be powered on from keyboard power key.
+
+https://www.instructables.com/Intro-31/
+
+
+# Newmotion uKey
+The USB/ADB Adapter is compatible with Apple's ADB devices such as: keyboards, mice, joysticks, trackballs, and hardware dongles.
+
+https://web.archive.org/web/20010303190438/http://www.newmotion.com.tw/products/ukey.html
+
+Dirvers:
+https://web.archive.org/web/20010205052600/http://www.newmotion.com.tw/download/index.html
+
+Compatibility list:
+https://web.archive.org/web/20010218003234/http://www.newmotion.com.tw/support/compatibility/adb.html
+
+version 1.5 fialure:
+https://web.archive.org/web/20070311231412/http://www.reudo.co.jp/usb2adb/us2a_sup.html
+
+keyboard quirks:
+https://geekhack.org/index.php?topic=4185.0
+
+
 # Kensington Turbo Mouse
 NetBSD driver:
 - https://github.com/NetBSD/src/blob/8966d5b1cf335756dd9bba3331e84c659bf917e1/sys/dev/adb/adb_ktm.c
