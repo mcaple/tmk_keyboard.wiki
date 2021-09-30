@@ -13,7 +13,7 @@ My iMate indicates device version "3.70" in Device descriptor and its PCB has re
 - VID:077d PID:0405
 - USB Descriptor: https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
 
-## TODO
+## Test - TODO
 - multi button mouse support(Extended protocol)
 - Extended keyboard support
 - hot-plug support for Extended protocol
