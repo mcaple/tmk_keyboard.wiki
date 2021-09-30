@@ -14,9 +14,23 @@ My iMate indicates device version "3.70" in Device descriptor and its PCB has re
 - USB Descriptor: https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
 
 ## Test - TODO
-- multi button mouse support(Extended protocol)
-- Extended keyboard support
-- hot-plug support for Extended protocol
+### multi button mouse support(Extended protocol)
+Probably not.
+
+iMate seems to support Classic2 protocol(200cpi) but not Extended protocol. 
+
+- Kensington Turbo Mouse sends button1 for all buttons.
+
+
+### Extended keyboard support
+No. iMate itself doesn't support Extended keyboard unfortunately. Griffin driver might be needed for this.
+
+This means right modifiers always send key code as same as left modifiers.
+
+### hot-plug support
+No. Mouse is initialized only when iMate is plugged.
+
+Classic mouse and Turbo Mouse works in 200cpi when cold start but in 100cpi when hot-plug.
 
 
 ## Power/Keypad =
