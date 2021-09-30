@@ -21,3 +21,49 @@ TODO: Fix
 need to be organized
 
 MOUSE_ENABLE is needed for mouse project without mouse key feature. It enables mouse output interface.
+
+
+## Control Endpoint 0
+Send command to the endpoint for hidden functions.
+
+
+
+# UHS3
+## class
+
+# UHS_host/UHS_HID/UHS_HID.h  
+## UHS_HID : UHS_USBInterface
+- UHS_HID(UHS_USB_HOST_BASE *p, UHS_HID_PROCESSOR *hp)
+- Start()
+- OKtoEnumerate(ENUMERATION_INFO *ei)
+- SetInterface(ENUMERATION_INFO *ei)
+- Poll()
+- DriverDefaults()
+- driverPoll()
+- GetAddress()
+- Polling()
+- OnRelease()
+- SetIdle(iface, reportID, duration)
+- SetProtocol(iface, protocol)
+- SetReport(iface, report_type, report_id, nbytes, dataptr)
+- ReportDescr(wIndex, nbytes, *buffer)
+## UHS_HID_PROCESSOR
+- onStart(UHS_HID_base)
+- onPoll(UHS_HID_base, data, length)
+- onRelease(UHS_HID_base)
+## UHS_HID_base
+HID drivers: RAW, KEYBOARD, MOUSE
+- UHS_HID *parent
+- UHS_HID_driver_t driver
+- driverPoll()
+- driverStart()
+- driverRelease()
+- writeReport(nbytes, *dataptr)
+
+## UHS_HID_RAW : UHS_HID_base
+
+# UHS_host/UHS_HID/HIDBOOT/UHS_HIDRAWBOOT_KEYBOARD.h
+## UHS_HIDBOOT_keyboard : UHS_HID_base
+
+# UHS_host/UHS_HID/HIDBOOT/UHS_HIDRAWBOOT_MOUSE.h 
+## UHS_HIDBOOT_mouse : UHS_HID_base
