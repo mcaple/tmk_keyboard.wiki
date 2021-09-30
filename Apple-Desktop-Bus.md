@@ -13,6 +13,22 @@ My iMate indicates device version "3.70" in Device descriptor and its PCB has re
 - VID:077d PID:0405
 - USB Descriptor: https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
 
+Technical Specifications:
+- https://web.archive.org/web/20021204033415/http://www.griffintechnology.com/products/imate/techspecs.html
+
+Compatibility:
+- https://web.archive.org/web/20021204031040/http://www.griffintechnology.com/products/imate/compatibility.html
+
+Driver:
+- https://web.archive.org/web/20050210084438/http://www.griffintechnology.com/software/software_imate.html
+
+OS 9 Driver Archive:
+- https://web.archive.org/web/20050308140110/http://www.griffintechnology.com/software/software_imate_archive.html
+
+FAQ:
+- https://web.archive.org/web/20070814104158/http://www.griffintechnology.com/support/imate/index.php
+- https://web.archive.org/web/20060221140419/http://www.griffintechnology.com/support/imate/index.php
+
 ## Test - TODO
 ### multi button mouse support(Extended protocol)
 Not confirmed yet.
