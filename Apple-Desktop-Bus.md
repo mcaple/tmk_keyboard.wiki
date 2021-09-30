@@ -39,9 +39,10 @@ Not confirmed yet.
 
 
 ### Extended keyboard support
-No. iMate itself doesn't support Extended keyboard unfortunately. Griffin driver might be needed for this.
+iMate itself doesn't support Extended keyboard unfortunately. This means right modifiers always send key code as same as left modifiers on modern OS.
 
-This means right modifiers always send key code as same as left modifiers.
+It was supported by Griffin driver and Apple ADB driver probably at the time of OS9 and early OSX.
+
 
 ### hot-plug support
 No. Mouse is initialized only when iMate is plugged.
