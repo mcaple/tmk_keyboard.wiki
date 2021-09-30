@@ -15,11 +15,11 @@ My iMate indicates device version "3.70" in Device descriptor and its PCB has re
 
 ## Test - TODO
 ### multi button mouse support(Extended protocol)
-Probably not.
+Not confirmed yet.
 
-iMate seems to support Classic2 protocol(200cpi) but not Extended protocol. 
-
-- Kensington Turbo Mouse sends button1 for all buttons.
+- iMate supports Classic2 protocol(200cpi).
+- With iMate Kensington Turbo Mouse sends button1 for all buttons.
+- Kensington Turbo Mouse sends button1 for all buttons even in Extended protocol.(Confirmed with TMK ADB-USB)
 
 
 ### Extended keyboard support
