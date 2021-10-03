@@ -553,6 +553,9 @@ https://gist.github.com/tmk/9725596c6726b561ad2bf1f1e07e1523
 ##  Connectpro UD-12+ KVM - with pluging Hexgears Nova B2 TKL keyboard and a Logitech USB receiver
 https://gist.github.com/tmk/2a4026e322a561687485c2537ad4421b
 
+## Logitech Receiver
+https://gist.github.com/tmk/2a4026e322a561687485c2537ad4421b#file-usbtreeview_report_connectproud-12-kvm-txt-L637-L803
+
 ## RealForce R2
 https://gist.github.com/tmk/7c089602ce7eb70b9be64c7e822be3b9
 
