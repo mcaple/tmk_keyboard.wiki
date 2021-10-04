@@ -17,14 +17,14 @@ Just download and put aside your firmware HEX file for later use.
 ![](https://i.imgur.com/XCofL41.png)
 
 
-## Load your keymap
-You can load and edit your keymap later from bookmarked URL or stored firmware HEX file.
+## Edit your firmware file
+You can edit keymap of your own firmware file on Editor. You can supply firmware file by URL or uploading HEX file from local storage.
 
-To load keymap from firmware HEX file choose the file in 'File' chooser and click 'Load Keymap from firmware' button.
+### Load your keymap
+Click 'Load Keymap from firmware' button to load keymap on Editor from your firmware.
+You can start editting from your stored keymap instead of default.
 
 ![](https://i.imgur.com/XwgyRTf.png)
-
-If your firmware file is hosted on server you can indicate its URL in 'URL' textbox.
 
 
 
