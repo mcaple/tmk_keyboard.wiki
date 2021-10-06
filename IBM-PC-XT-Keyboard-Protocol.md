@@ -601,6 +601,10 @@ https://geekhack.org/index.php?topic=111510.msg3086517#msg3086517
 
 https://deskthority.net/wiki/Copam_K-430
 
+### AT/XT Switchable keyboards
+There are many keyboards with physical AT/XT switch.
+
+
 
 ## XT Converters
 
