@@ -154,8 +154,8 @@ Download:
 - Windwos: [hid_listen.exe](https://github.com/tmk/hid_listen/raw/master/binaries/hid_listen.exe)
 
 
-
-
+Note: You can't use QMK Toolbox for debug instead. It misses debug outputs for some reason as of 2021-09.
+Use hid_listen directly from cmd.exe, PowerShell or Terminal.
 
 
 
