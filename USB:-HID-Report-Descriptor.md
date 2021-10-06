@@ -5,6 +5,9 @@ https://www.usb.org/hid
 ## Online Parser
 http://eleccelerator.com/usbdescreqparser/
 
+## hid-tools - hid-decode
+https://gitlab.freedesktop.org/libevdev/hid-tools
+
 ## hidrd-convert
 https://github.com/DIGImend/hidrd
 
@@ -72,7 +75,7 @@ Collection (Application),
 
 ## hid-tools
 hid-tools is a set of tools to interact with the kernel's HID subsystem.
-This is used on Linux to get HID Report Descriptor. It can dump HID data also.
+This is used on Linux to get HID Report descriptor. It can dump HID data also.
 
 https://gitlab.freedesktop.org/libevdev/hid-tools
 
