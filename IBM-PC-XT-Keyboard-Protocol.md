@@ -575,9 +575,15 @@ https://i.imgur.com/zqpAMm2.jpg
 https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
 
 ### Copam K-430
-https://deskthority.net/wiki/Copam_K-430
+I thought this is AT/XT auto switching but not confirmed. It spoke XT protocol during debug session with its faulty hardware.
 
-https://geekhack.org/index.php?topic=111510.0
+https://geekhack.org/index.php?topic=111510.msg3073462#msg3073462
+
+This speaks AT protocol and works with some of PS/2 converters somehow.
+
+https://geekhack.org/index.php?topic=111510.msg3086517#msg3086517
+
+https://deskthority.net/wiki/Copam_K-430
 
 
 ## AT2XT keyboard converter for PIC
