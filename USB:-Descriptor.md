@@ -369,9 +369,11 @@ USB 2.0 Spec 9.6.4
 
 ## USB Descriptor Dumper
 If you have [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) 
-try this first. You can get USB descriptors in HEX format including HID Report descriptor. 
-
+try this first. It displays USB descriptors including HID Report descriptor in HEX format.
 https://github.com/tmk/tmk_keyboard/tree/master/converter/usb_desc_dump
+
+### How to use
+<details><summary>Open</summary>
 
 1. Download [prebuilt firmware of USB Descriptor Dumper](https://raw.githubusercontent.com/tmk/tmk_keyboard/master/converter/usb_desc_dump/binary/usb_desc_dump.hex).
 2. [Flash](https://github.com/tmk/tmk_keyboard/wiki#flash-firmware) it onto USB-USB converter.
@@ -406,6 +408,7 @@ bNumConfigurations:     01
 ...
 ```
 
+</details>
 
 ### HID Report Descriptor parser
 USB Descriptor Dumper doesn't parse Report Descriptor, just dump its data in HEX format.
@@ -421,7 +424,7 @@ https://eleccelerator.com/usbdescreqparser/
 #### hidrd
 Give HEX dump data to the parser like below.
 
-    $ cat HEX_dump_data | xxd -r -p  |  hidrd-convert -o spec
+    $ cat <HEX_dump_data> | xxd -r -p  |  hidrd-convert -o spec
 
 https://github.com/DIGImend/hidrd
 
