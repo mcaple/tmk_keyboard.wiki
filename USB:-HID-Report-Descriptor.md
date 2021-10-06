@@ -1,5 +1,7 @@
 # Specification
 https://www.usb.org/hid
+## Device Class Definition HID
+## HID Usage Tables
 
 # Report Descriptor Parser
 ## Online Parser
