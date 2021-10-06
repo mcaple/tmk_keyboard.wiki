@@ -379,14 +379,17 @@ To check descriptor contente use parser tool.
 - HID Report descriptor parser: https://github.com/DIGImend/hidrd
 
 
+If USB Descriptor Dumper doesn't work for you check below.
+
+<details><summary>Open</summary>
+
 ## Wireshark - USB Capture
 https://wiki.wireshark.org/CaptureSetup/USB
 
 This works on Linux, MacOS and Windows. You need to check `GET_DESCRIPTOR` responses from captured data.
 
-## On Windows
-### USB Tree Viewer
-Use [USB Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download). 
+## USB Tree Viewer
+Use [USB Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html#download) on Windows. 
 
 You may have to **run it as administrator** to get HID Report descriptor.
 
@@ -399,17 +402,16 @@ USB Tree Viewer shows Report Descriptor successfully with some devices but error
     Error reading descriptor : ERROR_INVALID_PARAMETER (due to a obscure limitation of the Win32 USB API, see UsbTreeView.txt)
 
 
-### Alternatives
-Other tools below may be also useful. Not confirmed.
+## Alternative tools on Windows
+Tools below may be useful on Windows. Not confirmed.
 - https://www.thesycon.de/eng/usb_descriptordumper.shtml (doesn't dump Report Descriptor)
 - [win-hid-dump](https://github.com/todbot/win-hid-dump)
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 - https://www.eltima.com/products/usb-port-monitor/ (14-day free tiral)
 
 
-## On Linux
-### lsusb
-You can use `lsusb -v` to get descriptor. To designate your device give vendor and product ID to `-d` option.
+## lsusb
+You can use `lsusb -v` to get descriptor on Linux. To designate your device give vendor and product ID to `-d` option.
 
     lsusb -v -d feed:cafe
 
@@ -460,7 +462,7 @@ Also check this to get HID Report Descriptor.
 https://github.com/tmk/tmk_keyboard/wiki/USB:-HID-Report-Descriptor#lsusb-on-linux
 
 
-## On MacOS
+## MacOS
 Good method to get USB descriptor on MacOS is not known yet.
 
 These commands may give useuful info, perhaps?
@@ -471,6 +473,7 @@ These commands may give useuful info, perhaps?
 
 Both commands don't seem to give useful informaions so much unfortuantely. Use Windows or Linux for the purpose if possible.
 
+</details>
 
 
 # Descriptor Example
