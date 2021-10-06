@@ -536,15 +536,9 @@ https://www.win.tue.nl/~aeb/linux/kbd/scancodes-2.html
 
 https://web.archive.org/web/20090206085854/http://download.microsoft.com/download/1/6/1/161ba512-40e2-4cc9-843a-923143f3456c/translate.pdf
 
+
+
 ## XT keyboards
-
-
-### AT/XT Auto siwtching
-There are some keyboards compatible to both AT and XT protocol.
-
-- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
-- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390131
-- http://www.vcfed.org/forum/archive/index.php/t-14757.html
 
 ### IBM PC XT
 http://www.kbdbabel.org/signaling/kbd_signaling_pcxt.png
@@ -574,36 +568,58 @@ Pravetz 16 is Bulgarian IBM PC/XT clone computer. Its keyboard has two specific 
 https://i.imgur.com/zqpAMm2.jpg
 https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
 
-### Copam K-430
-I thought this is AT/XT auto switching but not confirmed. It spoke XT protocol during debug session with its faulty hardware.
+### AT/XT Auto Switching keyboards
+#### IBM Enhanced Keyboard
+Some of Model M IBM Enhanced keyboards is known to be compatible to both AT and XT protocol.
 
-https://geekhack.org/index.php?topic=111510.msg3073462#msg3073462
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390131
+- http://www.vcfed.org/forum/archive/index.php/t-14757.html
 
-This speaks AT protocol and works with some of PS/2 converters somehow.
+#### Copam K-430
+This is AT/XT auto switching by sending `AA` with parity error(expecting `FE` replay from host?).
+
+```
+TMK:147575/LUFA:d6a7df
+
+USB configured.
+
+Loop start.
+I558
+620 PRT:10 ISR:AA90 rAA
+624 PRT:22 ISR:AAC0 rAA A3559 wFF R R R R R R R R R R
+3951 ERR:11 ISR:0000 X4452 rAA W4456 wF2 R R R R R R R R R R R5349
+ID:FFFF(XT)
+5349 ERR:11 ISR:AAC0 S5350 L5350 r1F r9F r20 rA0
+```
+https://geekhack.org/index.php?topic=111510.msg3086764#msg3086764
+
+
+This keyboard can speak AT protocol with some of PS/2 converters at least.
 
 https://geekhack.org/index.php?topic=111510.msg3086517#msg3086517
 
 https://deskthority.net/wiki/Copam_K-430
 
 
-## AT2XT keyboard converter for PIC
+## XT Converters
+
+### AT2XT keyboard converter for PIC
 allows users to attach AT keyboards to XT class computers. This converter seems not to translate Pause, Windows Application keys.
 
-### Version 0.94 of 2011
+#### Version 0.94 of 2011
 http://www.vcfed.org/forum/showthread.php?26426-AT2XT-keyboard-converter
 
 https://gist.github.com/tmk/5604a84f40cefeb5b359a114634db221#file-xtatkey-asm
 
-### Extended version RT 0.1d of 2015
+#### Extended version RT 0.1d of 2015
 http://www.vcfed.org/forum/showthread.php?15907-AT-to-XT-Keyboard-Converter&p=370330#post370330
 
 
-## AT2XT written in Rust for MSP430
+### AT2XT written in Rust for MSP430
 This is still maintained actively as of 2020.
 
 https://github.com/cr1901/AT2XT
-
-
 
 
 
