@@ -1,7 +1,7 @@
-# Spec
+# Specification
 https://www.usb.org/hid
 
-# How to inspect Report Descriptor
+# Report Descriptor Parser
 ## Online Parser
 http://eleccelerator.com/usbdescreqparser/
 
@@ -11,6 +11,8 @@ https://github.com/DIGImend/hidrd
 ## usbutils - lsusb
 https://github.com/gregkh/usbutils/blob/1f1d41338d40a16096e0f321e7330031d9c8efc6/lsusb.c#L2271
 https://github.com/gregkh/usbutils/blob/1a3f8b662e3cce40768d45be3dd2c9fb93808065/usb-spec.h
+
+
 
 # How to get Report Descriptor
 See this also.
