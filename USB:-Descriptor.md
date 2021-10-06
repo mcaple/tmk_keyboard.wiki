@@ -368,18 +368,67 @@ USB 2.0 Spec 9.6.4
 # How to get descriptor
 
 ## USB Descriptor Dumper
-If you have [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) or USB Host Shield with Arduino Leonardo 
-try prebuilt firmware of USB Descriptor Dumper. You can get USB descriptors in HEX format including HID Report descriptor. 
+If you have [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) 
+try this first. You can get USB descriptors in HEX format including HID Report descriptor. 
 
 https://github.com/tmk/tmk_keyboard/tree/master/converter/usb_desc_dump
 
-To look into Report descriptor content closely you can use tools below.
+1. Download [prebuilt firmware of USB Descriptor Dumper](https://raw.githubusercontent.com/tmk/tmk_keyboard/master/converter/usb_desc_dump/binary/usb_desc_dump.hex).
+2. [Flash](https://github.com/tmk/tmk_keyboard/wiki#flash-firmware) it onto USB-USB converter.
+3. Use [hid_listen](https://github.com/tmk/tmk_keyboard/wiki#debug-console) to see USB Descriptor data.
 
-- Online USB descriptor parser: https://eleccelerator.com/usbdescreqparser/
-- HID Report descriptor parser: https://github.com/DIGImend/hidrd
+```
+//////////////////////////////////////////////////////////////////////
+// USB_desc_dump
+// Address: 01
+// Lowspeed: 01
+
+// Devicer dump:
+12 01 00 02 00 00 00 08 6A 04 11 00 00 01 00 00
+00 01
+
+// Device:
+bLength:                12
+bDescriptorType:        01
+bcdUSB:                 0200
+bDeviceClass:           00
+bDeviceSubClass:        00
+bDeviceProtocol:        00
+bMaxPacketSize0:        08
+idVendor:               046A
+idProduct:              0011
+bcdDevice:              0100
+iManufacturer:          00
+iProduct:               00
+iSerialNumber:          00
+bNumConfigurations:     01
+...
+```
 
 
-If USB Descriptor Dumper doesn't work for you check below.
+### HID Report Descriptor parser
+USB Descriptor Dumper doesn't parse Report Descriptor, just dump its data in HEX format.
+To look into contents of Report descriptor closely you can use tools below.
+
+<details><summary>Open</summary>
+
+#### Online USB descriptor parser
+Paste Report Descriptor HEX dump data into Input text box and press parse button.
+
+https://eleccelerator.com/usbdescreqparser/
+
+#### hidrd
+Give HEX dump data to the parser like below.
+
+    $ cat HEX_dump_data | xxd -r -p  |  hidrd-convert -o spec
+
+https://github.com/DIGImend/hidrd
+
+</details>
+
+
+## Other tools
+Check below if you don't have USB-USB converter or it doesn't work for you.
 
 <details><summary>Open</summary>
 
