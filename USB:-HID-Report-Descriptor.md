@@ -17,6 +17,8 @@ https://github.com/DIGImend/hidrd
 https://github.com/gregkh/usbutils/blob/1f1d41338d40a16096e0f321e7330031d9c8efc6/lsusb.c#L2271
 https://github.com/gregkh/usbutils/blob/1a3f8b662e3cce40768d45be3dd2c9fb93808065/usb-spec.h
 
+## USB Host Shiled 2.0 - ReportDescParser
+https://github.com/felis/USB_Host_Shield_2.0/blob/master/hidescriptorparser.cpp#L993
 
 
 # How to get Report Descriptor
