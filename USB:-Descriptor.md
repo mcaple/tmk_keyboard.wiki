@@ -373,7 +373,7 @@ try prebuilt firmware of USB Descriptor Dumper. You can get USB descriptors in H
 
 https://github.com/tmk/tmk_keyboard/tree/master/converter/usb_desc_dump
 
-To check descriptor contente use parser tool.
+To look into Report descriptor content closely you can use tools below.
 
 - Online USB descriptor parser: https://eleccelerator.com/usbdescreqparser/
 - HID Report descriptor parser: https://github.com/DIGImend/hidrd
@@ -408,6 +408,29 @@ Tools below may be useful on Windows. Not confirmed.
 - [win-hid-dump](https://github.com/todbot/win-hid-dump)
 - [USBlyzer](http://www.usblyzer.com/download.htm) (Fully functional 33-day trial)
 - https://www.eltima.com/products/usb-port-monitor/ (14-day free tiral)
+
+## hid-tools
+hid-tools is a set of tools to interact with the kernel's HID subsystem.
+This is used on Linux to get USB Descriptor and HID Report Descriptor. It can dump HID data also.
+
+https://gitlab.freedesktop.org/libevdev/hid-tools
+
+```
+$ sudo /home/noname/INSTALLED/hid-tools/hid-recorder
+Available devices:
+/dev/hidraw0:   EIZO EIZO USB HID Monitor
+/dev/hidraw1:   Logitech MX518 Gaming Mouse
+/dev/hidraw2:   Logitech MX518 Gaming Mouse
+/dev/hidraw3:   TMK HHKB Alt Controller
+/dev/hidraw4:   TMK HHKB Alt Controller
+/dev/hidraw5:   t.m.k. USB to USB keyboard converter
+/dev/hidraw6:   t.m.k. USB to USB keyboard converter
+Select the device event number [0-6]:
+```
+
+```
+$ hid-decode /sys/class/input/event9/device/device/report_descriptor
+```
 
 
 ## lsusb
