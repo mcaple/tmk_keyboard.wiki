@@ -365,7 +365,7 @@ USB 2.0 Spec 9.6.4
 
 
 
-# How to get descriptor
+# How to get Descriptor
 
 ## USB Descriptor Dumper
 If you have [TMK USB-USB converter](https://geekhack.org/index.php?topic=69169.0) 
