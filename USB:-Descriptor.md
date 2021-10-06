@@ -377,6 +377,7 @@ https://github.com/tmk/tmk_keyboard/tree/master/converter/usb_desc_dump
 2. [Flash](https://github.com/tmk/tmk_keyboard/wiki#flash-firmware) it onto USB-USB converter.
 3. Use [hid_listen](https://github.com/tmk/tmk_keyboard/wiki#debug-console) to see USB Descriptor data.
 
+You will see outputs like below in hid_listen.
 ```
 //////////////////////////////////////////////////////////////////////
 // USB_desc_dump
