@@ -569,41 +569,12 @@ https://i.imgur.com/zqpAMm2.jpg
 https://github.com/tmk/tmk_keyboard/pull/578#issuecomment-432908900
 
 ### AT/XT Auto Switching keyboards
-#### IBM Enhanced Keyboard
-Some of Model M IBM Enhanced keyboards is known to be compatible to both AT and XT protocol.
+Some keyboards change its protocols according to host automatically.
 
-- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
-- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390131
-- http://www.vcfed.org/forum/archive/index.php/t-14757.html
-
-#### Copam K-430
-This is AT/XT auto switching by sending `AA` with parity error(expecting `FE` replay from host?).
-
-```
-TMK:147575/LUFA:d6a7df
-
-USB configured.
-
-Loop start.
-I558
-620 PRT:10 ISR:AA90 rAA
-624 PRT:22 ISR:AAC0 rAA A3559 wFF R R R R R R R R R R
-3951 ERR:11 ISR:0000 X4452 rAA W4456 wF2 R R R R R R R R R R R5349
-ID:FFFF(XT)
-5349 ERR:11 ISR:AAC0 S5350 L5350 r1F r9F r20 rA0
-```
-https://geekhack.org/index.php?topic=111510.msg3086764#msg3086764
-
-
-This keyboard can speak AT protocol with some of PS/2 converters at least.
-
-https://geekhack.org/index.php?topic=111510.msg3086517#msg3086517
-
-https://deskthority.net/wiki/Copam_K-430
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#atxt-auto-switching
 
 ### AT/XT Switchable keyboards
-There are many keyboards with physical AT/XT switch.
-
+There are also many keyboards with physical AT/XT switch.
 
 
 ## XT Converters
