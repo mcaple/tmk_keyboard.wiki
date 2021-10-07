@@ -11,7 +11,6 @@
 - PS/2 Mouse: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Mouse
 
 = TMK Converter implementation
-https://geekhack.org/index.php?topic=103648.0
 
 = Keyboard Discrimination
 This section explains how the converter determines proper protocol and scan code set for keyboard. The converter need to do that before starting to receive and translate scan codes from keyboard.
