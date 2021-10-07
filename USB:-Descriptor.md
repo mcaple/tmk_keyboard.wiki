@@ -718,3 +718,6 @@ https://gist.github.com/tmk/0ef11df08b783488f03fd4572d1c3bc3
 
 ## Griffin Technology iMate, ADB Adapter - 077d:0405
 https://gist.github.com/tmk/472e52c9502302be173790c5e5fa0829
+
+## CORSAIR K70 RGB MK.2 LOW PROFILE - 1B1C:1B55
+https://gist.github.com/tmk/fb0d3f35271596b4771495a837205859
