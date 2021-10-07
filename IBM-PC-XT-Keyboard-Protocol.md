@@ -576,6 +576,7 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#atxt-auto-swi
 ### AT/XT Switchable keyboards
 There are also many keyboards with physical AT/XT switch.
 
+https://deskthority.net/wiki/Category:Protocol_switchable_keyboards
 
 ## XT Converters
 
