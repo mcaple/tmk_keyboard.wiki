@@ -1,16 +1,19 @@
 :toc:
 = TMK IBM PC Keyboard Converter
 
+= TMK Converter
+You can buy prebuilt conveter here and support this project.
+
+- https://geekhack.org/index.php?topic=72052.0
+
 = Resources
-- Prebuilt TMK Converters: https://geekhack.org/index.php?topic=72052.0
 - Source Code: https://github.com/tmk/tmk_keyboard/tree/master/converter/ibmpc_usb
-- Discussion: https://geekhack.org/index.php?topic=103648.0
+- TMK IBM PC Converter discussion: https://geekhack.org/index.php?topic=103648.0
 - XT Protocol: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol
 - AT Protocol: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol
 - Scan Code: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#scan-codes
 - PS/2 Mouse: https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Mouse
 
-= TMK Converter implementation
 
 = Keyboard Discrimination
 This section explains how the converter determines proper protocol and scan code set for keyboard. The converter need to do that before starting to receive and translate scan codes from keyboard.
@@ -383,8 +386,9 @@ https://deskthority.net/wiki/Copam_K-430
 BTC-5161 seems to require command(Reset or Resend) to start AT mode.
 
 The keyboard sends AA with tricky signaling repeatedly at startup to be recognized by both AT and XT host.
-                                                                              
-    Signal:  1 0 1 0 1 0 1 0 1 0 0 (ISR:AA90)
+
+    Clock:   A 9 8 7 6 5 4 3 2 1 0                                                                              
+    Data:    1 0 1 0 1 0 1 0 1 0 0
     AT:      S p D D D D D D D D s
     XT:      D D D D D D D D s i i
     (s:start bit, p:parity bit, S:stop bit, D:data bit, i:ignored)
