@@ -21,8 +21,6 @@
     - [Host side schematics](#host-side-schematics)
     - [Keyboard side schematics](#keyboard-side-schematics)
 - [AT/XT Auto-Switch](#atxt-auto-switch)
-    - [BTC-5161](#btc-5161)
-    - [PS/2 Mode 1 and Mode 2](#ps2-mode-1-and-mode-2)
 - [Weirdness](#weirdness)
     - [Zenith Z-150 AT](#zenith-z-150-at)
 - [Resources](#resources)
@@ -929,82 +927,8 @@ p.233 of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Reference_Ma
 http://www.kbdbabel.org/schematic/kbdbabel_doc_ibmat_kbd.pdf
 
 
-
-
 # AT/XT Auto-Switch
-## BTC-5161
-BTC-5161 seems to require command(Reset or Resend) to start AT mode.
-
-The keyboard sends AA with tricky signaling repeatedly at startup to be recognized by both AT and XT host.
-                                                                              
-    Signal:  1 0 1 0 1 0 1 0 1 0 0 (ISR:AA90)
-    AT:      S p D D D D D D D D s
-    XT:      D D D D D D D D s i i
-    (s:start bit, p:parity bit, S:stop bit, D:data bit, i:ignored)
-
-- AT host reads the AA with detecting parity error and should send FE resend(or FF reset) command to recover the error.
-- XT host reads the data as AA with ingoring two preceding 0.
-
-
-https://geekhack.org/index.php?topic=103648.msg3047128#msg3047128
-
-It sends the AA reapeadly at very high rate until receiving a command from host and this makes converter buffer full.
-
-https://geekhack.org/index.php?topic=103648.msg3047679#msg3047679
-
-
-## PS/2 Mode 1 and Mode 2
-Keyboard Mode Selection
-
-The keyboard modes establish the line protocol needed for the keyboard to communicate with
-the host system. Based on the signals found on the keyboard 'clock' and 'data' lines
-immediately following POR, the keyboard selects either Mode 1 or Mode 2 for communication
-with the attached system unit.
-
-The following describes the keyboard 'clock' and 'data' signal conditions necessary to establish
-each mode.
-
-If the 'clock' line is active (high) immediately after POR, the keyboard sets up for Mode 1
-operation. It then waits for the 'clock' line to become inactive (low), executes the basic
-assurance test (BAT), and returns the completion code.
-If the 'clock' line is inactive (low) immediately after POR, the keyboard executes the BAT, waits
-for the 'clock' line to become active (high), and sends the completion code in Mode 2
-protocol. If the system has not made the 'data' line inactive within 40 microseconds, Mode 2
-operation is established. If the 'data' line has become inactive within this time, Mode 1 is
-established.
-
-Mode 1 uses scan code set 1 only. Mode 2 uses scan code set 2, but can be switched to scan code
-set 1 or scan code set 3 using the Select Alternate Scan Codes command.
-Note: After the mode is set, it can be changed only by another 'power-on-reset.' 
-
-P.4-4 IBM 7531/7532 Technical Reference
-
-http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
-
-where Mode 1 indicates XT protocol and Mode 2 does AT.
-
-Industrial version and some version of Model M are supposed to support both XT and AT.
-
-https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
-
-### IBM 1391401
-Controller board: 1392993
-
-Just tested briefly but this keyboard doesn't seems to support the protocol switching. 2021-09-14
-
-## Discussions
-
-https://geekhack.org/index.php?topic=6916.0
-
-https://www.vcfed.org/forum/forum/marketplace/vintage-computer-items-wanted/14898-wtb-model-m-keyboard-with-at-xt-switch
-
-https://geekhack.org/index.php?topic=88397.0
-
-> Commodore PC 30/40 III
-
-> In fact, I've got an 102-key IBM PS/2 keyboard (Model M, 1391409) from 1991, and it actually worked in my early-BIOS XT too! However, as expected, the LED's doesn't work.
-
-https://www.vcfed.org/forum/forum/genres/pcs-and-clones/17898-ibm-model-m-on-a-ibm-xt-machine
+https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-Keyboard-Converter#atxt-auto-switching
 
 
 # Weirdness
