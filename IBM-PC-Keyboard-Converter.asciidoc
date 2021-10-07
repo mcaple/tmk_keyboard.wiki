@@ -341,3 +341,113 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-5576-co
 
 - https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#g80-3600-and-skidata2-de-in-code-set-3
 
+
+
+= AT/XT Auto-Switching
+- https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#atxt-auto-switch
+- https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#atxt-auto-switching-keyboards
+
+== IBM Enhanced Keyboard
+Some of Model M IBM Enhanced keyboards is known to be compatible to both AT and XT protocol.
+
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390131
+- http://www.vcfed.org/forum/archive/index.php/t-14757.html
+
+== Copam K-430
+This is AT/XT auto switching by sending `AA` with parity error(expecting `FE` replay from host?).
+
+```
+TMK:147575/LUFA:d6a7df
+
+USB configured.
+
+Loop start.
+I558
+620 PRT:10 ISR:AA90 rAA
+624 PRT:22 ISR:AAC0 rAA A3559 wFF R R R R R R R R R R
+3951 ERR:11 ISR:0000 X4452 rAA W4456 wF2 R R R R R R R R R R R5349
+ID:FFFF(XT)
+5349 ERR:11 ISR:AAC0 S5350 L5350 r1F r9F r20 rA0
+```
+https://geekhack.org/index.php?topic=111510.msg3086764#msg3086764
+
+
+This keyboard can speak AT protocol with some of PS/2 converters at least.
+
+https://geekhack.org/index.php?topic=111510.msg3086517#msg3086517
+
+https://deskthority.net/wiki/Copam_K-430
+
+== BTC-5161
+BTC-5161 seems to require command(Reset or Resend) to start AT mode.
+
+The keyboard sends AA with tricky signaling repeatedly at startup to be recognized by both AT and XT host.
+                                                                              
+    Signal:  1 0 1 0 1 0 1 0 1 0 0 (ISR:AA90)
+    AT:      S p D D D D D D D D s
+    XT:      D D D D D D D D s i i
+    (s:start bit, p:parity bit, S:stop bit, D:data bit, i:ignored)
+
+- AT host reads the AA with detecting parity error and should send FE resend(or FF reset) command to recover the error.
+- XT host reads the data as AA with ingoring two preceding 0.
+
+
+https://geekhack.org/index.php?topic=103648.msg3047128#msg3047128
+
+It sends the AA reapeadly at very high rate until receiving a command from host and this makes converter buffer full.
+
+https://geekhack.org/index.php?topic=103648.msg3047679#msg3047679
+
+== PS/2 Mode 1 and Mode 2
+Keyboard Mode Selection
+
+The keyboard modes establish the line protocol needed for the keyboard to communicate with
+the host system. Based on the signals found on the keyboard 'clock' and 'data' lines
+immediately following POR, the keyboard selects either Mode 1 or Mode 2 for communication
+with the attached system unit.
+
+The following describes the keyboard 'clock' and 'data' signal conditions necessary to establish
+each mode.
+
+If the 'clock' line is active (high) immediately after POR, the keyboard sets up for Mode 1
+operation. It then waits for the 'clock' line to become inactive (low), executes the basic
+assurance test (BAT), and returns the completion code.
+If the 'clock' line is inactive (low) immediately after POR, the keyboard executes the BAT, waits
+for the 'clock' line to become active (high), and sends the completion code in Mode 2
+protocol. If the system has not made the 'data' line inactive within 40 microseconds, Mode 2
+operation is established. If the 'data' line has become inactive within this time, Mode 1 is
+established.
+
+Mode 1 uses scan code set 1 only. Mode 2 uses scan code set 2, but can be switched to scan code
+set 1 or scan code set 3 using the Select Alternate Scan Codes command.
+Note: After the mode is set, it can be changed only by another 'power-on-reset.' 
+
+P.4-4 IBM 7531/7532 Technical Reference
+
+http://bitsavers.trailing-edge.com/pdf/ibm/pc/industrial_computer/6522361_IBM_7531_7532_Industrial_Computer_Technical_Reference_System_Unit_Jul85.pdf
+
+where Mode 1 indicates XT protocol and Mode 2 does AT.
+
+Industrial version and some version of Model M are supposed to support both XT and AT.
+
+https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
+
+=== IBM 1391401
+Controller board: 1392993
+
+Just tested briefly but this keyboard doesn't seems to support the protocol switching. 2021-09-14
+
+=== Discussions
+
+https://geekhack.org/index.php?topic=6916.0
+
+https://www.vcfed.org/forum/forum/marketplace/vintage-computer-items-wanted/14898-wtb-model-m-keyboard-with-at-xt-switch
+
+https://geekhack.org/index.php?topic=88397.0
+
+> Commodore PC 30/40 III
+
+> In fact, I've got an 102-key IBM PS/2 keyboard (Model M, 1391409) from 1991, and it actually worked in my early-BIOS XT too! However, as expected, the LED's doesn't work.
+
+https://www.vcfed.org/forum/forum/genres/pcs-and-clones/17898-ibm-model-m-on-a-ibm-xt-machine
