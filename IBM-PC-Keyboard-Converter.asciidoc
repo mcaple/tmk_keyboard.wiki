@@ -350,16 +350,37 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-5576-co
 - https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#atxt-auto-switch
 - https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-XT-Keyboard-Protocol#atxt-auto-switching-keyboards
 
-== IBM Enhanced Keyboard
-Some of Model M IBM Enhanced keyboards is known to be compatible to both AT and XT protocol.
 
-- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
-- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390131
-- http://www.vcfed.org/forum/archive/index.php/t-14757.html
+== AA with prity error
+Some keyboards place tricky signaling to send `AA`(BAT OK) with prity error at startup to decide between AT and XT protocol.
 
-== Copam K-430
-This is AT/XT auto switching by sending `AA` with parity error(expecting `FE` replay from host?).
+             MSB               LSB
+    Clock:   A 9 8 7 6 5 4 3 2 1 0                                                                              
+    Data:    1 0 1 0 1 0 1 0 1 0 0
+    AT:      S p D D D D D D D D s
+    XT:      D D D D D D D D s i i
+    (s:start bit, p:parity bit, S:stop bit, D:data bit, i:ignored)
 
+TMK Converter displays it  as `ISR:AA90` on debug console.
+
+- AT host is expected to detetect its parity error and response with `FE`(Resend) or `FF`(Reset).
+- XT host is expected to ignore two preceding 0 before start bit and recognize it as `AA`.
+
+Keyboards with this feature may have incompatibility with some of converters and hosts.
+
+
+=== Copam K-430
+https://deskthority.net/wiki/Copam_K-430
+
+This is AT/XT auto switching by sending `AA` with parity error(expecting `FE` replay from host?). If host/converter doesn't detect the error the keyboard seems to switch to XT protocol immediately and no longer receive AT command.
+
+TMK converter communicates with the keyboard on XT protocol.
+
+This keyboard can speak AT protocol with some of PS/2 converters at least.
+
+.Debug log
+[%collapsible]
+====
 ```
 TMK:147575/LUFA:d6a7df
 
@@ -374,36 +395,80 @@ ID:FFFF(XT)
 5349 ERR:11 ISR:AAC0 S5350 L5350 r1F r9F r20 rA0
 ```
 https://geekhack.org/index.php?topic=111510.msg3086764#msg3086764
+====
 
 
-This keyboard can speak AT protocol with some of PS/2 converters at least.
-
-https://geekhack.org/index.php?topic=111510.msg3086517#msg3086517
-
-https://deskthority.net/wiki/Copam_K-430
-
-== BTC-5161
+=== BTC-5161
 BTC-5161 seems to require command(Reset or Resend) to start AT mode.
 
-The keyboard sends AA with tricky signaling repeatedly at startup to be recognized by both AT and XT host.
-
-    Clock:   A 9 8 7 6 5 4 3 2 1 0                                                                              
-    Data:    1 0 1 0 1 0 1 0 1 0 0
-    AT:      S p D D D D D D D D s
-    XT:      D D D D D D D D s i i
-    (s:start bit, p:parity bit, S:stop bit, D:data bit, i:ignored)
+The keyboard sends AA with parity error repeatedly at startup to be recognized by both AT and XT host.
 
 - AT host reads the AA with detecting parity error and should send FE resend(or FF reset) command to recover the error.
 - XT host reads the data as AA with ingoring two preceding 0.
 
-
-https://geekhack.org/index.php?topic=103648.msg3047128#msg3047128
-
 It sends the AA reapeadly at very high rate until receiving a command from host and this makes converter buffer full.
 
-https://geekhack.org/index.php?topic=103648.msg3047679#msg3047679
+The keyboard speaks normal AT protocol after receiving FF command.
+It is not clear about how to turn it into XT protocol, XT reset is needed perhaps.
 
-== PS/2 Mode 1 and Mode 2
+TMK converter communicates with the keyboard on AT protocol.
+
+.Debug log
+[%collapsible.result]
+====
+```
+ERR:40 ISR:AA90
+ERR:40 ISR:AA90
+...
+ERR:40 ISR:AA90
+ERR:40 ISR:AA90
+ERR:40 ISR:AA90 A3230 wFF ISR:5520 rFA rAA W3299 wF2 b:FAAB rFA rAB r83 R3809
+ID:AB83(AT) S3810 wED rFA w02 rFA L3821
+```
+https://geekhack.org/index.php?topic=103648.msg3047128#msg3047128
+
+```
+TMK:8ad6bfa2/LUFA
+
+
+USB configured.
+
+Keyboard start.
+
+ERR:40 ISR:AA90
+PRT:10 ISR:0000 I223
+PRT:10 ISR:0000 rAA A224 wFF rFA rAA W295 wF2 b:FAAB rFA rAB r83 R805
+ID:AB83(AT) S805 wED rFA w00 rFA L822
+Device disconnected.
+Waiting for new device:..
+Listening:
+
+
+TMK:8ad6bfa2/LUFA
+
+
+USB configured.
+
+Keyboard start.
+
+ERR:40 ISR:AA90
+PRT:10 ISR:0000 I419
+ERR:40 ISR:AA90
+PRT:10 ISR:0000 !FULL! rFF A420 wFF rFA rAA W491 wF2 b:FAAB rFA rAB r83 R1001
+ID:AB83(AT) S1002 wED rFA w00 rFA L1018
+```
+https://geekhack.org/index.php?topic=103648.msg3047679#msg3047679
+====
+
+
+== IBM Enhanced Keyboard
+Some of Model M IBM Enhanced keyboards is known to be compatible to both AT and XT protocol.
+
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390120
+- https://deskthority.net/wiki/IBM_Enhanced_Keyboard#1390131
+- http://www.vcfed.org/forum/archive/index.php/t-14757.html
+
+=== PS/2 Mode 1 and Mode 2
 Keyboard Mode Selection
 
 The keyboard modes establish the line protocol needed for the keyboard to communicate with
