@@ -36,8 +36,6 @@
 # Protocol
 Host reads/sends data on falling edges of clock.
 
-    start(0), bit0, ... bit7, parity(odd), stop(1)
-
 ```
 Signaling:
         ____            ____
