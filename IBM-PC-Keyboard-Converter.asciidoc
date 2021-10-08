@@ -348,7 +348,7 @@ https://github.com/tmk/tmk_keyboard/wiki/IBM-PC-AT-Keyboard-Protocol#ibm-5576-co
 
 = AT/XT Auto-Switching
 
-== AA with prity error
+== AA with parity error
 Some keyboards place tricky signaling to send `AA`(BAT OK) with prity error at startup to decide between AT and XT protocol.
 
              MSB               LSB
