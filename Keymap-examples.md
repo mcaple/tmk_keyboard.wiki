@@ -9,9 +9,15 @@ CONS: You can use combination such as `alt+h` to open help.
 PROS: You have any thing like SpaceFN while need not to tolerate with space delay.
 
 ## SpaceFN
-Refer to this topic on GeekHack for discussion on the layout.
+Essence of the idea is changing keymap layer by thumb using feature called [Dual role key](https://en.wikipedia.org/wiki/Modifier_key#Dual-role_keys). Key layout may vary for preference.
 
-https://geekhack.org/index.php?topic=51069.0
+You can use [ACTION_LAYER_TAP_KEY](https://github.com/tmk/tmk_keyboard/wiki/Keymap#224-momentary-switch-with-tap-key) for this like below:
+
+`ACTION_LAYER_TAP_KEY(1, Space)`
+
+Refer to this thread(https://geekhack.org/index.php?topic=51069.0) on GeekHack for SpaceFN.
+
+Keymap Editor example: https://bit.ly/3licBwS
 
 ### Code
 TBD
