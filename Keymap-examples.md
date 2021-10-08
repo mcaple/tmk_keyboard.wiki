@@ -11,6 +11,7 @@ PROS: You have any thing like SpaceFN while need not to tolerate with space dela
 ## SpaceFN
 Essence of the idea is changing keymap layer by thumb using feature called [Dual role key](https://en.wikipedia.org/wiki/Modifier_key#Dual-role_keys). Key layout may vary for preference.
 
+Dual role key is called [Tap key](https://github.com/tmk/tmk_keyboard/wiki/Keymap#4-tapping) in TMK.
 You can use [ACTION_LAYER_TAP_KEY](https://github.com/tmk/tmk_keyboard/wiki/Keymap#224-momentary-switch-with-tap-key) for this like below:
 
 `ACTION_LAYER_TAP_KEY(1, Space)`
