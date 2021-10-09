@@ -222,7 +222,6 @@ IBM AT(and PS/2) keyboard controller checks data line only, not clock for ACK. (
 
 
 
-
 ## Waveform
 ### IBM 1394100 Terminal
 0x15(Q make):
@@ -361,6 +360,18 @@ p.163(4-12) of http://bitsavers.org/pdf/ibm/pc/at/6183355_PC_AT_Technical_Refere
 |Keyboard ID|83AB|
 |Key Detection Error|00(scan code set 2 and 3) FF(sacn code set 1)|
 |Overrun|00(scan code set 2 and 3) FF(scan code set 1)|
+
+
+
+# Error handling
+When keyboard response to command and data from host has parity or other error, Resend(FE) should net be sent.
+    
+> If the keyboard response is invalid or has a parity error, the system sends the command or data again.
+
+
+When host receives data with prirty error, host sends Resend(FE) command.
+
+http://halicery.com/8042/8042_1503033.TXT 0160:
 
 
 
