@@ -2,12 +2,10 @@
 http://www.tmk-kbd.com/tmk_keyboard/editor/
 
 With Keymap Editor you can edit your keymap and download Unimap firmware.
-Unimap firmware is comprised of execution code part and keymap data. Execution code part is specific to device while keymap data is universal can be used to all devices supported by TMK.
+Unimap firmware is comprised of execution code part and keymap data. Execution code part is specific to device while keymap data is universal can be used with all devices supported by TMK. Keymap Editor keeps excution code part untouched.
 
 The keymap data is placed at the end of available flash memory region.
-0x6800 for AVR controllers.
-
-Flash Map of ATMega32U4(32KB) looks like below for example.
+Unimap firmware of ATMega32U4 with 32KB flash looks like below for example.
 ```
 +------------+ 0x0000
 |            |
