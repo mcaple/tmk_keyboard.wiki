@@ -44,16 +44,14 @@ Signaling:
     DAT H       H       L___
         Idle    inHibit Request-to-send
 
-Receiving Data  
-    IBM AT:     
+Receiving Data:
         ____ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A _ B _____
     CLK     \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/
         ___     ___ ___ ___ ___ ___ ___ ___ ___ ___ ________
     DAT    \___/___X___X___X___X___X___X___X___X___/
              S   0   1   2   3   4   5   6   7   P   s 
         
-Sending Data
-    IBM AT:        
+Sending Data:
         __      _ 1 _ 2 _ 3 _ 4 _ 5 _ 6 _ 7 _ 8 _ 9 _ A __ B ____
     CLK   \____/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/  \_/
         ______     ___ ___ ___ ___ ___ ___ ___ ___ ______     ____
