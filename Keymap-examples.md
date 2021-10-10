@@ -2,46 +2,31 @@
 
 ## Atreus-like Layout
 
-The [Atreus keyboard](https://shop.keyboard.io/products/keyboardio-atreus) has 44 keys and a very small and beautiful design. It does require a retrain of memory muscle and because of that investement it feels reasonable that in the event that the keyboard is not available something similar maybe used in its place.
+The [Atreus keyboard](https://shop.keyboard.io/products/keyboardio-atreus) has 44 keys and a very small and beautiful design. It does require a retrain of memory muscle and because of that investment it feels reasonable that in the event that the keyboard is not available something similar maybe used in its place.
 
 The design relies a lot more on the thumb than a conventional keyboard and has a space key that is dimensionally identical to any other key, one other big advantage of the original Atreus is that the keys are aligned by column as opposed to the more common row alignment. This feature could not be replicated in most standard keyboards.
 
-Due to the requirement for a lower row of 12 keys to allow the thumb to play more of a role the home row along with the others are moved up and to the left corner on a standard keyboard. The home row now becomes the QWERTY row and so
+Due to the requirement for a lower row of 12 keys to allow the thumb to play more of a role the home row along with the others are moved up and to the left corner on a standard keyboard. The home row now becomes the top row. The mapping of this row is:
 
-<TAB> Q W E R T Y U I O P [
-A S D F G <No> <No> H J K L :
+| Row                | 1     | 2   | 3   | 4   | 5   | 6    | 7    | 8   | 9   | 10  | 11  | 12  |
+| ------------------ | ----- | --- | --- | --- | --- | ---- | ---- | --- | --- | --- | --- | --- |
+| QWERTY (top)       | [TAB] | Q   | W   | E   | R   | T    | Y    | U   | I   | O   | P   | [   |
+| Atreus-like (home) | A     | S   | D   | F   | G   | [No] | [No] | H   | J   | K   | L   | :   |
 
-| Header 1  | Header 2            | Header 3  |
-| --------- | ------------------- | --------- |
-| Some data |                     | Cell 3    |
-| data      | Some long data here | more data |
+Refer to this thread(https://geekhack.org/index.php?topic=69169.msg3086459#msg3086459) on GeekHack for Hasu's very generous explanation.
 
-| Home row layout | 1     | 2   | 3   | 4   | 5   | 6    | 7    | 8   | 9   | 10  | 11  | 12  |
-| --------------- | ----- | --- | --- | --- | --- | ---- | ---- | --- | --- | --- | --- | --- |
-| QWERTY          | [TAB] | Q   | W   | E   | R   | T    | Y    | U   | I   | O   | P   | [   |
-| Atreus-like     | A     | S   | D   | F   | G   | [No] | [No] | H   | J   | K   | L   | :   |
+Keymap editor example: https://bit.ly/3Bw51qK
 
-{| class="wikitable"
-|+ Home row layout
-! Key Position
-! 1
-! 2
-|-
-! QWERTY
-| [TAB] || Q || W || E || R || T || Y || U || I || O || P || [
-|-
-! Atreus-like
-| A || S || D || F || G || [No] || [No] || H || J || K || L || :
-|}
+PROBLEMS:
 
-This is an attempt to mimic the layout of an Atreus keyboard when the Atreus is not accessible for whatever reason.
+Toggling back from layer 2 to layer 0 retains the key action value from layer 2 and does not use that of layer 0.
 
-When `LALT` is pressed, keys `ijkl` become arrow keys(`up`, `left`, `down`, `right`) and `uohn` becomes nagvigation keys (`home`, `end`, `pageup`, `pagedown`). But if you press `alt` with other key, it acts as it should be (that means you can still use `alt+tab` to switch window and `alt+f` to open a menu).
-The code please refer https://github.com/chenzhihuai1990/tmk_keyboard/blob/master/keyboard/hhkb/keymap_smartalt.c
+Reproduce:
 
-CONS: You can use combination such as `alt+h` to open help.
-
-PROS: You have any thing like SpaceFN while need not to tolerate with space delay.
+1. Click _Fun_ (< on qwerty keyboard) along with _Upper_ (left shift) keys to toggle to layer 2.
+2. Verify you are on layer 2 by clicking _Home_ (W) key and you should see your cursor move.
+3. Click _Upper_ (Esc) to toggle back to layer 0.
+4. Clicking _A_ (Tab) will act as a _Delete_ key from layer 2 and not the _A_ from layer 0.
 
 ## SpaceFN
 
