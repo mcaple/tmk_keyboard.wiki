@@ -24,8 +24,8 @@ Toggling back from layer 2 to layer 0 retains the key action value from layer 2 
 Reproduce:
 
 1. Click _Fun_ (< on qwerty keyboard) along with _Upper_ (left shift) keys to toggle to layer 2.
-2. Verify you are on layer 2 by clicking _Home_ (W) key and you should see your cursor move.
-3. Click _Upper_ (Esc) to toggle back to layer 0.
+2. Verify you are on layer 2 by clicking _Home_ (!) key and you should see your cursor move.
+3. Click _Upper_ (left shift) to toggle back to layer 0.
 4. Clicking _A_ (Tab) will act as a _Delete_ key from layer 2 and not the _A_ from layer 0.
 
 ## SpaceFN
