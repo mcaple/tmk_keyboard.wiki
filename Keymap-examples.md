@@ -16,6 +16,11 @@ A S D F G <No> <No> H J K L :
 | Some data |                     | Cell 3    |
 | data      | Some long data here | more data |
 
+| Home row layout | 1     | 2   | 3   | 4   | 5   | 6    | 7    | 8   | 9   | 10  | 11  | 12  |
+| --------------- | ----- | --- | --- | --- | --- | ---- | ---- | --- | --- | --- | --- | --- |
+| QWERTY          | [TAB] | Q   | W   | E   | R   | T    | Y    | U   | I   | O   | P   | [   |
+| Atreus-like     | A     | S   | D   | F   | G   | [No] | [No] | H   | J   | K   | L   | :   |
+
 {| class="wikitable"
 |+ Home row layout
 ! Key Position
