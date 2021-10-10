@@ -11,6 +11,11 @@ Due to the requirement for a lower row of 12 keys to allow the thumb to play mor
 <TAB> Q W E R T Y U I O P [
 A S D F G <No> <No> H J K L :
 
+| Header 1  | Header 2            | Header 3  |
+| --------- | ------------------- | --------- |
+| Some data |                     | Cell 3    |
+| data      | Some long data here | more data |
+
 {| class="wikitable"
 |+ Home row layout
 ! Key Position
