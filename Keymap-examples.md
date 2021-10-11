@@ -15,7 +15,7 @@ Due to the requirement for a lower row of 12 keys to allow the thumb to play mor
 
 Refer to this thread(https://geekhack.org/index.php?topic=69169.msg3086459#msg3086459) on GeekHack for Hasu's very generous explanation.
 
-Keymap editor example: https://bit.ly/3Bw51qK
+Keymap editor example: https://bit.ly/3FAD3MP
 
 PROBLEMS:
 
@@ -27,6 +27,10 @@ Reproduce:
 2. Verify you are on layer 2 by clicking _Home_ (! on qwerty keyboard) key and you should see your cursor move.
 3. Click _Upper_ (left shift on qwerty keyboard) to toggle back to layer 0.
 4. Clicking _a_ (Tab on qwerty keyboard) will act as a _Delete_ key from layer 2 and not the _a_ from layer 0.
+
+Fix:
+
+1. Hasu explained that you don't toggle on only you toggle on/off and so instead of toggling to layer 0 with T0 we needed to toggle layer 2 off with T2. Brilliant!!
 
 ## SpaceFN
 
