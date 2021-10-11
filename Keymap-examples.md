@@ -23,11 +23,11 @@ PROBLEMS:
 
 Reproduce:
 
-<strike>1. Click _Fun_ (< on qwerty keyboard) along with _Upper_ (left shift on qwerty keyboard) keys to toggle to layer 2.</strike>
-<strike>2. Verify you are on layer 2 by clicking _Home_ (! on qwerty keyboard) key and you should see your cursor move.</strike>
-<strike>3. Click _Upper_ (left shift on qwerty keyboard) to toggle back to layer 0.</strike>
-<strike>4. Clicking _a_ (Tab on qwerty keyboard) will act as a _Delete_ key from layer 2 and not the _a_ from layer 0.
-</strike>
+1. <strike>Click _Fun_ (< on qwerty keyboard) along with _Upper_ (left shift on qwerty keyboard) keys to toggle to layer 2.</strike>
+2. <strike>Verify you are on layer 2 by clicking _Home_ (! on qwerty keyboard) key and you should see your cursor move.</strike>
+3. <strike>Click _Upper_ (left shift on qwerty keyboard) to toggle back to layer 0.</strike>
+4. <strike>Clicking _a_ (Tab on qwerty keyboard) will act as a _Delete_ key from layer 2 and not the _a_ from layer 0.
+   </strike>
 
 Fix:
 
