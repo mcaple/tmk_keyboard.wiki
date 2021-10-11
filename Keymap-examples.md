@@ -19,15 +19,15 @@ Keymap editor example: https://bit.ly/3FAD3MP
 
 PROBLEMS:
 
-<strike>Toggling back from layer 2 to layer 0 retains the key action value from layer 2 and does not use that of layer 0.
+<strike>Toggling back from layer 2 to layer 0 retains the key action value from layer 2 and does not use that of layer 0.</strike>
 
 Reproduce:
 
-1. Click _Fun_ (< on qwerty keyboard) along with _Upper_ (left shift on qwerty keyboard) keys to toggle to layer 2.
-2. Verify you are on layer 2 by clicking _Home_ (! on qwerty keyboard) key and you should see your cursor move.
-3. Click _Upper_ (left shift on qwerty keyboard) to toggle back to layer 0.
-4. Clicking _a_ (Tab on qwerty keyboard) will act as a _Delete_ key from layer 2 and not the _a_ from layer 0.
-   </strike>
+<strike>1. Click _Fun_ (< on qwerty keyboard) along with _Upper_ (left shift on qwerty keyboard) keys to toggle to layer 2.</strike>
+<strike>2. Verify you are on layer 2 by clicking _Home_ (! on qwerty keyboard) key and you should see your cursor move.</strike>
+<strike>3. Click _Upper_ (left shift on qwerty keyboard) to toggle back to layer 0.</strike>
+<strike>4. Clicking _a_ (Tab on qwerty keyboard) will act as a _Delete_ key from layer 2 and not the _a_ from layer 0.
+</strike>
 
 Fix:
 
